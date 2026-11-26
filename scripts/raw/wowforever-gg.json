@@ -1,0 +1,4274 @@
+{
+ "version": "2026-11-25-client-hotfixes.1",
+ "updatedAt": "2026-11-25",
+ "talents": {
+  "warrior": {
+   "121": [
+    0,
+    3,
+    3,
+    3,
+    "ability_backstab"
+   ],
+   "124": [
+    0,
+    1,
+    1,
+    3,
+    "ability_rogue_ambush"
+   ],
+   "126": [
+    0,
+    2,
+    1,
+    2,
+    "ability_warrior_charge"
+   ],
+   "127": [
+    0,
+    1,
+    3,
+    3,
+    "ability_gouge"
+   ],
+   "128": [
+    2,
+    2,
+    4,
+    3,
+    "ability_thunderclap"
+   ],
+   "129": [
+    0,
+    6,
+    3,
+    3,
+    "ability_shockwave"
+   ],
+   "130": [
+    0,
+    1,
+    2,
+    5,
+    "ability_parry"
+   ],
+   "131": [
+    0,
+    2,
+    4,
+    2,
+    "inv_sword_05"
+   ],
+   "133": [
+    0,
+    5,
+    2,
+    1,
+    "ability_rogue_slicedice"
+   ],
+   "135": [
+    0,
+    7,
+    2,
+    1,
+    "ability_warrior_savageblow"
+   ],
+   "136": [
+    0,
+    4,
+    2,
+    3,
+    "inv_axe_09"
+   ],
+   "137": [
+    0,
+    3,
+    2,
+    1,
+    "spell_holy_blessingofstamina"
+   ],
+   "138": [
+    2,
+    2,
+    1,
+    5,
+    "spell_nature_mirrorimage"
+   ],
+   "141": [
+    2,
+    1,
+    3,
+    5,
+    "spell_magic_magearmor"
+   ],
+   "142": [
+    2,
+    1,
+    1,
+    2,
+    "ability_racial_bloodrage"
+   ],
+   "144": [
+    2,
+    3,
+    4,
+    3,
+    "ability_warrior_innerrage"
+   ],
+   "146": [
+    2,
+    4,
+    1,
+    3,
+    "ability_warrior_sunder"
+   ],
+   "147": [
+    2,
+    2,
+    3,
+    3,
+    "ability_warrior_revenge"
+   ],
+   "148": [
+    2,
+    7,
+    2,
+    1,
+    "inv_shield_05"
+   ],
+   "149": [
+    2,
+    4,
+    3,
+    2,
+    "ability_warrior_shieldbash"
+   ],
+   "150": [
+    2,
+    5,
+    1,
+    2,
+    "ability_warrior_shieldwall"
+   ],
+   "151": [
+    2,
+    3,
+    3,
+    3,
+    "ability_warrior_disarm"
+   ],
+   "152": [
+    2,
+    5,
+    2,
+    1,
+    "ability_thunderbolt"
+   ],
+   "153": [
+    2,
+    3,
+    1,
+    1,
+    "spell_holy_ashestoashes"
+   ],
+   "155": [
+    1,
+    3,
+    4,
+    5,
+    "spell_shadow_unholyfrenzy"
+   ],
+   "156": [
+    1,
+    6,
+    2,
+    3,
+    "ability_ghoulfrenzy"
+   ],
+   "157": [
+    1,
+    1,
+    3,
+    5,
+    "ability_rogue_eviscerate"
+   ],
+   "158": [
+    1,
+    1,
+    2,
+    5,
+    "spell_nature_purge"
+   ],
+   "159": [
+    1,
+    2,
+    3,
+    5,
+    "spell_nature_stoneclawtotem"
+   ],
+   "160": [
+    1,
+    3,
+    2,
+    1,
+    "spell_shadow_deathscream"
+   ],
+   "165": [
+    1,
+    5,
+    2,
+    1,
+    "spell_shadow_deathpact"
+   ],
+   "167": [
+    1,
+    7,
+    2,
+    1,
+    "spell_nature_bloodlust"
+   ],
+   "168": [
+    0,
+    6,
+    1,
+    2,
+    "ability_warrior_decisivestrike"
+   ],
+   "641": [
+    0,
+    2,
+    2,
+    3,
+    "spell_nature_enchantarmor"
+   ],
+   "661": [
+    1,
+    3,
+    3,
+    3,
+    "spell_shadow_summonimp"
+   ],
+   "662": [
+    0,
+    4,
+    3,
+    2,
+    "ability_searingarrow"
+   ],
+   "1541": [
+    1,
+    5,
+    1,
+    2,
+    "spell_nature_ancestralguardian"
+   ],
+   "1542": [
+    1,
+    4,
+    4,
+    2,
+    "inv_sword_48"
+   ],
+   "1543": [
+    1,
+    5,
+    4,
+    2,
+    "ability_rogue_sprint"
+   ],
+   "1581": [
+    1,
+    4,
+    1,
+    5,
+    "ability_dualwield"
+   ],
+   "1601": [
+    2,
+    1,
+    2,
+    5,
+    "inv_shield_06"
+   ],
+   "90006": [
+    2,
+    5,
+    3,
+    3,
+    "ability_warrior_focusedrage"
+   ],
+   "90007": [
+    2,
+    3,
+    2,
+    2,
+    "ability_warrior_shieldguard"
+   ],
+   "90008": [
+    2,
+    4,
+    2,
+    1,
+    "ability_warrior_shieldcharge"
+   ],
+   "90009": [
+    2,
+    6,
+    3,
+    5,
+    "inv_shield_04"
+   ],
+   "90011": [
+    0,
+    4,
+    1,
+    1,
+    "inv_spear_01"
+   ],
+   "90012": [
+    0,
+    5,
+    1,
+    2,
+    "inv_sword_01"
+   ],
+   "90013": [
+    0,
+    5,
+    3,
+    5,
+    "garrison_weaponupgrade"
+   ],
+   "90015": [
+    1,
+    4,
+    2,
+    1,
+    "ability_whirlwind"
+   ],
+   "94001": [
+    1,
+    2,
+    2,
+    5,
+    "ability_warrior_secondwind"
+   ],
+   "94002": [
+    1,
+    3,
+    1,
+    3,
+    "ability_warrior_incite"
+   ],
+   "94003": [
+    1,
+    5,
+    3,
+    2,
+    "racial_troll_berserk"
+   ],
+   "95018": [
+    1,
+    4,
+    3,
+    1,
+    "ability_warrior_bloodfrenzy"
+   ],
+   "95019": [
+    1,
+    6,
+    1,
+    2,
+    "ability_whirlwind"
+   ]
+  },
+  "paladin": {
+   "1402": [
+    2,
+    5,
+    3,
+    3,
+    "ability_racial_avatar"
+   ],
+   "1403": [
+    2,
+    1,
+    2,
+    5,
+    "ability_parry"
+   ],
+   "1407": [
+    2,
+    1,
+    3,
+    5,
+    "spell_frost_windwalkon"
+   ],
+   "1410": [
+    2,
+    4,
+    4,
+    3,
+    "inv_hammer_04"
+   ],
+   "1411": [
+    2,
+    2,
+    2,
+    3,
+    "spell_holy_retributionaura"
+   ],
+   "1421": [
+    1,
+    1,
+    3,
+    5,
+    "ability_defend"
+   ],
+   "1423": [
+    1,
+    3,
+    4,
+    5,
+    "spell_holy_devotion"
+   ],
+   "1424": [
+    1,
+    3,
+    3,
+    2,
+    "inv_shield_06"
+   ],
+   "1425": [
+    1,
+    2,
+    2,
+    2,
+    "spell_holy_sealofprotection"
+   ],
+   "1430": [
+    1,
+    5,
+    2,
+    1,
+    "spell_holy_blessingofprotection"
+   ],
+   "1432": [
+    0,
+    1,
+    2,
+    5,
+    "spell_arcane_blink"
+   ],
+   "1433": [
+    0,
+    3,
+    1,
+    1,
+    "spell_holy_heal"
+   ],
+   "1441": [
+    2,
+    5,
+    2,
+    1,
+    "spell_holy_prayerofhealing"
+   ],
+   "1444": [
+    0,
+    2,
+    1,
+    3,
+    "spell_holy_holybolt"
+   ],
+   "1449": [
+    1,
+    1,
+    2,
+    5,
+    "spell_nature_sleep"
+   ],
+   "1450": [
+    0,
+    1,
+    3,
+    5,
+    "ability_golemthunderclap"
+   ],
+   "1461": [
+    0,
+    3,
+    2,
+    5,
+    "spell_holy_greaterheal"
+   ],
+   "1481": [
+    2,
+    3,
+    3,
+    1,
+    "ability_warrior_innerrage"
+   ],
+   "1501": [
+    1,
+    4,
+    2,
+    3,
+    "spell_holy_sealoffury"
+   ],
+   "1502": [
+    0,
+    5,
+    2,
+    1,
+    "spell_holy_searinglight"
+   ],
+   "1521": [
+    1,
+    3,
+    2,
+    3,
+    "spell_holy_sealofmight"
+   ],
+   "1627": [
+    0,
+    6,
+    3,
+    5,
+    "spell_holy_power"
+   ],
+   "1628": [
+    2,
+    3,
+    2,
+    2,
+    "spell_holy_unyieldingfaith"
+   ],
+   "1629": [
+    1,
+    4,
+    3,
+    5,
+    "spell_magic_lesserinvisibilty"
+   ],
+   "1630": [
+    1,
+    2,
+    1,
+    3,
+    "ability_rogue_ambush"
+   ],
+   "1631": [
+    2,
+    2,
+    1,
+    2,
+    "spell_holy_righteousfury"
+   ],
+   "1632": [
+    2,
+    4,
+    1,
+    2,
+    "spell_holy_eyeforaneye"
+   ],
+   "1633": [
+    2,
+    3,
+    1,
+    3,
+    "spell_holy_vindication"
+   ],
+   "1634": [
+    2,
+    3,
+    4,
+    2,
+    "spell_holy_persuitofjustice"
+   ],
+   "90301": [
+    2,
+    2,
+    3,
+    3,
+    "ability_paladin_judgementblue"
+   ],
+   "90302": [
+    2,
+    6,
+    3,
+    5,
+    "ability_paladin_enlightenedjudgements"
+   ],
+   "90305": [
+    1,
+    2,
+    4,
+    2,
+    "spell_holy_divineintervention"
+   ],
+   "90308": [
+    1,
+    3,
+    1,
+    1,
+    "ability_paladin_shieldofthetemplar"
+   ],
+   "90309": [
+    2,
+    4,
+    2,
+    1,
+    "inv_sword_08"
+   ],
+   "90310": [
+    0,
+    2,
+    3,
+    5,
+    "ability_thunderbolt"
+   ],
+   "90312": [
+    0,
+    2,
+    2,
+    2,
+    "spell_holy_divineillumination"
+   ],
+   "90313": [
+    0,
+    2,
+    4,
+    2,
+    "spell_holy_purifyingpower"
+   ],
+   "90314": [
+    0,
+    4,
+    2,
+    2,
+    "ability_paladin_infusionoflight"
+   ],
+   "90315": [
+    0,
+    4,
+    1,
+    2,
+    "spell_holy_mindsooth"
+   ],
+   "90316": [
+    0,
+    5,
+    1,
+    2,
+    "spell_holy_innerfire"
+   ],
+   "90317": [
+    0,
+    7,
+    2,
+    1,
+    "ability_paladin_judgementofthepure"
+   ],
+   "90318": [
+    1,
+    4,
+    1,
+    1,
+    "ability_paladin_judgementred"
+   ],
+   "90319": [
+    1,
+    5,
+    3,
+    5,
+    "spell_holy_blessingofstrength"
+   ],
+   "90320": [
+    1,
+    6,
+    3,
+    3,
+    "spell_holy_improvedresistanceauras"
+   ],
+   "90321": [
+    0,
+    3,
+    3,
+    2,
+    "spell_holy_devineaegis"
+   ],
+   "95001": [
+    0,
+    4,
+    3,
+    1,
+    "spell_holy_greaterblessingoflight"
+   ],
+   "95002": [
+    0,
+    5,
+    3,
+    2,
+    "ability_paladin_sacredcleansing"
+   ],
+   "95003": [
+    1,
+    5,
+    1,
+    2,
+    "spell_holy_stoicism"
+   ],
+   "95004": [
+    1,
+    7,
+    2,
+    1,
+    "spell_holy_greaterblessingofsanctuary"
+   ],
+   "95005": [
+    2,
+    5,
+    1,
+    2,
+    "spell_holy_turnundead"
+   ],
+   "95006": [
+    2,
+    7,
+    2,
+    1,
+    "spell_holy_blessedresillience"
+   ]
+  },
+  "hunter": {
+   "1303": [
+    2,
+    6,
+    3,
+    5,
+    "spell_nature_invisibilty"
+   ],
+   "1304": [
+    2,
+    2,
+    1,
+    5,
+    "spell_nature_stranglevines"
+   ],
+   "1305": [
+    2,
+    2,
+    4,
+    3,
+    "ability_rogue_trip"
+   ],
+   "1306": [
+    2,
+    3,
+    1,
+    2,
+    "spell_nature_timestop"
+   ],
+   "1308": [
+    2,
+    3,
+    3,
+    1,
+    "ability_whirlwind"
+   ],
+   "1310": [
+    2,
+    3,
+    2,
+    3,
+    "ability_kick"
+   ],
+   "1311": [
+    2,
+    1,
+    3,
+    5,
+    "ability_parry"
+   ],
+   "1312": [
+    2,
+    4,
+    3,
+    1,
+    "ability_warrior_challange"
+   ],
+   "1341": [
+    1,
+    1,
+    2,
+    5,
+    "spell_frost_stun"
+   ],
+   "1342": [
+    1,
+    2,
+    2,
+    5,
+    "spell_frost_wizardmark"
+   ],
+   "1343": [
+    1,
+    1,
+    3,
+    5,
+    "ability_searingarrow"
+   ],
+   "1344": [
+    1,
+    7,
+    2,
+    1,
+    "hunter_pvp_snipershot"
+   ],
+   "1346": [
+    1,
+    3,
+    2,
+    5,
+    "ability_impalingbolt"
+   ],
+   "1347": [
+    1,
+    5,
+    3,
+    3,
+    "ability_upgrademoonglaive"
+   ],
+   "1349": [
+    1,
+    4,
+    3,
+    5,
+    "ability_piercedamage"
+   ],
+   "1352": [
+    1,
+    1,
+    1,
+    3,
+    "ability_townwatch"
+   ],
+   "1353": [
+    1,
+    5,
+    4,
+    1,
+    "ability_golemstormbolt"
+   ],
+   "1361": [
+    1,
+    4,
+    2,
+    1,
+    "ability_trueshot"
+   ],
+   "1362": [
+    1,
+    6,
+    3,
+    5,
+    "inv_weapon_rifle_06"
+   ],
+   "1382": [
+    0,
+    1,
+    2,
+    5,
+    "spell_nature_ravenform"
+   ],
+   "1384": [
+    0,
+    3,
+    1,
+    2,
+    "ability_mount_jungletiger"
+   ],
+   "1386": [
+    0,
+    7,
+    2,
+    1,
+    "ability_druid_ferociousbite"
+   ],
+   "1387": [
+    0,
+    5,
+    2,
+    1,
+    "ability_devour"
+   ],
+   "1388": [
+    0,
+    5,
+    1,
+    2,
+    "ability_druid_demoralizingroar"
+   ],
+   "1389": [
+    0,
+    1,
+    3,
+    5,
+    "spell_nature_reincarnation"
+   ],
+   "1390": [
+    0,
+    5,
+    4,
+    2,
+    "spell_nature_abolishmagic"
+   ],
+   "1391": [
+    0,
+    3,
+    2,
+    1,
+    "ability_druid_dash"
+   ],
+   "1393": [
+    0,
+    4,
+    3,
+    5,
+    "inv_misc_monsterclaw_04"
+   ],
+   "1395": [
+    0,
+    2,
+    2,
+    3,
+    "ability_hunter_aspectofthemonkey"
+   ],
+   "1396": [
+    0,
+    3,
+    3,
+    5,
+    "ability_bullrush"
+   ],
+   "1397": [
+    0,
+    6,
+    3,
+    5,
+    "inv_misc_monsterclaw_03"
+   ],
+   "1621": [
+    2,
+    2,
+    2,
+    2,
+    "ability_racial_bloodrage"
+   ],
+   "1622": [
+    2,
+    2,
+    3,
+    5,
+    "spell_shadow_twilight"
+   ],
+   "1625": [
+    0,
+    2,
+    3,
+    2,
+    "ability_hunter_beastsoothe"
+   ],
+   "90092": [
+    2,
+    1,
+    2,
+    5,
+    "inv_misc_head_dragon_black"
+   ],
+   "90093": [
+    2,
+    4,
+    2,
+    5,
+    "ability_dualwield"
+   ],
+   "90094": [
+    2,
+    4,
+    1,
+    2,
+    "ability_ensnare"
+   ],
+   "90095": [
+    2,
+    5,
+    1,
+    2,
+    "ability_hunter_resourcefulness"
+   ],
+   "90096": [
+    2,
+    5,
+    2,
+    2,
+    "ability_hunter_swiftstrike"
+   ],
+   "90097": [
+    2,
+    5,
+    3,
+    2,
+    "ability_hunter_mastertactitian"
+   ],
+   "90098": [
+    2,
+    5,
+    4,
+    1,
+    "ability_hunter_pet_tallstrider"
+   ],
+   "90099": [
+    2,
+    7,
+    2,
+    1,
+    "ability_gouge"
+   ],
+   "90100": [
+    1,
+    2,
+    3,
+    5,
+    "ability_hunter_zenarchery"
+   ],
+   "90101": [
+    1,
+    2,
+    1,
+    3,
+    "ability_hunter_quickshot"
+   ],
+   "90102": [
+    1,
+    3,
+    1,
+    2,
+    "ability_hunter_rapidkilling"
+   ],
+   "90103": [
+    1,
+    5,
+    1,
+    2,
+    "ability_hunter_rapidregeneration"
+   ],
+   "90104": [
+    1,
+    3,
+    4,
+    1,
+    "ability_mount_whitedirewolf"
+   ],
+   "90105": [
+    0,
+    2,
+    1,
+    2,
+    "inv_weapon_crossbow_10"
+   ],
+   "90106": [
+    0,
+    4,
+    4,
+    1,
+    "ability_hunter_animalhandler"
+   ],
+   "90107": [
+    0,
+    4,
+    1,
+    2,
+    "ability_hunter_mendpet"
+   ]
+  },
+  "rogue": {
+   "175": [
+    1,
+    3,
+    2,
+    1,
+    "ability_warrior_challange"
+   ],
+   "176": [
+    2,
+    5,
+    3,
+    1,
+    "spell_shadow_lifedrain"
+   ],
+   "181": [
+    1,
+    2,
+    3,
+    3,
+    "ability_marksmanship"
+   ],
+   "186": [
+    1,
+    1,
+    3,
+    5,
+    "spell_nature_invisibilty"
+   ],
+   "187": [
+    1,
+    2,
+    2,
+    3,
+    "ability_parry"
+   ],
+   "201": [
+    1,
+    1,
+    2,
+    2,
+    "spell_shadow_ritualofsacrifice"
+   ],
+   "203": [
+    0,
+    1,
+    1,
+    3,
+    "ability_gouge"
+   ],
+   "204": [
+    1,
+    3,
+    1,
+    2,
+    "spell_shadow_shadowward"
+   ],
+   "205": [
+    1,
+    7,
+    2,
+    1,
+    "spell_shadow_shadowworddominate"
+   ],
+   "206": [
+    1,
+    4,
+    1,
+    2,
+    "ability_kick"
+   ],
+   "221": [
+    1,
+    5,
+    3,
+    2,
+    "ability_dualwield"
+   ],
+   "222": [
+    1,
+    2,
+    4,
+    2,
+    "ability_rogue_sprint"
+   ],
+   "223": [
+    1,
+    5,
+    2,
+    1,
+    "ability_warrior_punishingblow"
+   ],
+   "241": [
+    2,
+    1,
+    2,
+    3,
+    "spell_shadow_charm"
+   ],
+   "244": [
+    2,
+    2,
+    1,
+    3,
+    "ability_stealth"
+   ],
+   "245": [
+    2,
+    3,
+    1,
+    3,
+    "spell_shadow_fumble"
+   ],
+   "246": [
+    2,
+    1,
+    1,
+    3,
+    "spell_nature_mirrorimage"
+   ],
+   "247": [
+    2,
+    4,
+    2,
+    2,
+    "spell_magic_lesserinvisibilty"
+   ],
+   "261": [
+    2,
+    1,
+    3,
+    5,
+    "ability_warrior_warcry"
+   ],
+   "263": [
+    2,
+    2,
+    4,
+    3,
+    "ability_rogue_ambush"
+   ],
+   "264": [
+    2,
+    5,
+    2,
+    1,
+    "spell_shadow_antishadow"
+   ],
+   "265": [
+    2,
+    2,
+    2,
+    2,
+    "spell_shadow_summonsuccubus"
+   ],
+   "268": [
+    0,
+    4,
+    3,
+    5,
+    "ability_poisons"
+   ],
+   "269": [
+    0,
+    3,
+    3,
+    2,
+    "ability_criticalstrike"
+   ],
+   "270": [
+    0,
+    1,
+    3,
+    5,
+    "ability_racial_bloodrage"
+   ],
+   "272": [
+    0,
+    1,
+    2,
+    2,
+    "ability_fiegndead"
+   ],
+   "273": [
+    0,
+    2,
+    1,
+    3,
+    "ability_druid_disembowel"
+   ],
+   "276": [
+    1,
+    1,
+    1,
+    3,
+    "ability_rogue_eviscerate"
+   ],
+   "277": [
+    0,
+    2,
+    4,
+    3,
+    "ability_rogue_slicedice"
+   ],
+   "278": [
+    0,
+    2,
+    2,
+    2,
+    "ability_warrior_riposte"
+   ],
+   "279": [
+    0,
+    5,
+    3,
+    2,
+    "ability_rogue_kidneyshot"
+   ],
+   "280": [
+    0,
+    4,
+    2,
+    1,
+    "spell_ice_lament"
+   ],
+   "281": [
+    0,
+    5,
+    1,
+    5,
+    "ability_warrior_decisivestrike"
+   ],
+   "283": [
+    0,
+    6,
+    3,
+    3,
+    "spell_shadow_chilltouch"
+   ],
+   "303": [
+    2,
+    4,
+    1,
+    1,
+    "spell_shadow_curse"
+   ],
+   "381": [
+    2,
+    3,
+    2,
+    1,
+    "spell_shadow_possession"
+   ],
+   "382": [
+    0,
+    3,
+    1,
+    2,
+    "spell_nature_earthbindtotem"
+   ],
+   "682": [
+    0,
+    4,
+    1,
+    5,
+    "ability_rogue_feigndeath"
+   ],
+   "1122": [
+    1,
+    4,
+    4,
+    3,
+    "ability_racial_avatar"
+   ],
+   "1123": [
+    2,
+    3,
+    3,
+    3,
+    "inv_sword_17"
+   ],
+   "1701": [
+    2,
+    5,
+    1,
+    2,
+    "ability_ambush"
+   ],
+   "1703": [
+    1,
+    4,
+    3,
+    2,
+    "spell_holy_blessingofstrength"
+   ],
+   "90110": [
+    1,
+    2,
+    1,
+    3,
+    "ability_backstab"
+   ],
+   "90111": [
+    1,
+    4,
+    2,
+    1,
+    "inv_sword_35"
+   ],
+   "90112": [
+    1,
+    5,
+    1,
+    5,
+    "inv_sword_27"
+   ],
+   "90113": [
+    0,
+    7,
+    2,
+    1,
+    "ability_rogue_deadlybrew"
+   ],
+   "90114": [
+    0,
+    5,
+    2,
+    1,
+    "inv_sword_31"
+   ],
+   "90115": [
+    2,
+    2,
+    3,
+    2,
+    "ability_sap"
+   ],
+   "95011": [
+    0,
+    3,
+    2,
+    1,
+    "ability_rogue_rupture"
+   ],
+   "95012": [
+    1,
+    3,
+    3,
+    2,
+    "ability_rogue_fleetfooted"
+   ],
+   "95013": [
+    1,
+    6,
+    1,
+    5,
+    "ability_rogue_restlessblades"
+   ],
+   "95014": [
+    2,
+    4,
+    3,
+    2,
+    "ability_rogue_blackjack"
+   ],
+   "95015": [
+    2,
+    6,
+    1,
+    5,
+    "inv_sword_32"
+   ],
+   "95016": [
+    2,
+    7,
+    1,
+    1,
+    "ability_creature_cursed_02"
+   ]
+  },
+  "priest": {
+   "321": [
+    0,
+    2,
+    4,
+    2,
+    "spell_nature_tranquility"
+   ],
+   "322": [
+    0,
+    7,
+    2,
+    1,
+    "spell_holy_powerinfusion"
+   ],
+   "341": [
+    0,
+    3,
+    1,
+    3,
+    "ability_hibernation"
+   ],
+   "343": [
+    0,
+    3,
+    3,
+    3,
+    "spell_holy_powerwordshield"
+   ],
+   "345": [
+    0,
+    1,
+    2,
+    2,
+    "inv_wand_01"
+   ],
+   "346": [
+    0,
+    4,
+    1,
+    3,
+    "spell_holy_innerfire"
+   ],
+   "347": [
+    0,
+    3,
+    4,
+    3,
+    "spell_nature_sleep"
+   ],
+   "348": [
+    0,
+    3,
+    2,
+    1,
+    "spell_frost_windwalkon"
+   ],
+   "350": [
+    0,
+    4,
+    2,
+    2,
+    "spell_shadow_manaburn"
+   ],
+   "352": [
+    0,
+    2,
+    1,
+    3,
+    "spell_nature_manaregentotem"
+   ],
+   "361": [
+    1,
+    3,
+    4,
+    3,
+    "spell_holy_layonhands"
+   ],
+   "401": [
+    1,
+    1,
+    3,
+    5,
+    "spell_holy_sealofsalvation"
+   ],
+   "402": [
+    1,
+    5,
+    3,
+    5,
+    "spell_holy_spiritualguidence"
+   ],
+   "403": [
+    1,
+    4,
+    3,
+    2,
+    "spell_holy_searinglightpriest"
+   ],
+   "404": [
+    1,
+    6,
+    3,
+    3,
+    "spell_nature_moonglow"
+   ],
+   "406": [
+    1,
+    1,
+    2,
+    3,
+    "spell_holy_renew"
+   ],
+   "408": [
+    1,
+    4,
+    2,
+    3,
+    "spell_holy_heal02"
+   ],
+   "411": [
+    1,
+    2,
+    2,
+    5,
+    "spell_holy_spellwarding"
+   ],
+   "442": [
+    1,
+    3,
+    1,
+    1,
+    "spell_holy_holynova"
+   ],
+   "461": [
+    2,
+    4,
+    3,
+    3,
+    "spell_shadow_blackplague"
+   ],
+   "462": [
+    2,
+    6,
+    3,
+    5,
+    "spell_shadow_twilight"
+   ],
+   "463": [
+    2,
+    1,
+    1,
+    5,
+    "spell_shadow_burningspirit"
+   ],
+   "464": [
+    2,
+    1,
+    2,
+    5,
+    "spell_shadow_gathershadows"
+   ],
+   "465": [
+    2,
+    1,
+    3,
+    5,
+    "spell_shadow_requiem"
+   ],
+   "481": [
+    2,
+    2,
+    1,
+    5,
+    "spell_shadow_unholyfrenzy"
+   ],
+   "482": [
+    2,
+    2,
+    3,
+    2,
+    "spell_shadow_shadowwordpain"
+   ],
+   "484": [
+    2,
+    4,
+    2,
+    1,
+    "spell_shadow_unsummonbuilding"
+   ],
+   "501": [
+    2,
+    3,
+    3,
+    1,
+    "spell_shadow_siphonmana"
+   ],
+   "521": [
+    2,
+    7,
+    2,
+    1,
+    "spell_shadow_shadowform"
+   ],
+   "541": [
+    2,
+    5,
+    1,
+    1,
+    "spell_shadow_impphaseshift"
+   ],
+   "542": [
+    2,
+    3,
+    2,
+    2,
+    "spell_shadow_psychicscream"
+   ],
+   "881": [
+    2,
+    2,
+    4,
+    2,
+    "spell_shadow_chilltouch"
+   ],
+   "1181": [
+    1,
+    2,
+    3,
+    5,
+    "spell_holy_sealofwrath"
+   ],
+   "1201": [
+    0,
+    2,
+    3,
+    5,
+    "spell_nature_enchantarmor"
+   ],
+   "1561": [
+    1,
+    5,
+    2,
+    1,
+    "inv_enchant_essenceeternallarge"
+   ],
+   "1635": [
+    1,
+    4,
+    1,
+    2,
+    "spell_holy_purify"
+   ],
+   "1636": [
+    1,
+    3,
+    2,
+    3,
+    "spell_holy_blessedrecovery"
+   ],
+   "90020": [
+    0,
+    1,
+    1,
+    5,
+    "spell_holy_searinglight"
+   ],
+   "90021": [
+    0,
+    1,
+    3,
+    5,
+    "spell_holy_sealofvengeance"
+   ],
+   "90022": [
+    0,
+    2,
+    2,
+    3,
+    "spell_holy_divineillumination"
+   ],
+   "90023": [
+    0,
+    4,
+    3,
+    1,
+    "spell_holy_pureofheart"
+   ],
+   "90024": [
+    0,
+    5,
+    2,
+    1,
+    "spell_holy_penance"
+   ],
+   "90025": [
+    0,
+    5,
+    3,
+    5,
+    "spell_holy_holyprotection"
+   ],
+   "90026": [
+    0,
+    6,
+    3,
+    3,
+    "spell_holy_devineaegis"
+   ],
+   "90027": [
+    1,
+    1,
+    1,
+    3,
+    "spell_holy_healingfocus"
+   ],
+   "90029": [
+    1,
+    5,
+    1,
+    2,
+    "inv_scroll_07"
+   ],
+   "90030": [
+    1,
+    7,
+    2,
+    1,
+    "spell_holy_prayerofmendingtga"
+   ],
+   "90031": [
+    2,
+    3,
+    4,
+    2,
+    "spell_shadow_soulleech_2"
+   ],
+   "90032": [
+    2,
+    5,
+    3,
+    2,
+    "spell_shadow_devouringplague"
+   ],
+   "90033": [
+    2,
+    6,
+    1,
+    2,
+    "spell_shadow_demonicfortitude"
+   ],
+   "94004": [
+    2,
+    4,
+    1,
+    5,
+    "spell_warlock_demonsoul"
+   ],
+   "95007": [
+    1,
+    4,
+    4,
+    1,
+    "spell_holy_blindingheal"
+   ]
+  },
+  "shaman": {
+   "561": [
+    0,
+    2,
+    4,
+    3,
+    "spell_fire_immolation"
+   ],
+   "563": [
+    0,
+    1,
+    3,
+    5,
+    "spell_nature_earthshock"
+   ],
+   "564": [
+    0,
+    1,
+    2,
+    5,
+    "spell_nature_wispsplode"
+   ],
+   "565": [
+    0,
+    6,
+    3,
+    5,
+    "spell_fire_volcano"
+   ],
+   "572": [
+    1,
+    1,
+    1,
+    2,
+    "spell_nature_stoneclawtotem"
+   ],
+   "574": [
+    0,
+    3,
+    1,
+    1,
+    "spell_shadow_manaburn"
+   ],
+   "575": [
+    0,
+    2,
+    2,
+    5,
+    "spell_frost_frostward"
+   ],
+   "581": [
+    2,
+    3,
+    1,
+    3,
+    "spell_nature_undyingstrength"
+   ],
+   "586": [
+    2,
+    1,
+    2,
+    5,
+    "spell_nature_magicimmunity"
+   ],
+   "587": [
+    2,
+    3,
+    2,
+    3,
+    "spell_nature_healingwavelesser"
+   ],
+   "588": [
+    2,
+    4,
+    2,
+    5,
+    "spell_nature_manaregentotem"
+   ],
+   "589": [
+    2,
+    2,
+    4,
+    2,
+    "spell_nature_reincarnation"
+   ],
+   "590": [
+    2,
+    4,
+    3,
+    1,
+    "spell_frost_summonwaterelemental"
+   ],
+   "591": [
+    2,
+    5,
+    3,
+    1,
+    "spell_nature_ravenform"
+   ],
+   "592": [
+    2,
+    6,
+    3,
+    5,
+    "spell_frost_wizardmark"
+   ],
+   "593": [
+    2,
+    1,
+    3,
+    5,
+    "spell_frost_manarecharge"
+   ],
+   "594": [
+    2,
+    4,
+    1,
+    5,
+    "spell_nature_tranquility"
+   ],
+   "595": [
+    2,
+    2,
+    3,
+    5,
+    "spell_nature_moonglow"
+   ],
+   "601": [
+    1,
+    3,
+    4,
+    3,
+    "spell_nature_mirrorimage"
+   ],
+   "602": [
+    1,
+    4,
+    2,
+    5,
+    "ability_ghoulfrenzy"
+   ],
+   "605": [
+    1,
+    4,
+    3,
+    2,
+    "spell_nature_spiritwolf"
+   ],
+   "607": [
+    1,
+    2,
+    4,
+    3,
+    "spell_nature_lightningshield"
+   ],
+   "609": [
+    1,
+    2,
+    1,
+    2,
+    "spell_nature_stoneskintotem"
+   ],
+   "611": [
+    1,
+    3,
+    1,
+    3,
+    "spell_fire_flametounge"
+   ],
+   "613": [
+    1,
+    1,
+    2,
+    5,
+    "ability_thunderbolt"
+   ],
+   "614": [
+    1,
+    1,
+    3,
+    5,
+    "spell_shadow_grimward"
+   ],
+   "615": [
+    1,
+    4,
+    1,
+    5,
+    "spell_holy_devotion"
+   ],
+   "901": [
+    1,
+    4,
+    4,
+    1,
+    "ability_shaman_stormstrike"
+   ],
+   "1640": [
+    0,
+    3,
+    2,
+    3,
+    "spell_nature_spiritarmor"
+   ],
+   "1641": [
+    0,
+    5,
+    1,
+    2,
+    "spell_nature_stormreach"
+   ],
+   "1642": [
+    0,
+    4,
+    2,
+    3,
+    "spell_nature_eyeofthestorm"
+   ],
+   "1645": [
+    0,
+    2,
+    1,
+    3,
+    "spell_fire_elementaldevastation"
+   ],
+   "1646": [
+    2,
+    2,
+    2,
+    3,
+    "spell_nature_healingtouch"
+   ],
+   "1648": [
+    2,
+    5,
+    2,
+    3,
+    "spell_nature_healingway"
+   ],
+   "90071": [
+    0,
+    5,
+    3,
+    3,
+    "spell_nature_lightningoverload"
+   ],
+   "90072": [
+    0,
+    2,
+    3,
+    3,
+    "spell_lightning_lightningbolt01"
+   ],
+   "90073": [
+    0,
+    4,
+    4,
+    1,
+    "spell_nature_stranglevines"
+   ],
+   "90074": [
+    1,
+    3,
+    3,
+    1,
+    "spell_nature_elementalabsorption"
+   ],
+   "90075": [
+    1,
+    2,
+    2,
+    3,
+    "spell_nature_mentalquickness"
+   ],
+   "90076": [
+    1,
+    5,
+    1,
+    1,
+    "ability_parry"
+   ],
+   "90077": [
+    1,
+    5,
+    3,
+    2,
+    "spell_shaman_improvedstormstrike"
+   ],
+   "90078": [
+    1,
+    6,
+    3,
+    5,
+    "spell_shaman_maelstromweapon"
+   ],
+   "90079": [
+    1,
+    5,
+    2,
+    2,
+    "spell_nature_sleep"
+   ],
+   "90080": [
+    1,
+    7,
+    2,
+    1,
+    "spell_nature_bloodlust"
+   ],
+   "90081": [
+    2,
+    2,
+    1,
+    3,
+    "spell_nature_sleep"
+   ],
+   "90082": [
+    2,
+    3,
+    3,
+    1,
+    "ability_shaman_watershield"
+   ],
+   "90083": [
+    2,
+    7,
+    2,
+    1,
+    "spell_nature_riptide"
+   ],
+   "94005": [
+    0,
+    4,
+    1,
+    2,
+    "spell_fire_sealoffire"
+   ],
+   "94006": [
+    0,
+    7,
+    2,
+    1,
+    "spell_nature_unrelentingstorm"
+   ],
+   "95017": [
+    0,
+    5,
+    2,
+    1,
+    "spell_nature_callstorm"
+   ]
+  },
+  "mage": {
+   "23": [
+    1,
+    3,
+    1,
+    3,
+    "spell_fire_fire"
+   ],
+   "24": [
+    1,
+    4,
+    2,
+    2,
+    "spell_fire_firearmor"
+   ],
+   "25": [
+    1,
+    4,
+    1,
+    3,
+    "spell_fire_soulburn"
+   ],
+   "26": [
+    1,
+    1,
+    3,
+    5,
+    "spell_fire_flamebolt"
+   ],
+   "27": [
+    1,
+    2,
+    2,
+    2,
+    "spell_fire_flare"
+   ],
+   "29": [
+    1,
+    3,
+    3,
+    1,
+    "spell_fire_fireball02"
+   ],
+   "30": [
+    1,
+    2,
+    3,
+    3,
+    "spell_fire_meteorstorm"
+   ],
+   "31": [
+    1,
+    3,
+    2,
+    3,
+    "spell_fire_selfdestruct"
+   ],
+   "32": [
+    1,
+    5,
+    3,
+    1,
+    "spell_holy_excorcism_02"
+   ],
+   "33": [
+    1,
+    5,
+    2,
+    3,
+    "spell_nature_wispheal"
+   ],
+   "34": [
+    1,
+    2,
+    1,
+    5,
+    "spell_fire_incinerate"
+   ],
+   "35": [
+    1,
+    6,
+    3,
+    3,
+    "spell_fire_immolation"
+   ],
+   "36": [
+    1,
+    7,
+    2,
+    1,
+    "spell_fire_sealoffire"
+   ],
+   "37": [
+    2,
+    1,
+    2,
+    5,
+    "spell_frost_frostbolt02"
+   ],
+   "38": [
+    2,
+    2,
+    2,
+    3,
+    "spell_frost_frostarmor"
+   ],
+   "62": [
+    2,
+    2,
+    3,
+    2,
+    "spell_frost_freezingbreath"
+   ],
+   "63": [
+    2,
+    3,
+    2,
+    3,
+    "spell_frost_icestorm"
+   ],
+   "64": [
+    2,
+    5,
+    1,
+    3,
+    "spell_frost_glacier"
+   ],
+   "65": [
+    2,
+    2,
+    4,
+    3,
+    "spell_frost_wisp"
+   ],
+   "66": [
+    2,
+    3,
+    1,
+    3,
+    "spell_frost_stun"
+   ],
+   "67": [
+    2,
+    4,
+    4,
+    3,
+    "spell_frost_frostshock"
+   ],
+   "68": [
+    2,
+    6,
+    3,
+    5,
+    "spell_frost_chillingblast"
+   ],
+   "69": [
+    2,
+    5,
+    2,
+    1,
+    "spell_frost_wizardmark"
+   ],
+   "70": [
+    2,
+    1,
+    1,
+    2,
+    "spell_frost_frostward"
+   ],
+   "71": [
+    2,
+    7,
+    2,
+    1,
+    "spell_ice_lament"
+   ],
+   "72": [
+    2,
+    4,
+    2,
+    1,
+    "spell_frost_frost"
+   ],
+   "73": [
+    2,
+    2,
+    1,
+    5,
+    "spell_frost_iceshard"
+   ],
+   "74": [
+    0,
+    2,
+    1,
+    2,
+    "spell_holy_dispelmagic"
+   ],
+   "75": [
+    0,
+    2,
+    3,
+    5,
+    "spell_shadow_manaburn"
+   ],
+   "77": [
+    0,
+    5,
+    3,
+    5,
+    "spell_shadow_charm"
+   ],
+   "78": [
+    0,
+    1,
+    1,
+    2,
+    "inv_wand_01"
+   ],
+   "80": [
+    0,
+    1,
+    2,
+    5,
+    "spell_nature_starfall"
+   ],
+   "81": [
+    0,
+    3,
+    2,
+    3,
+    "spell_nature_wispsplode"
+   ],
+   "83": [
+    0,
+    4,
+    1,
+    2,
+    "spell_shadow_detectlesserinvisibility"
+   ],
+   "85": [
+    0,
+    1,
+    3,
+    3,
+    "spell_arcane_arcaneresilience"
+   ],
+   "86": [
+    0,
+    5,
+    2,
+    1,
+    "spell_nature_enchantarmor"
+   ],
+   "87": [
+    0,
+    7,
+    2,
+    1,
+    "spell_nature_lightning"
+   ],
+   "88": [
+    0,
+    4,
+    2,
+    2,
+    "spell_frost_iceshock"
+   ],
+   "421": [
+    0,
+    6,
+    3,
+    3,
+    "spell_shadow_teleport"
+   ],
+   "741": [
+    2,
+    4,
+    1,
+    2,
+    "spell_shadow_darkritual"
+   ],
+   "1141": [
+    1,
+    1,
+    2,
+    5,
+    "spell_fire_flameshock"
+   ],
+   "1142": [
+    0,
+    4,
+    3,
+    3,
+    "spell_shadow_siphonmana"
+   ],
+   "1639": [
+    1,
+    4,
+    4,
+    3,
+    "spell_fire_masterofelements"
+   ],
+   "1649": [
+    2,
+    1,
+    3,
+    3,
+    "spell_ice_magicdamage"
+   ],
+   "1650": [
+    0,
+    2,
+    2,
+    2,
+    "spell_nature_astralrecalgroup"
+   ],
+   "90004": [
+    2,
+    3,
+    3,
+    1,
+    "spell_frost_frostblast"
+   ],
+   "90010": [
+    2,
+    5,
+    3,
+    2,
+    "ability_mage_wintersgrasp"
+   ],
+   "90041": [
+    0,
+    3,
+    1,
+    2,
+    "inv_ability_mage_radiantspark"
+   ],
+   "90042": [
+    0,
+    2,
+    4,
+    2,
+    "ability_mage_missilebarrage"
+   ],
+   "90043": [
+    0,
+    3,
+    4,
+    1,
+    "spell_arcane_blast"
+   ],
+   "94007": [
+    0,
+    4,
+    4,
+    1,
+    "ability_mage_netherwindpresence"
+   ],
+   "94008": [
+    1,
+    3,
+    4,
+    2,
+    "spell_fire_lavaspawn"
+   ],
+   "94009": [
+    1,
+    4,
+    3,
+    1,
+    "spell_fire_firebolt"
+   ]
+  },
+  "warlock": {
+   "941": [
+    2,
+    2,
+    2,
+    3,
+    "spell_fire_windsofwoe"
+   ],
+   "943": [
+    2,
+    1,
+    3,
+    5,
+    "spell_shadow_deathpact"
+   ],
+   "944": [
+    2,
+    1,
+    2,
+    5,
+    "spell_shadow_shadowbolt"
+   ],
+   "963": [
+    2,
+    3,
+    3,
+    1,
+    "spell_shadow_scourgebuild"
+   ],
+   "964": [
+    2,
+    1,
+    1,
+    2,
+    "spell_shadow_corpseexplode"
+   ],
+   "967": [
+    2,
+    3,
+    2,
+    5,
+    "spell_shadow_shadowwordpain"
+   ],
+   "968": [
+    2,
+    4,
+    3,
+    1,
+    "spell_fire_fireball"
+   ],
+   "982": [
+    2,
+    2,
+    3,
+    5,
+    "spell_fire_fire"
+   ],
+   "985": [
+    2,
+    4,
+    1,
+    3,
+    "spell_fire_lavaspawn"
+   ],
+   "986": [
+    2,
+    5,
+    1,
+    2,
+    "spell_fire_volcano"
+   ],
+   "1001": [
+    0,
+    3,
+    2,
+    3,
+    "spell_shadow_fingerofdeath"
+   ],
+   "1002": [
+    0,
+    4,
+    2,
+    2,
+    "spell_shadow_twilight"
+   ],
+   "1003": [
+    0,
+    1,
+    3,
+    5,
+    "spell_shadow_abominationexplosion"
+   ],
+   "1005": [
+    0,
+    1,
+    2,
+    5,
+    "spell_shadow_unsummonbuilding"
+   ],
+   "1007": [
+    0,
+    1,
+    1,
+    2,
+    "spell_shadow_burningspirit"
+   ],
+   "1041": [
+    0,
+    5,
+    2,
+    1,
+    "spell_shadow_requiem"
+   ],
+   "1042": [
+    0,
+    6,
+    3,
+    5,
+    "spell_shadow_shadetruesight"
+   ],
+   "1061": [
+    0,
+    3,
+    3,
+    1,
+    "spell_shadow_contagion"
+   ],
+   "1081": [
+    0,
+    4,
+    3,
+    1,
+    "spell_shadow_grimward"
+   ],
+   "1222": [
+    1,
+    1,
+    2,
+    3,
+    "spell_shadow_summonimp"
+   ],
+   "1223": [
+    1,
+    1,
+    3,
+    5,
+    "spell_shadow_metamorphosis"
+   ],
+   "1224": [
+    1,
+    1,
+    1,
+    2,
+    "spell_shadow_lifedrain"
+   ],
+   "1225": [
+    1,
+    2,
+    2,
+    3,
+    "spell_shadow_summonvoidwalker"
+   ],
+   "1226": [
+    1,
+    4,
+    3,
+    1,
+    "spell_nature_removecurse"
+   ],
+   "1227": [
+    1,
+    3,
+    3,
+    2,
+    "spell_shadow_impphaseshift"
+   ],
+   "1244": [
+    1,
+    6,
+    3,
+    5,
+    "spell_shadow_shadowpact"
+   ],
+   "1262": [
+    1,
+    1,
+    4,
+    5,
+    "spell_shadow_shadowworddominate"
+   ],
+   "1281": [
+    1,
+    3,
+    2,
+    1,
+    "spell_shadow_psychicscream"
+   ],
+   "1282": [
+    1,
+    5,
+    2,
+    1,
+    "spell_shadow_gathershadows"
+   ],
+   "90200": [
+    1,
+    5,
+    3,
+    3,
+    "spell_shadow_improvedvampiricembrace"
+   ],
+   "90201": [
+    1,
+    7,
+    2,
+    1,
+    "inv_ability_soulharvesterwarlock_demonicsoul"
+   ],
+   "90202": [
+    2,
+    2,
+    1,
+    5,
+    "ability_mage_moltenarmor"
+   ],
+   "90203": [
+    2,
+    4,
+    2,
+    3,
+    "spell_fire_soulburn"
+   ],
+   "90204": [
+    2,
+    7,
+    2,
+    1,
+    "spell_fire_burnout"
+   ],
+   "90205": [
+    2,
+    5,
+    3,
+    3,
+    "spell_fire_meteorstorm"
+   ],
+   "90206": [
+    2,
+    6,
+    3,
+    5,
+    "spell_fire_playingwithfire"
+   ],
+   "90207": [
+    2,
+    5,
+    2,
+    1,
+    "ability_warlock_baneofhavoc"
+   ],
+   "90209": [
+    0,
+    2,
+    3,
+    3,
+    "spell_shadow_haunting"
+   ],
+   "90210": [
+    0,
+    3,
+    1,
+    2,
+    "spell_shadow_curseofsargeras"
+   ],
+   "90212": [
+    0,
+    4,
+    1,
+    5,
+    "spell_shadow_focusedpower"
+   ],
+   "90213": [
+    0,
+    5,
+    3,
+    3,
+    "spell_shadow_lifedrain02"
+   ],
+   "90214": [
+    0,
+    7,
+    2,
+    1,
+    "ability_deathknight_hemorrhagicfever"
+   ],
+   "90215": [
+    1,
+    4,
+    1,
+    2,
+    "spell_fire_fireball02"
+   ],
+   "90216": [
+    1,
+    2,
+    1,
+    2,
+    "spell_shadow_ragingscream"
+   ],
+   "90217": [
+    1,
+    2,
+    4,
+    2,
+    "spell_shadow_felmending"
+   ],
+   "90218": [
+    1,
+    2,
+    3,
+    3,
+    "spell_shadow_demonictactics"
+   ],
+   "90219": [
+    1,
+    4,
+    4,
+    3,
+    "ability_demonhunter_chaoticimprint_fire"
+   ],
+   "90220": [
+    1,
+    3,
+    1,
+    3,
+    "ability_warlock_randomizesuccubusincubus"
+   ],
+   "90221": [
+    1,
+    5,
+    1,
+    3,
+    "spell_shadow_summonfelhunter"
+   ],
+   "90222": [
+    0,
+    3,
+    4,
+    3,
+    "spell_shadow_unstableaffliction_2"
+   ],
+   "94010": [
+    0,
+    2,
+    1,
+    2,
+    "spell_shadow_callofbone"
+   ],
+   "94011": [
+    0,
+    2,
+    2,
+    2,
+    "inv_elemental_primal_shadow"
+   ]
+  },
+  "druid": {
+   "762": [
+    0,
+    1,
+    2,
+    5,
+    "spell_nature_abolishmagic"
+   ],
+   "763": [
+    0,
+    2,
+    2,
+    2,
+    "spell_nature_starfall"
+   ],
+   "764": [
+    0,
+    2,
+    4,
+    2,
+    "spell_nature_naturetouchgrow"
+   ],
+   "781": [
+    2,
+    2,
+    3,
+    3,
+    "spell_nature_wispsplode"
+   ],
+   "783": [
+    0,
+    2,
+    1,
+    3,
+    "spell_nature_sentinal"
+   ],
+   "784": [
+    0,
+    4,
+    3,
+    5,
+    "spell_arcane_starfire"
+   ],
+   "789": [
+    0,
+    5,
+    2,
+    1,
+    "spell_nature_naturesblessing"
+   ],
+   "790": [
+    0,
+    6,
+    2,
+    5,
+    "spell_nature_moonglow"
+   ],
+   "792": [
+    0,
+    4,
+    2,
+    5,
+    "spell_nature_purge"
+   ],
+   "793": [
+    0,
+    7,
+    2,
+    1,
+    "spell_nature_forceofnature"
+   ],
+   "794": [
+    1,
+    2,
+    4,
+    3,
+    "inv_misc_pelt_bear_03"
+   ],
+   "796": [
+    1,
+    1,
+    2,
+    5,
+    "ability_hunter_pet_hyena"
+   ],
+   "797": [
+    1,
+    2,
+    3,
+    2,
+    "ability_druid_bash"
+   ],
+   "798": [
+    1,
+    3,
+    4,
+    2,
+    "inv_misc_monsterclaw_04"
+   ],
+   "799": [
+    1,
+    2,
+    2,
+    3,
+    "ability_ambush"
+   ],
+   "801": [
+    1,
+    4,
+    4,
+    2,
+    "ability_ghoulfrenzy"
+   ],
+   "802": [
+    1,
+    3,
+    1,
+    3,
+    "spell_shadow_vampiricaura"
+   ],
+   "803": [
+    1,
+    4,
+    1,
+    3,
+    "ability_hunter_pet_cat"
+   ],
+   "804": [
+    1,
+    3,
+    3,
+    1,
+    "ability_hunter_pet_bear"
+   ],
+   "805": [
+    1,
+    3,
+    2,
+    2,
+    "ability_druid_ravage"
+   ],
+   "808": [
+    2,
+    1,
+    3,
+    5,
+    "spell_holy_blessingofagility"
+   ],
+   "809": [
+    1,
+    5,
+    2,
+    1,
+    "spell_nature_unyeildingstamina"
+   ],
+   "822": [
+    1,
+    1,
+    3,
+    5,
+    "spell_holy_blessingofstamina"
+   ],
+   "823": [
+    2,
+    1,
+    2,
+    5,
+    "spell_nature_healingwavegreater"
+   ],
+   "824": [
+    2,
+    2,
+    1,
+    5,
+    "spell_nature_healingtouch"
+   ],
+   "826": [
+    2,
+    6,
+    3,
+    5,
+    "spell_nature_resistnature"
+   ],
+   "827": [
+    0,
+    4,
+    1,
+    1,
+    "spell_nature_insectswarm"
+   ],
+   "828": [
+    2,
+    3,
+    3,
+    5,
+    "spell_nature_protectionformnature"
+   ],
+   "829": [
+    2,
+    2,
+    2,
+    3,
+    "spell_frost_windwalkon"
+   ],
+   "830": [
+    2,
+    4,
+    3,
+    3,
+    "spell_nature_rejuvenation"
+   ],
+   "831": [
+    2,
+    5,
+    1,
+    1,
+    "spell_nature_ravenform"
+   ],
+   "841": [
+    2,
+    3,
+    2,
+    3,
+    "ability_eyeoftheowl"
+   ],
+   "842": [
+    2,
+    5,
+    4,
+    2,
+    "spell_nature_tranquility"
+   ],
+   "843": [
+    2,
+    4,
+    2,
+    5,
+    "spell_holy_elunesgrace"
+   ],
+   "844": [
+    2,
+    4,
+    4,
+    1,
+    "inv_relics_idolofrejuvenation"
+   ],
+   "90050": [
+    0,
+    1,
+    3,
+    5,
+    "spell_arcane_arcane03"
+   ],
+   "90051": [
+    0,
+    2,
+    3,
+    2,
+    "inv_staff_01"
+   ],
+   "90052": [
+    0,
+    3,
+    3,
+    1,
+    "spell_nature_natureresistancetotem"
+   ],
+   "90054": [
+    0,
+    5,
+    3,
+    3,
+    "ability_druid_eclipse"
+   ],
+   "90055": [
+    0,
+    3,
+    1,
+    3,
+    "spell_nature_stranglevines"
+   ],
+   "90058": [
+    1,
+    7,
+    2,
+    1,
+    "ability_racial_cannibalize"
+   ],
+   "90059": [
+    1,
+    6,
+    1,
+    5,
+    "ability_druid_primalagression"
+   ],
+   "90060": [
+    1,
+    6,
+    4,
+    5,
+    "ability_bullrush"
+   ],
+   "90061": [
+    2,
+    7,
+    2,
+    1,
+    "ability_druid_flourish"
+   ],
+   "90062": [
+    2,
+    5,
+    2,
+    3,
+    "spell_nature_giftofthewaterspirit"
+   ],
+   "90065": [
+    1,
+    2,
+    1,
+    2,
+    "spell_nature_spiritwolf"
+   ],
+   "90066": [
+    0,
+    5,
+    1,
+    2,
+    "inv_misc_herb_15"
+   ],
+   "94012": [
+    1,
+    7,
+    3,
+    1,
+    "spell_druid_displacement"
+   ],
+   "94014": [
+    1,
+    5,
+    4,
+    2,
+    "ability_druid_predatoryinstincts"
+   ],
+   "95008": [
+    1,
+    4,
+    2,
+    1,
+    "ability_druid_lacerate"
+   ],
+   "95009": [
+    1,
+    4,
+    3,
+    1,
+    "spell_druid_savagery"
+   ],
+   "95010": [
+    2,
+    3,
+    4,
+    1,
+    "inv_misc_herb_felblossom"
+   ]
+  }
+ },
+ "builds": [
+  {
+   "cls": "warrior",
+   "spec": "arms",
+   "mode": "leveling",
+   "label": "Leveling",
+   "hrefs": [
+    "/en/talents/warrior/?build=2.warrior.124-3_130-2_127-3_126-2_641-3_131-2_137-1_121-3_90011-1_136-3_662-2_90012-2_133-1_168-2_135-1_157-5_94001-1_159-5_160-1_661-3_155-5"
+   ]
+  },
+  {
+   "cls": "warrior",
+   "spec": "arms",
+   "mode": "Dungeons",
+   "label": "Dungeons",
+   "hrefs": [
+    "/en/talents/warrior/?build=2.warrior.124-3_127-3_641-3_131-2_137-1_121-3_136-3_662-2_90012-2_133-1_90013-5_168-2_135-1_158-1_157-5_159-5_160-1_155-5_90015-1_1542-2&name=Arms+%C2%B7+Dungeons#talent-calculator"
+   ]
+  },
+  {
+   "cls": "warrior",
+   "spec": "arms",
+   "mode": "Raids",
+   "label": "Raids",
+   "hrefs": [
+    "/en/talents/warrior/?build=2.warrior.124-3_127-3_641-3_131-2_137-1_121-3_136-3_662-2_90012-2_133-1_90013-5_168-2_135-1_157-5_94001-2_159-5_155-5_90015-1_1542-2&name=Arms+%C2%B7+Raids#talent-calculator"
+   ]
+  },
+  {
+   "cls": "warrior",
+   "spec": "arms",
+   "mode": "PvP",
+   "label": "PvP",
+   "hrefs": [
+    "/en/talents/warrior/?build=2.warrior.130-3_127-3_126-2_641-3_131-2_137-1_121-3_90011-1_136-3_662-2_133-1_90013-5_129-3_135-1_157-5_159-5_160-1_661-2_155-5&name=Arms+%C2%B7+PvP#talent-calculator"
+   ]
+  },
+  {
+   "cls": "warrior",
+   "spec": "fury",
+   "mode": "leveling",
+   "label": "Leveling",
+   "hrefs": [
+    "/en/talents/warrior/?build=2.warrior.124-3_130-2_127-3_126-2_641-3_131-2_121-3_662-2_157-5_159-5_94002-3_661-2_155-5_1581-4_165-1_156-3_95019-2_167-1"
+   ]
+  },
+  {
+   "cls": "warrior",
+   "spec": "fury",
+   "mode": "Dungeons",
+   "label": "Dungeons",
+   "hrefs": [
+    "/en/talents/warrior/?build=2.warrior.124-2_127-3_126-2_641-3_131-2_137-1_121-3_662-2_157-5_159-5_94002-3_160-1_155-5_1581-5_90015-1_1542-1_165-1_156-3_95019-2_167-1&name=Fury+%C2%B7+Dungeons#talent-calculator"
+   ]
+  },
+  {
+   "cls": "warrior",
+   "spec": "fury",
+   "mode": "Raids",
+   "label": "Raids",
+   "hrefs": [
+    "/en/talents/warrior/?build=2.warrior.124-2_127-3_126-2_641-3_131-2_137-1_121-3_662-2_157-5_159-5_94002-3_155-5_1581-5_90015-1_1542-2_165-1_156-3_95019-2_167-1&name=Fury+%C2%B7+Raids#talent-calculator"
+   ]
+  },
+  {
+   "cls": "warrior",
+   "spec": "fury",
+   "mode": "PvP",
+   "label": "PvP",
+   "hrefs": [
+    "/en/talents/warrior/?build=2.warrior.130-3_127-3_126-2_641-3_131-2_137-1_121-3_157-5_159-5_160-1_661-3_155-5_1581-4_1542-2_165-1_94003-2_1543-2_156-3_167-1&name=Fury+%C2%B7+PvP#talent-calculator"
+   ]
+  },
+  {
+   "cls": "warrior",
+   "spec": "protection",
+   "mode": "leveling",
+   "label": "Leveling",
+   "hrefs": [
+    "/en/talents/warrior/?build=2.warrior.124-3_130-5_127-3_126-2_641-3_131-2_137-1_121-1_142-2_1601-5_138-5_147-3_128-3_153-1_90007-2_144-3_146-1_90008-1_152-1_90006-3_148-1"
+   ]
+  },
+  {
+   "cls": "warrior",
+   "spec": "protection",
+   "mode": "Dungeons",
+   "label": "Dungeons",
+   "hrefs": [
+    "/en/talents/warrior/?build=2.warrior.130-5_126-2_641-3_137-1_157-5_142-2_1601-5_138-2_147-3_128-3_153-1_90007-2_144-3_146-3_90008-1_152-1_90006-3_90009-5_148-1&name=Protection+%C2%B7+Dungeons#talent-calculator"
+   ]
+  },
+  {
+   "cls": "warrior",
+   "spec": "protection",
+   "mode": "Raids",
+   "label": "Raids",
+   "hrefs": [
+    "/en/talents/warrior/?build=2.warrior.130-5_641-3_131-2_137-1_157-5_142-2_1601-5_138-5_147-2_153-1_90007-2_144-3_146-3_150-2_152-1_90006-3_90009-5_148-1&name=Protection+%C2%B7+Raids#talent-calculator"
+   ]
+  },
+  {
+   "cls": "warrior",
+   "spec": "protection",
+   "mode": "PvP",
+   "label": "PvP",
+   "hrefs": [
+    "/en/talents/warrior/?build=2.warrior.130-5_126-2_641-3_137-1_158-1_157-5_1601-5_141-5_147-3_153-1_90007-2_151-3_90008-1_149-2_150-2_152-1_90006-3_90009-5_148-1&name=Protection+%C2%B7+PvP#talent-calculator"
+   ]
+  },
+  {
+   "cls": "paladin",
+   "spec": "holy",
+   "mode": "leveling",
+   "label": "Leveling",
+   "hrefs": [
+    "/en/talents/paladin/?build=2.paladin.1432-5_1444-3_90312-2_90310-5_90313-2_1433-1_1461-5_95001-1_1502-1_1627-5_90317-1_1403-5_1631-2_1411-3_90301-3_1633-3_1481-1_1632-2_90309-1"
+   ]
+  },
+  {
+   "cls": "paladin",
+   "spec": "holy",
+   "mode": "Dungeons",
+   "label": "Dungeons",
+   "hrefs": [
+    "/en/talents/paladin/?build=2.paladin.1432-5_1444-3_90312-2_90313-2_1433-1_1461-5_90321-2_90315-2_90314-2_95001-1_1502-1_95002-2_1627-5_90317-1_1449-5_1421-1_1425-2_90305-2_90308-1_1521-3_1407-3&name=Holy+%C2%B7+Dungeons#talent-calculator"
+   ]
+  },
+  {
+   "cls": "paladin",
+   "spec": "holy",
+   "mode": "Raids",
+   "label": "Raids",
+   "hrefs": [
+    "/en/talents/paladin/?build=2.paladin.1432-5_1450-2_1444-3_90312-2_90313-2_1433-1_1461-5_90321-1_90315-2_90314-2_95001-1_1502-1_95002-2_1627-5_90317-1_1449-5_1421-1_1425-2_90305-2_90308-1_1407-5&name=Holy+%C2%B7+Raids#talent-calculator"
+   ]
+  },
+  {
+   "cls": "paladin",
+   "spec": "holy",
+   "mode": "PvP",
+   "label": "PvP",
+   "hrefs": [
+    "/en/talents/paladin/?build=2.paladin.1432-5_1444-3_90312-2_90313-2_1433-1_1461-5_90315-2_90314-2_95001-1_1502-1_95002-2_1627-5_90317-1_1449-5_1421-4_1425-2_90305-2_90308-1_1521-3_1423-2&name=Holy+%C2%B7+PvP#talent-calculator"
+   ]
+  },
+  {
+   "cls": "paladin",
+   "spec": "protection",
+   "mode": "leveling",
+   "label": "Leveling",
+   "hrefs": [
+    "/en/talents/paladin/?build=2.paladin.1449-5_1421-5_1630-3_90305-1_90308-1_1424-2_90318-1_1501-3_1629-5_1430-1_90320-3_95004-1_1403-5_1407-5_1631-2_1411-3_90301-3_1634-1_90309-1"
+   ]
+  },
+  {
+   "cls": "paladin",
+   "spec": "protection",
+   "mode": "Dungeons",
+   "label": "Dungeons",
+   "hrefs": [
+    "/en/talents/paladin/?build=2.paladin.1450-5_90310-5_90313-2_90321-2_1449-2_1421-5_1630-3_90305-2_90308-1_1424-2_1423-3_90318-1_1501-3_1629-2_1430-1_90319-3_90320-3_95004-1_1403-5&name=Protection+%C2%B7+Dungeons#talent-calculator"
+   ]
+  },
+  {
+   "cls": "paladin",
+   "spec": "protection",
+   "mode": "Raids",
+   "label": "Raids",
+   "hrefs": [
+    "/en/talents/paladin/?build=2.paladin.1450-5_90310-5_1449-2_1421-5_1630-3_90305-2_90308-1_1424-2_1423-5_1501-3_1629-5_1430-1_90319-3_90320-3_95004-1_1403-5&name=Protection+%C2%B7+Raids#talent-calculator"
+   ]
+  },
+  {
+   "cls": "paladin",
+   "spec": "protection",
+   "mode": "PvP",
+   "label": "PvP",
+   "hrefs": [
+    "/en/talents/paladin/?build=2.paladin.1449-2_1421-5_1630-3_1425-2_90305-2_90308-1_1521-3_1424-2_1423-3_90318-1_95003-2_1430-1_90319-5_90320-3_95004-1_1407-5_1631-2_1411-3_1633-1_1628-2_1634-2&name=Protection+%C2%B7+PvP#talent-calculator"
+   ]
+  },
+  {
+   "cls": "paladin",
+   "spec": "retribution",
+   "mode": "leveling",
+   "label": "Leveling",
+   "hrefs": [
+    "/en/talents/paladin/?build=2.paladin.1432-4_1450-5_1444-3_90312-2_90313-1_1461-3_90314-2_1407-5_1631-2_1411-3_90301-3_1481-1_1634-2_1632-1_90309-1_1410-3_1441-1_1402-3_90302-5_95006-1"
+   ]
+  },
+  {
+   "cls": "paladin",
+   "spec": "retribution",
+   "mode": "Dungeons",
+   "label": "Dungeons",
+   "hrefs": [
+    "/en/talents/paladin/?build=2.paladin.1450-5_90310-5_90313-2_90321-2_1403-4_1407-5_1631-2_1411-3_90301-3_1633-3_1481-1_1634-2_90309-1_1410-3_1441-1_1402-3_90302-5_95006-1&name=Retribution+%C2%B7+Dungeons#talent-calculator"
+   ]
+  },
+  {
+   "cls": "paladin",
+   "spec": "retribution",
+   "mode": "Raids",
+   "label": "Raids",
+   "hrefs": [
+    "/en/talents/paladin/?build=2.paladin.1450-5_90310-5_1421-5_1630-3_1407-5_1631-2_1411-3_90301-3_1633-3_1481-1_1634-2_90309-1_1410-3_1441-1_1402-3_90302-5_95006-1&name=Retribution+%C2%B7+Raids#talent-calculator"
+   ]
+  },
+  {
+   "cls": "paladin",
+   "spec": "retribution",
+   "mode": "PvP",
+   "label": "PvP",
+   "hrefs": [
+    "/en/talents/paladin/?build=2.paladin.1421-5_1630-1_1425-2_90305-2_90308-1_1521-3_1403-3_1407-5_1631-2_1411-3_1633-3_1628-2_1481-1_1634-2_1632-2_90309-1_1410-3_1441-1_1402-3_90302-5_95006-1&name=Retribution+%C2%B7+PvP#talent-calculator"
+   ]
+  },
+  {
+   "cls": "hunter",
+   "spec": "beast-mastery",
+   "mode": "leveling",
+   "label": "Leveling",
+   "hrefs": [
+    "/en/talents/hunter/?build=2.hunter.1382-5_90105-2_1395-1_1625-2_1384-2_1391-1_1396-5_1393-5_90106-1_1387-1_1397-5_1386-1_1352-3_1343-5_90100-5_90102-2_1349-5"
+   ]
+  },
+  {
+   "cls": "hunter",
+   "spec": "beast-mastery",
+   "mode": "Dungeons",
+   "label": "Dungeons",
+   "hrefs": [
+    "/en/talents/hunter/?build=2.hunter.1382-5_1389-2_90105-2_1625-1_1391-1_1396-5_90107-2_1393-5_90106-1_1387-1_1390-2_1397-5_1386-1_1352-3_1343-5_90100-5_90102-2_1361-1_1349-2&name=Beast+Mastery+%C2%B7+Dungeons#talent-calculator"
+   ]
+  },
+  {
+   "cls": "hunter",
+   "spec": "beast-mastery",
+   "mode": "Raids",
+   "label": "Raids",
+   "hrefs": [
+    "/en/talents/hunter/?build=2.hunter.1382-5_1389-3_90105-2_1391-1_1396-5_1393-5_90106-1_1387-1_1390-2_1397-5_1386-1_1352-3_1343-5_90100-5_90102-2_1361-1_1349-4&name=Beast+Mastery+%C2%B7+Raids#talent-calculator"
+   ]
+  },
+  {
+   "cls": "hunter",
+   "spec": "beast-mastery",
+   "mode": "PvP",
+   "label": "PvP",
+   "hrefs": [
+    "/en/talents/hunter/?build=2.hunter.1382-3_1389-4_90105-2_1625-2_1391-1_1396-5_1393-5_1388-2_1387-1_1390-2_1397-5_1386-1_1341-5_1311-5_1304-5_1306-2_1308-1&name=Beast+Mastery+%C2%B7+PvP#talent-calculator"
+   ]
+  },
+  {
+   "cls": "hunter",
+   "spec": "marksmanship",
+   "mode": "leveling",
+   "label": "Leveling",
+   "hrefs": [
+    "/en/talents/hunter/?build=2.hunter.1382-5_90105-2_1395-3_1391-1_1396-5_1393-4_1352-3_1343-5_1342-4_90100-5_90102-2_1361-1_1349-5_1362-5_1344-1"
+   ]
+  },
+  {
+   "cls": "hunter",
+   "spec": "marksmanship",
+   "mode": "Dungeons",
+   "label": "Dungeons",
+   "hrefs": [
+    "/en/talents/hunter/?build=2.hunter.1382-5_1389-3_90105-2_1391-1_1396-5_1352-3_1343-5_1342-2_90100-5_90102-2_1361-1_1349-5_90103-2_1347-3_1353-1_1362-5_1344-1&name=Marksmanship+%C2%B7+Dungeons#talent-calculator"
+   ]
+  },
+  {
+   "cls": "hunter",
+   "spec": "marksmanship",
+   "mode": "Raids · without a pet",
+   "label": "Raids · without a pet",
+   "hrefs": [
+    "/en/talents/hunter/?build=2.hunter.1352-3_1343-5_1342-2_90100-5_90102-2_90104-1_1361-1_1349-5_90103-2_1347-3_1362-5_1344-1_90092-5_1622-5_1306-2_1310-3_1308-1&name=Marksmanship+%C2%B7+Raids#talent-calculator"
+   ]
+  },
+  {
+   "cls": "hunter",
+   "spec": "marksmanship",
+   "mode": "PvP",
+   "label": "PvP",
+   "hrefs": [
+    "/en/talents/hunter/?build=2.hunter.1352-3_1341-5_1343-2_90101-3_90100-5_90102-2_1361-1_1349-5_1353-1_1362-5_1344-1_90092-5_1304-5_1305-3_1306-2_1310-2_1308-1&name=Marksmanship+%C2%B7+PvP#talent-calculator"
+   ]
+  },
+  {
+   "cls": "hunter",
+   "spec": "survival",
+   "mode": "leveling",
+   "label": "Leveling",
+   "hrefs": [
+    "/en/talents/hunter/?build=2.hunter.1389-5_90105-2_1395-3_1391-1_1396-5_1393-4_90092-5_1621-2_1622-5_1306-2_1310-3_1308-1_90093-3_1312-1_90096-2_90098-1_1303-5_90099-1"
+   ]
+  },
+  {
+   "cls": "hunter",
+   "spec": "survival",
+   "mode": "Dungeons",
+   "label": "Dungeons",
+   "hrefs": [
+    "/en/talents/hunter/?build=2.hunter.1352-3_1343-5_1342-2_90100-5_90092-5_1304-1_1621-2_1622-3_1306-2_1310-3_90094-2_90093-5_90095-2_90096-2_90097-2_90098-1_1303-5_90099-1&name=Survival+%C2%B7+Dungeons#talent-calculator"
+   ]
+  },
+  {
+   "cls": "hunter",
+   "spec": "survival",
+   "mode": "Raids",
+   "label": "Raids",
+   "hrefs": [
+    "/en/talents/hunter/?build=2.hunter.1382-5_1389-3_90105-2_1343-5_90100-1_90092-5_1621-2_1622-3_1306-2_1310-3_90094-2_90093-5_90095-2_90096-2_90097-2_90098-1_1303-5_90099-1&name=Survival+%C2%B7+Raids#talent-calculator"
+   ]
+  },
+  {
+   "cls": "hunter",
+   "spec": "survival",
+   "mode": "PvP",
+   "label": "PvP",
+   "hrefs": [
+    "/en/talents/hunter/?build=2.hunter.1352-3_1341-5_1343-2_90101-3_90100-3_1311-5_1304-5_1305-3_1306-2_1308-1_90094-2_90093-5_1312-1_90096-2_90097-2_90098-1_1303-5_90099-1&name=Survival+%C2%B7+PvP#talent-calculator"
+   ]
+  },
+  {
+   "cls": "rogue",
+   "spec": "assassination",
+   "mode": "leveling",
+   "label": "Leveling",
+   "hrefs": [
+    "/en/talents/rogue/?build=2.rogue.272-2_270-5_273-3_277-3_382-2_269-2_95011-1_682-1_280-1_281-5_90114-1_279-1_283-3_90113-1_276-3_201-2_90110-3_187-3_181-1_222-2_204-2_175-1_206-2_90111-1"
+   ]
+  },
+  {
+   "cls": "rogue",
+   "spec": "assassination",
+   "mode": "Dungeons",
+   "label": "Dungeons",
+   "hrefs": [
+    "/en/talents/rogue/?build=2.rogue.270-5_273-3_277-2_382-2_269-2_95011-1_682-5_280-1_281-5_90114-1_283-3_90113-1_276-3_201-2_90110-3_181-3_204-2_95012-2_206-2_90111-1_1703-2&name=Assassination+%C2%B7+Dungeons#talent-calculator"
+   ]
+  },
+  {
+   "cls": "rogue",
+   "spec": "assassination",
+   "mode": "Raids",
+   "label": "Raids",
+   "hrefs": [
+    "/en/talents/rogue/?build=2.rogue.270-5_273-3_277-2_382-2_269-2_95011-1_682-5_280-1_281-5_90114-1_283-3_90113-1_276-3_201-2_90110-3_181-3_204-2_95012-2_1703-2_1122-3&name=Assassination+%C2%B7+Raids#talent-calculator"
+   ]
+  },
+  {
+   "cls": "rogue",
+   "spec": "assassination",
+   "mode": "PvP",
+   "label": "PvP",
+   "hrefs": [
+    "/en/talents/rogue/?build=2.rogue.203-2_270-5_273-3_382-2_269-2_95011-1_682-5_280-1_281-5_90114-1_283-3_90113-1_241-3_261-2_244-3_265-2_245-3_381-1_1123-1_247-2_303-1_95014-2&name=Assassination+%C2%B7+PvP#talent-calculator"
+   ]
+  },
+  {
+   "cls": "rogue",
+   "spec": "combat",
+   "mode": "leveling",
+   "label": "Leveling",
+   "hrefs": [
+    "/en/talents/rogue/?build=2.rogue.203-3_272-2_270-3_273-3_278-2_277-2_682-5_276-3_201-2_187-3_181-3_222-1_204-2_175-1_1703-2_1122-3_223-1_221-2_90112-4_95013-3_205-1"
+   ]
+  },
+  {
+   "cls": "rogue",
+   "spec": "combat",
+   "mode": "Dungeons",
+   "label": "Dungeons",
+   "hrefs": [
+    "/en/talents/rogue/?build=2.rogue.270-5_273-3_277-3_382-2_269-2_682-5_276-3_201-2_187-3_181-3_204-2_95012-2_206-2_90111-1_1703-2_1122-1_223-1_221-2_90112-3_95013-3_205-1&name=Combat+%C2%B7+Dungeons#talent-calculator"
+   ]
+  },
+  {
+   "cls": "rogue",
+   "spec": "combat",
+   "mode": "Raids",
+   "label": "Raids",
+   "hrefs": [
+    "/en/talents/rogue/?build=2.rogue.270-5_273-3_277-3_382-2_269-2_682-5_276-3_201-2_187-3_181-3_204-2_95012-2_90111-1_1703-2_1122-3_223-1_221-2_90112-3_95013-3_205-1&name=Combat+%C2%B7+Raids#talent-calculator"
+   ]
+  },
+  {
+   "cls": "rogue",
+   "spec": "combat",
+   "mode": "PvP",
+   "label": "PvP",
+   "hrefs": [
+    "/en/talents/rogue/?build=2.rogue.276-3_201-2_186-2_187-3_181-3_222-2_204-2_175-1_95012-2_206-2_90111-1_223-1_221-2_90112-1_95013-3_205-1_241-3_261-2_244-3_265-2_245-3_381-1_1123-1_247-2_303-1_95014-2&name=Combat+%C2%B7+PvP#talent-calculator"
+   ]
+  },
+  {
+   "cls": "rogue",
+   "spec": "subtlety",
+   "mode": "leveling",
+   "label": "Leveling",
+   "hrefs": [
+    "/en/talents/rogue/?build=2.rogue.203-3_272-2_270-3_273-3_278-2_277-2_682-5_246-3_261-5_244-3_90115-1_263-3_245-3_381-1_1123-3_303-1_264-1_176-1_95015-5_95016-1"
+   ]
+  },
+  {
+   "cls": "rogue",
+   "spec": "subtlety",
+   "mode": "Dungeons",
+   "label": "Dungeons",
+   "hrefs": [
+    "/en/talents/rogue/?build=2.rogue.270-5_273-3_277-3_382-2_269-2_682-5_241-3_261-2_244-3_265-2_90115-1_245-3_381-1_1123-3_247-2_303-1_95014-2_264-1_176-1_95015-5_95016-1&name=Subtlety+%C2%B7+Dungeons#talent-calculator"
+   ]
+  },
+  {
+   "cls": "rogue",
+   "spec": "subtlety",
+   "mode": "Raids",
+   "label": "Raids",
+   "hrefs": [
+    "/en/talents/rogue/?build=2.rogue.270-5_273-3_277-3_382-2_269-2_95011-1_682-4_241-3_261-4_244-3_265-2_90115-1_245-3_381-1_1123-3_247-2_303-1_264-1_176-1_95015-5_95016-1&name=Subtlety+%C2%B7+Raids#talent-calculator"
+   ]
+  },
+  {
+   "cls": "rogue",
+   "spec": "subtlety",
+   "mode": "PvP",
+   "label": "PvP",
+   "hrefs": [
+    "/en/talents/rogue/?build=2.rogue.203-3_270-5_273-3_382-2_269-2_682-4_280-1_241-3_261-2_244-3_265-2_90115-1_245-3_381-1_1123-3_247-2_303-1_1701-2_264-1_176-1_95015-5_95016-1&name=Subtlety+%C2%B7+PvP#talent-calculator"
+   ]
+  },
+  {
+   "cls": "priest",
+   "spec": "discipline",
+   "mode": "leveling",
+   "label": "Leveling",
+   "hrefs": [
+    "/en/talents/priest/?build=2.priest.90020-5_345-2_90021-1_90022-3_1201-5_341-3_348-1_343-3_347-3_90024-1_90026-3_322-1_90027-3_406-3_1181-5_442-1_361-3_465-5"
+   ]
+  },
+  {
+   "cls": "priest",
+   "spec": "discipline",
+   "mode": "Dungeons",
+   "label": "Dungeons",
+   "hrefs": [
+    "/en/talents/priest/?build=2.priest.90021-5_1201-5_341-3_348-1_343-3_347-3_90023-1_90024-1_90025-5_90026-3_322-1_406-2_401-5_1181-5_442-1_361-3_408-3_95007-1&name=Discipline+%C2%B7+Dungeons#talent-calculator"
+   ]
+  },
+  {
+   "cls": "priest",
+   "spec": "discipline",
+   "mode": "Raids",
+   "label": "Raids",
+   "hrefs": [
+    "/en/talents/priest/?build=2.priest.90021-5_1201-5_341-3_348-1_343-3_347-3_90023-1_90024-1_90025-5_90026-3_322-1_406-3_401-5_1181-5_361-3_1635-1_408-3&name=Discipline+%C2%B7+Raids#talent-calculator"
+   ]
+  },
+  {
+   "cls": "priest",
+   "spec": "discipline",
+   "mode": "PvP",
+   "label": "PvP",
+   "hrefs": [
+    "/en/talents/priest/?build=2.priest.90021-5_1201-3_321-2_341-1_348-1_343-3_347-3_350-2_90023-1_90024-1_90025-5_90026-3_322-1_90027-3_406-3_401-2_411-5_442-1_1636-3_361-2_95007-1&name=Discipline+%C2%B7+PvP#talent-calculator"
+   ]
+  },
+  {
+   "cls": "priest",
+   "spec": "holy",
+   "mode": "leveling",
+   "label": "Leveling",
+   "hrefs": [
+    "/en/talents/priest/?build=2.priest.90021-5_90022-3_1201-2_341-3_348-1_343-3_347-3_406-3_401-3_1181-5_442-1_361-3_1635-2_408-3_95007-1_1561-1_402-5_404-3_90030-1"
+   ]
+  },
+  {
+   "cls": "priest",
+   "spec": "holy",
+   "mode": "Dungeons",
+   "label": "Dungeons",
+   "hrefs": [
+    "/en/talents/priest/?build=2.priest.90021-5_1201-5_341-3_348-1_343-3_347-3_406-3_401-5_1181-5_361-3_408-3_95007-1_90029-2_1561-1_402-4_404-3_90030-1&name=Holy+%C2%B7+Dungeons#talent-calculator"
+   ]
+  },
+  {
+   "cls": "priest",
+   "spec": "holy",
+   "mode": "Raids",
+   "label": "Raids",
+   "hrefs": [
+    "/en/talents/priest/?build=2.priest.90021-5_1201-5_341-3_348-1_343-3_347-3_406-3_401-5_1181-5_361-3_1635-1_408-3_90029-2_1561-1_402-4_404-3_90030-1&name=Holy+%C2%B7+Raids#talent-calculator"
+   ]
+  },
+  {
+   "cls": "priest",
+   "spec": "holy",
+   "mode": "PvP",
+   "label": "PvP",
+   "hrefs": [
+    "/en/talents/priest/?build=2.priest.90021-5_1201-3_321-2_341-3_348-1_343-3_347-3_90027-3_401-5_411-5_1636-3_361-3_95007-1_90029-2_1561-1_402-4_404-3_90030-1&name=Holy+%C2%B7+PvP#talent-calculator"
+   ]
+  },
+  {
+   "cls": "priest",
+   "spec": "shadow",
+   "mode": "leveling",
+   "label": "Leveling",
+   "hrefs": [
+    "/en/talents/priest/?build=2.priest.90020-5_345-2_90022-3_1201-3_341-3_348-1_347-3_463-5_465-5_482-2_881-2_501-1_90031-2_94004-4_484-1_461-3_462-5_521-1"
+   ]
+  },
+  {
+   "cls": "priest",
+   "spec": "shadow",
+   "mode": "Dungeons",
+   "label": "Dungeons",
+   "hrefs": [
+    "/en/talents/priest/?build=2.priest.90021-5_1201-5_341-3_348-1_343-3_347-3_463-5_481-5_482-2_881-2_501-1_90031-2_94004-3_484-1_461-3_90032-2_462-4_521-1&name=Shadow+%C2%B7+Dungeons#talent-calculator"
+   ]
+  },
+  {
+   "cls": "priest",
+   "spec": "shadow",
+   "mode": "Raids",
+   "label": "Raids",
+   "hrefs": [
+    "/en/talents/priest/?build=2.priest.90021-5_352-3_1201-5_341-3_348-1_347-3_463-5_481-5_482-2_881-1_501-1_90031-2_94004-5_484-1_461-3_462-5_521-1&name=Shadow+%C2%B7+Raids#talent-calculator"
+   ]
+  },
+  {
+   "cls": "priest",
+   "spec": "shadow",
+   "mode": "PvP",
+   "label": "PvP",
+   "hrefs": [
+    "/en/talents/priest/?build=2.priest.90021-5_90027-3_406-2_401-2_411-5_1636-3_463-2_464-5_481-5_482-2_881-2_542-2_501-1_90031-2_484-1_461-3_541-1_462-4_521-1&name=Shadow+%C2%B7+PvP#talent-calculator"
+   ]
+  },
+  {
+   "cls": "shaman",
+   "spec": "elemental",
+   "mode": "leveling",
+   "label": "Leveling",
+   "hrefs": [
+    "/en/talents/shaman/?build=2.shaman.564-5_563-5_90072-3_561-3_574-1_1642-3_1641-1_95017-1_90071-3_565-5_94006-1_586-5_593-2_90081-3_581-3_587-1_90082-1_594-5"
+   ]
+  },
+  {
+   "cls": "shaman",
+   "spec": "elemental",
+   "mode": "Dungeons",
+   "label": "Dungeons",
+   "hrefs": [
+    "/en/talents/shaman/?build=2.shaman.564-5_563-5_575-1_90072-3_561-3_574-1_94005-2_1641-2_95017-1_90071-3_565-5_94006-1_586-5_593-5_90081-3_595-1_587-3_90082-1_590-1&name=Elemental+%C2%B7+Dungeons#talent-calculator"
+   ]
+  },
+  {
+   "cls": "shaman",
+   "spec": "elemental",
+   "mode": "Raids",
+   "label": "Raids",
+   "hrefs": [
+    "/en/talents/shaman/?build=2.shaman.564-5_563-5_575-3_90072-3_561-3_574-1_1641-2_95017-1_90071-3_565-5_94006-1_586-5_593-5_90081-3_1646-3_595-1_90082-1_590-1&name=Elemental+%C2%B7+Raids#talent-calculator"
+   ]
+  },
+  {
+   "cls": "shaman",
+   "spec": "elemental",
+   "mode": "PvP",
+   "label": "PvP",
+   "hrefs": [
+    "/en/talents/shaman/?build=2.shaman.564-5_563-5_90072-3_574-1_1640-3_1642-2_90073-1_1641-2_95017-1_90071-3_565-5_94006-1_572-2_613-3_614-3_609-2_607-3_601-2_615-2_605-2&name=Elemental+%C2%B7+PvP#talent-calculator"
+   ]
+  },
+  {
+   "cls": "shaman",
+   "spec": "enhancement",
+   "mode": "leveling",
+   "label": "Leveling",
+   "hrefs": [
+    "/en/talents/shaman/?build=2.shaman.564-5_563-5_1645-3_561-3_574-1_1640-3_613-5_90075-3_607-3_611-3_90074-1_602-5_605-2_901-1_90079-2_90078-5_90080-1"
+   ]
+  },
+  {
+   "cls": "shaman",
+   "spec": "enhancement",
+   "mode": "Dungeons",
+   "label": "Dungeons",
+   "hrefs": [
+    "/en/talents/shaman/?build=2.shaman.564-3_563-5_1645-3_561-3_574-1_94005-2_613-5_614-5_90075-3_611-3_90074-1_602-5_901-1_90076-1_90079-2_90077-2_90078-5_90080-1&name=Enhancement+%C2%B7+Dungeons#talent-calculator"
+   ]
+  },
+  {
+   "cls": "shaman",
+   "spec": "enhancement",
+   "mode": "Raids",
+   "label": "Raids",
+   "hrefs": [
+    "/en/talents/shaman/?build=2.shaman.564-4_563-5_1645-3_575-1_561-3_574-1_613-5_614-5_90075-3_611-3_90074-1_602-5_901-1_90076-1_90079-2_90077-2_90078-5_90080-1&name=Enhancement+%C2%B7+Raids#talent-calculator"
+   ]
+  },
+  {
+   "cls": "shaman",
+   "spec": "enhancement",
+   "mode": "PvP",
+   "label": "PvP",
+   "hrefs": [
+    "/en/talents/shaman/?build=2.shaman.563-5_575-5_561-1_574-1_1640-3_1642-1_90073-1_572-2_613-5_614-3_90075-3_611-3_90074-1_602-5_605-2_901-1_90076-1_90079-2_90078-5_90080-1&name=Enhancement+%C2%B7+PvP#talent-calculator"
+   ]
+  },
+  {
+   "cls": "shaman",
+   "spec": "restoration",
+   "mode": "leveling",
+   "label": "Leveling",
+   "hrefs": [
+    "/en/talents/shaman/?build=2.shaman.564-5_563-5_90072-3_561-3_574-1_1640-3_586-5_593-5_90081-3_581-2_90082-1_594-4_590-1_1648-3_591-1_592-5_90083-1"
+   ]
+  },
+  {
+   "cls": "shaman",
+   "spec": "restoration",
+   "mode": "Dungeons",
+   "label": "Dungeons",
+   "hrefs": [
+    "/en/talents/shaman/?build=2.shaman.564-5_563-3_90072-3_561-3_574-1_1640-3_90073-1_586-5_593-5_90081-3_595-2_581-3_90082-1_594-2_590-1_1648-3_591-1_592-5_90083-1&name=Restoration+%C2%B7+Dungeons#talent-calculator"
+   ]
+  },
+  {
+   "cls": "shaman",
+   "spec": "restoration",
+   "mode": "Raids",
+   "label": "Raids",
+   "hrefs": [
+    "/en/talents/shaman/?build=2.shaman.614-5_609-1_586-5_593-5_90081-3_595-5_581-3_587-2_90082-1_594-5_588-5_590-1_1648-3_591-1_592-5_90083-1&name=Restoration+%C2%B7+Raids#talent-calculator"
+   ]
+  },
+  {
+   "cls": "shaman",
+   "spec": "restoration",
+   "mode": "PvP",
+   "label": "PvP",
+   "hrefs": [
+    "/en/talents/shaman/?build=2.shaman.572-2_614-5_609-2_607-3_601-3_615-2_605-2_586-5_593-5_90081-3_595-1_589-1_587-3_90082-1_594-2_590-1_1648-3_591-1_592-5_90083-1&name=Restoration+%C2%B7+PvP#talent-calculator"
+   ]
+  },
+  {
+   "cls": "mage",
+   "spec": "arcane",
+   "mode": "leveling",
+   "label": "Leveling",
+   "hrefs": [
+    "/en/talents/mage/?build=2.mage.80-5_75-5_90042-2_90041-2_81-3_90043-1_1142-3_94007-1_86-1_77-5_421-2_87-1_37-5_1649-3_73-3_66-3_90004-1_741-2_72-1_67-2"
+   ]
+  },
+  {
+   "cls": "mage",
+   "spec": "arcane",
+   "mode": "Dungeons",
+   "label": "Dungeons",
+   "hrefs": [
+    "/en/talents/mage/?build=2.mage.80-5_74-2_75-5_90042-2_81-3_90043-1_88-2_1142-3_94007-1_86-1_77-5_421-3_87-1_1141-4_37-2_1649-3_62-2_65-3_63-3&name=Arcane+%C2%B7+Dungeons#talent-calculator"
+   ]
+  },
+  {
+   "cls": "mage",
+   "spec": "arcane",
+   "mode": "Raids",
+   "label": "Raids",
+   "hrefs": [
+    "/en/talents/mage/?build=2.mage.80-5_74-2_1650-2_75-5_90042-2_90041-2_81-3_90043-1_88-2_1142-3_94007-1_86-1_77-5_421-3_87-1_1141-5_26-5_1649-3&name=Arcane+%C2%B7+Raids#talent-calculator"
+   ]
+  },
+  {
+   "cls": "mage",
+   "spec": "arcane",
+   "mode": "PvP",
+   "label": "PvP",
+   "hrefs": [
+    "/en/talents/mage/?build=2.mage.80-5_74-2_75-5_90042-2_81-3_90043-1_83-2_88-2_94007-1_86-1_77-5_421-3_87-1_1141-4_70-2_1649-3_38-3_62-2_65-3_90004-1&name=Arcane+%C2%B7+PvP#talent-calculator"
+   ]
+  },
+  {
+   "cls": "mage",
+   "spec": "fire",
+   "mode": "leveling",
+   "label": "Leveling",
+   "hrefs": [
+    "/en/talents/mage/?build=2.mage.80-5_85-1_74-2_75-5_90042-2_88-2_1142-3_26-5_34-5_27-2_23-3_29-1_25-3_94009-1_1639-3_33-3_32-1_35-3_36-1"
+   ]
+  },
+  {
+   "cls": "mage",
+   "spec": "fire",
+   "mode": "Dungeons",
+   "label": "Dungeons",
+   "hrefs": [
+    "/en/talents/mage/?build=2.mage.80-5_74-2_75-5_1141-5_26-5_34-5_27-2_23-3_31-3_29-1_94009-1_33-3_32-1_35-3_36-1_37-2_1649-3_62-1&name=Fire+%C2%B7+Dungeons#talent-calculator"
+   ]
+  },
+  {
+   "cls": "mage",
+   "spec": "fire",
+   "mode": "Raids",
+   "label": "Raids",
+   "hrefs": [
+    "/en/talents/mage/?build=2.mage.80-5_74-2_75-5_1141-5_26-5_34-5_27-2_23-3_29-1_94008-1_25-3_94009-1_1639-3_33-3_35-3_36-1_1649-3&name=Fire+%C2%B7+Raids#talent-calculator"
+   ]
+  },
+  {
+   "cls": "mage",
+   "spec": "fire",
+   "mode": "PvP",
+   "label": "PvP",
+   "hrefs": [
+    "/en/talents/mage/?build=2.mage.80-5_85-1_74-2_75-5_81-3_83-2_88-2_86-1_1141-5_26-1_34-5_27-2_30-3_23-3_29-1_94008-2_94009-1_33-3_32-1_35-3&name=Fire+%C2%B7+PvP#talent-calculator"
+   ]
+  },
+  {
+   "cls": "mage",
+   "spec": "frost",
+   "mode": "leveling",
+   "label": "Leveling",
+   "hrefs": [
+    "/en/talents/mage/?build=2.mage.80-5_85-1_74-2_75-5_90042-2_88-2_1142-3_37-5_73-5_38-3_65-3_66-3_63-1_90004-1_741-2_72-1_67-3_69-1_90010-2_71-1"
+   ]
+  },
+  {
+   "cls": "mage",
+   "spec": "frost",
+   "mode": "Dungeons",
+   "label": "Dungeons",
+   "hrefs": [
+    "/en/talents/mage/?build=2.mage.80-5_74-2_75-5_1141-1_37-5_1649-3_73-5_62-2_65-3_66-3_63-3_90004-1_741-2_72-1_67-3_64-3_69-1_90010-2_71-1&name=Frost+%C2%B7+Dungeons#talent-calculator"
+   ]
+  },
+  {
+   "cls": "mage",
+   "spec": "frost",
+   "mode": "Raids",
+   "label": "Raids",
+   "hrefs": [
+    "/en/talents/mage/?build=2.mage.80-5_74-2_75-5_1141-4_37-5_1649-3_73-5_66-3_90004-1_741-2_72-1_67-3_64-3_69-1_90010-2_68-5_71-1&name=Frost+%C2%B7+Raids#talent-calculator"
+   ]
+  },
+  {
+   "cls": "mage",
+   "spec": "frost",
+   "mode": "PvP",
+   "label": "PvP",
+   "hrefs": [
+    "/en/talents/mage/?build=2.mage.80-5_85-3_74-2_75-5_83-2_88-2_70-2_37-5_1649-3_73-3_38-3_62-2_65-3_90004-1_741-2_72-1_67-3_69-1_90010-2_71-1&name=Frost+%C2%B7+PvP#talent-calculator"
+   ]
+  },
+  {
+   "cls": "warlock",
+   "spec": "affliction",
+   "mode": "leveling",
+   "label": "Leveling",
+   "hrefs": [
+    "/en/talents/warlock/?build=2.warlock.1007-2_1005-2_1003-5_90209-3_90210-2_1001-3_90222-3_1002-2_1041-1_90213-2_1042-5_90214-1_1223-5_1262-5_90216-2_1225-3_90218-3_1227-2"
+   ]
+  },
+  {
+   "cls": "warlock",
+   "spec": "affliction",
+   "mode": "Dungeons",
+   "label": "Dungeons",
+   "hrefs": [
+    "/en/talents/warlock/?build=2.warlock.1007-2_1005-5_1003-5_94011-2_90209-3_90210-2_1061-1_90222-3_90212-5_1002-2_1041-1_90213-3_1042-5_90214-1_944-5_943-5_963-1&name=Affliction+%C2%B7+Dungeons#talent-calculator"
+   ]
+  },
+  {
+   "cls": "warlock",
+   "spec": "affliction",
+   "mode": "Raids",
+   "label": "Raids",
+   "hrefs": [
+    "/en/talents/warlock/?build=2.warlock.1007-2_1005-5_1003-5_94010-2_90209-3_90210-2_1061-1_90222-3_90212-5_1002-2_1041-1_90213-3_1042-5_90214-1_964-1_944-5_943-5&name=Affliction+%C2%B7+Raids#talent-calculator"
+   ]
+  },
+  {
+   "cls": "warlock",
+   "spec": "affliction",
+   "mode": "PvP",
+   "label": "PvP",
+   "hrefs": [
+    "/en/talents/warlock/?build=2.warlock.1007-2_1005-4_1003-5_94010-2_90209-3_1001-3_1061-1_90222-3_90212-1_1002-2_1081-1_1041-1_90213-3_1042-5_90214-1_1223-5_90216-2_90218-3_90217-2_1227-2&name=Affliction+%C2%B7+PvP#talent-calculator"
+   ]
+  },
+  {
+   "cls": "warlock",
+   "spec": "demonology",
+   "mode": "leveling",
+   "label": "Leveling",
+   "hrefs": [
+    "/en/talents/warlock/?build=2.warlock.1003-5_1222-3_1223-2_1262-5_90216-1_1225-3_90218-3_1281-1_1227-2_1226-1_1282-1_90200-3_1244-5_90201-1_964-2_944-5_943-5_941-3"
+   ]
+  },
+  {
+   "cls": "warlock",
+   "spec": "demonology",
+   "mode": "Dungeons",
+   "label": "Dungeons",
+   "hrefs": [
+    "/en/talents/warlock/?build=2.warlock.1007-2_1005-5_1222-3_1223-3_1262-5_90218-3_90217-2_1281-1_1227-2_90215-2_1226-1_90219-1_90221-3_1282-1_90200-3_1244-5_90201-1_944-3_943-5&name=Demonology+%C2%B7+Dungeons#talent-calculator"
+   ]
+  },
+  {
+   "cls": "warlock",
+   "spec": "demonology",
+   "mode": "Raids",
+   "label": "Raids",
+   "hrefs": [
+    "/en/talents/warlock/?build=2.warlock.1007-2_1005-5_1222-3_1223-2_1262-5_90218-3_90217-2_90220-2_1281-1_1227-2_90215-2_90219-2_1282-1_90200-3_1244-5_90201-1_944-5_943-5&name=Demonology+%C2%B7+Raids#talent-calculator"
+   ]
+  },
+  {
+   "cls": "warlock",
+   "spec": "demonology",
+   "mode": "PvP",
+   "label": "PvP",
+   "hrefs": [
+    "/en/talents/warlock/?build=2.warlock.1007-2_1005-3_1003-5_94010-2_90209-2_1223-5_1262-5_90216-2_90218-3_90217-2_90220-3_1281-1_1227-2_1226-1_90221-3_1282-1_90200-3_1244-5_90201-1&name=Demonology+%C2%B7+PvP#talent-calculator"
+   ]
+  },
+  {
+   "cls": "warlock",
+   "spec": "destruction",
+   "mode": "leveling",
+   "label": "Leveling",
+   "hrefs": [
+    "/en/talents/warlock/?build=2.warlock.1003-5_1223-5_1262-5_1225-3_90218-2_964-2_944-5_943-5_941-3_967-5_963-1_968-1_90207-1_90205-3_90206-4_90204-1"
+   ]
+  },
+  {
+   "cls": "warlock",
+   "spec": "destruction",
+   "mode": "Dungeons",
+   "label": "Dungeons",
+   "hrefs": [
+    "/en/talents/warlock/?build=2.warlock.1007-2_1005-5_1003-1_964-2_944-3_943-5_941-3_982-5_967-5_963-1_985-3_90203-3_968-1_986-2_90207-1_90205-3_90206-5_90204-1&name=Destruction+%C2%B7+Dungeons#talent-calculator"
+   ]
+  },
+  {
+   "cls": "warlock",
+   "spec": "destruction",
+   "mode": "Raids",
+   "label": "Raids",
+   "hrefs": [
+    "/en/talents/warlock/?build=2.warlock.1007-2_1005-5_1222-1_1262-5_944-5_943-5_941-3_982-5_967-5_963-1_90203-3_968-1_90207-1_90205-3_90206-5_90204-1&name=Destruction+%C2%B7+Raids#talent-calculator"
+   ]
+  },
+  {
+   "cls": "warlock",
+   "spec": "destruction",
+   "mode": "PvP",
+   "label": "PvP",
+   "hrefs": [
+    "/en/talents/warlock/?build=2.warlock.1007-2_1005-2_1223-5_90216-2_964-2_943-5_90202-5_982-5_967-5_963-1_985-3_90203-3_968-1_90207-1_90205-3_90206-5_90204-1&name=Destruction+%C2%B7+PvP#talent-calculator"
+   ]
+  },
+  {
+   "cls": "druid",
+   "spec": "balance",
+   "mode": "leveling",
+   "label": "Leveling",
+   "hrefs": [
+    "/en/talents/druid/?build=2.druid.762-5_90050-5_783-3_763-2_90051-2_764-2_827-1_792-5_789-1_90054-3_790-1_793-1_823-5_824-5_829-3_828-2_843-5"
+   ]
+  },
+  {
+   "cls": "druid",
+   "spec": "balance",
+   "mode": "Dungeons",
+   "label": "Dungeons",
+   "hrefs": [
+    "/en/talents/druid/?build=2.druid.762-5_783-3_763-2_90051-2_764-2_90052-1_827-1_792-5_784-3_789-1_90054-3_790-5_793-1_808-5_824-5_829-3_841-3_828-1&name=Balance+%C2%B7+Dungeons#talent-calculator"
+   ]
+  },
+  {
+   "cls": "druid",
+   "spec": "balance",
+   "mode": "Raids",
+   "label": "Raids",
+   "hrefs": [
+    "/en/talents/druid/?build=2.druid.762-5_783-3_763-2_90051-2_764-2_90052-1_827-1_792-5_784-5_789-1_90054-3_790-5_793-1_808-5_824-5_829-3_841-2&name=Balance+%C2%B7+Raids#talent-calculator"
+   ]
+  },
+  {
+   "cls": "druid",
+   "spec": "balance",
+   "mode": "PvP",
+   "label": "PvP",
+   "hrefs": [
+    "/en/talents/druid/?build=2.druid.762-3_90050-5_763-2_90051-2_764-2_90055-3_90052-1_827-1_792-5_90066-2_789-1_90054-3_790-5_793-1_823-5_808-3_829-3_781-3_828-1&name=Balance+%C2%B7+PvP#talent-calculator"
+   ]
+  },
+  {
+   "cls": "druid",
+   "spec": "feral",
+   "mode": "leveling",
+   "label": "Leveling",
+   "hrefs": [
+    "/en/talents/druid/?build=2.druid.796-5_822-5_90065-2_802-3_805-2_804-1_798-2_803-3_95008-1_95009-1_801-2_809-1_90059-4_90058-1_94012-1_808-5_824-5_829-3_781-3_828-1"
+   ]
+  },
+  {
+   "cls": "druid",
+   "spec": "feral",
+   "mode": "Dungeons · Bear (tank)",
+   "label": "Dungeons · Bear (tank)",
+   "hrefs": [
+    "/en/talents/druid/?build=2.druid.796-5_822-5_90065-2_799-3_794-3_802-3_805-2_804-1_798-2_803-3_95008-1_809-1_90059-1_90060-5_90058-1_808-5_824-5_781-3&name=Feral+%C2%B7+Dungeons#talent-calculator"
+   ]
+  },
+  {
+   "cls": "druid",
+   "spec": "feral",
+   "mode": "Raids · Cat (DPS)",
+   "label": "Raids · Cat (DPS)",
+   "hrefs": [
+    "/en/talents/druid/?build=2.druid.796-5_822-5_90065-2_802-3_805-2_804-1_798-2_803-3_95009-1_801-2_809-1_94014-2_90059-5_94012-1_808-5_824-5_829-3_781-3&name=Feral+%C2%B7+Raids#talent-calculator"
+   ]
+  },
+  {
+   "cls": "druid",
+   "spec": "feral",
+   "mode": "PvP",
+   "label": "PvP",
+   "hrefs": [
+    "/en/talents/druid/?build=2.druid.796-5_822-5_90065-2_797-2_794-3_805-2_804-1_798-2_803-3_95009-1_801-2_809-1_94014-2_90059-5_94012-1_808-5_824-3_829-3_781-3&name=Feral+%C2%B7+PvP#talent-calculator"
+   ]
+  },
+  {
+   "cls": "druid",
+   "spec": "restoration",
+   "mode": "leveling",
+   "label": "Leveling",
+   "hrefs": [
+    "/en/talents/druid/?build=2.druid.762-5_783-3_763-2_90051-2_90055-2_90052-1_827-1_792-4_823-5_824-5_829-3_828-5_95010-1_830-3_844-1_831-1_90062-3_826-3_90061-1"
+   ]
+  },
+  {
+   "cls": "druid",
+   "spec": "restoration",
+   "mode": "Dungeons",
+   "label": "Dungeons",
+   "hrefs": [
+    "/en/talents/druid/?build=2.druid.90050-5_783-3_90051-2_90052-1_823-5_808-5_824-5_829-3_828-5_95010-1_843-2_830-3_844-1_831-1_90062-3_826-5_90061-1&name=Restoration+%C2%B7+Dungeons#talent-calculator"
+   ]
+  },
+  {
+   "cls": "druid",
+   "spec": "restoration",
+   "mode": "Raids",
+   "label": "Raids",
+   "hrefs": [
+    "/en/talents/druid/?build=2.druid.90050-5_783-3_90051-2_90052-1_823-4_808-5_824-5_829-3_828-5_95010-1_843-3_830-3_844-1_831-1_90062-3_826-5_90061-1&name=Restoration+%C2%B7+Raids#talent-calculator"
+   ]
+  },
+  {
+   "cls": "druid",
+   "spec": "restoration",
+   "mode": "PvP",
+   "label": "PvP",
+   "hrefs": [
+    "/en/talents/druid/?build=2.druid.796-1_822-5_90065-2_797-2_794-3_804-1_823-5_808-5_824-5_829-3_781-3_828-3_95010-1_830-3_844-1_831-1_90062-3_826-3_90061-1&name=Restoration+%C2%B7+PvP#talent-calculator"
+   ]
+  }
+ ]
+}
