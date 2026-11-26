@@ -4,8 +4,9 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc && vite build",
+    "build:wasm": "wasm-pack build core --target web --out-dir ../src/wasm --out-name forever_core --no-pack --release -- --features wasm",
+    "dev": "npm run build:wasm && vite",
+    "build": "npm run build:wasm && tsc && vite build",
     "tauri": "tauri"
   },
   "dependencies": {

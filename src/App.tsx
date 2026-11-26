@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { openUrl } from "@tauri-apps/plugin-opener";
-import { api, Build, GuideBuild, Guides, TalentData, iconUrl } from "./api";
+import { api, Build, GuideBuild, Guides, TalentData, iconUrl, openLink } from "./api";
 import { TalentTree } from "./TalentTree";
 import { Guide } from "./Guide";
 
@@ -191,7 +190,7 @@ export default function App() {
             </select>
             <input readOnly value={link} onFocus={(e) => e.target.select()} />
             <button onClick={() => copy()}>Copier le lien</button>
-            <button className="ghost" onClick={() => openUrl(link)}>
+            <button className="ghost" onClick={() => openLink(link)}>
               Ouvrir sur le site ↗
             </button>
             <button className="ghost danger" onClick={() => update({ ...build, ranks: build.ranks.map((r) => r.map(() => 0)) })}>

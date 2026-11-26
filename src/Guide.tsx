@@ -1,6 +1,5 @@
 import { useState } from "react";
-import { openUrl } from "@tauri-apps/plugin-opener";
-import { GameClass, GuideBuild, Guides, Pick, iconUrl } from "./api";
+import { GameClass, GuideBuild, Guides, Pick, iconUrl, openLink } from "./api";
 import { MODES, Mode, SPECS } from "./guideTexts";
 
 interface Props {
@@ -66,9 +65,9 @@ export function Guide({ guides, gameClass, onLoad, onCopy }: Props) {
       </div>
 
       <footer className="guide-sources">
-        Builds : <a onClick={() => openUrl(sources.builds.url)}>{sources.builds.name}</a> (mise à jour du{" "}
+        Builds : <a onClick={() => openLink(sources.builds.url)}>{sources.builds.name}</a> (mise à jour du{" "}
         {formatDate(sources.builds.updatedAt)}) · Popularité :{" "}
-        <a onClick={() => openUrl(sources.popularity.url)}>{sources.popularity.name}</a> (
+        <a onClick={() => openLink(sources.popularity.url)}>{sources.popularity.name}</a> (
         {formatDate(sources.popularity.updatedAt)}) · Analyse calculée par l'application à partir du texte des
         talents.
       </footer>
@@ -138,7 +137,7 @@ function BuildCard(props: {
         <button className="ghost" onClick={onCopy}>
           Copier le lien
         </button>
-        <button className="ghost" onClick={() => openUrl(build.source)}>
+        <button className="ghost" onClick={() => openLink(build.source)}>
           Source ↗
         </button>
       </footer>

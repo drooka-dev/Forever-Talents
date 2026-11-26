@@ -1,8 +1,5 @@
-mod guides;
-mod talents;
-
-use guides::{Guides, GUIDES};
-use talents::{Build, TalentData, DATA};
+use forever_core::guides::{Guides, GUIDES};
+use forever_core::talents::{Build, TalentData, DATA};
 
 // Commandes exposées au front React via `invoke(...)`.
 

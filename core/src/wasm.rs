@@ -1,0 +1,53 @@
+//! Fonctions exposées au navigateur. Elles reprennent une à une les commandes Tauri
+//! de src-tauri/src/lib.rs pour que le front React appelle la même logique partout.
+
+use crate::guides::GUIDES;
+use crate::talents::{Build, DATA};
+use serde::{de::DeserializeOwned, Serialize};
+use wasm_bindgen::prelude::*;
+
+fn to_js<T: Serialize>(value: &T) -> Result<JsValue, JsValue> {
+    value
+        .serialize(&serde_wasm_bindgen::Serializer::json_compatible())
+        .map_err(|e| JsValue::from_str(&e.to_string()))
+}
+
+fn from_js<T: DeserializeOwned>(value: JsValue) -> Result<T, JsValue> {
+    serde_wasm_bindgen::from_value(value).map_err(|e| JsValue::from_str(&e.to_string()))
+}
+
+fn to_js_result<T: Serialize>(result: Result<T, String>) -> Result<JsValue, JsValue> {
+    result.map_err(|e| JsValue::from_str(&e)).and_then(|v| to_js(&v))
+}
+
+#[wasm_bindgen(js_name = getData)]
+pub fn get_data() -> Result<JsValue, JsValue> {
+    to_js(&*DATA)
+}
+
+#[wasm_bindgen(js_name = getGuides)]
+pub fn get_guides() -> Result<JsValue, JsValue> {
+    to_js(&*GUIDES)
+}
+
+#[wasm_bindgen(js_name = emptyBuild)]
+pub fn empty_build(class_id: &str, level: u8) -> Result<JsValue, JsValue> {
+    to_js_result(Build::empty(class_id, level))
+}
+
+#[wasm_bindgen(js_name = changeRank)]
+pub fn change_rank(build: JsValue, tree: usize, talent: usize, delta: i8) -> Result<JsValue, JsValue> {
+    let build: Build = from_js(build)?;
+    to_js_result(build.change_rank(tree, talent, delta))
+}
+
+#[wasm_bindgen(js_name = shareLink)]
+pub fn share_link(build: JsValue, lang: &str) -> Result<String, JsValue> {
+    let build: Build = from_js(build)?;
+    build.share_link(lang).map_err(|e| JsValue::from_str(&e))
+}
+
+#[wasm_bindgen(js_name = importLink)]
+pub fn import_link(link: &str) -> Result<JsValue, JsValue> {
+    to_js_result(Build::from_link(link))
+}
