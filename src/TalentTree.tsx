@@ -137,7 +137,8 @@ function TalentTooltip(props: {
           <p className={current ? "muted" : ""}>{next}</p>
         </>
       )}
-      <div className="tt-hint">Clic gauche : ajouter · Clic droit : retirer</div>
+      <div className="tt-hint mouse-only">Clic gauche : ajouter · Clic droit : retirer</div>
+      <div className="tt-hint touch-only">Touchez pour ajouter, ou passez en mode « Retirer »</div>
     </div>
   );
 }

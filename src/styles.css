@@ -218,3 +218,51 @@ button.small { padding: 2px 8px; }
 .diff { display: grid; grid-template-columns: 1fr; gap: 8px; }
 .guide-sources { font-size: 12px; color: var(--muted); border-top: 1px solid var(--border); padding-top: 10px; }
 .guide-sources a { color: var(--accent); cursor: pointer; }
+
+/* Écrans tactiles : bascule Ajouter / Retirer et aide adaptée */
+.touch-mode { display: none; gap: 4px; }
+.touch-mode button { padding: 6px 12px; }
+.touch-mode .danger-on { background: var(--red); border-color: var(--red); }
+.touch-only { display: none; }
+@media (hover: none) and (pointer: coarse) {
+  .touch-mode { display: flex; }
+  .touch-only { display: block; }
+  .mouse-only { display: none; }
+}
+
+/* Téléphones et petites fenêtres */
+@media (max-width: 760px) {
+  .app { flex-direction: column; height: auto; min-height: 100vh; overflow: visible; }
+  .sidebar {
+    width: auto; flex-direction: row; align-items: center; gap: 8px; padding: 8px 12px;
+    border-right: none; border-bottom: 1px solid var(--border);
+    position: sticky; top: 0; z-index: 20;
+  }
+  .brand { padding: 0; }
+  .brand div, .sidebar footer { display: none; }
+  .sidebar nav { flex-direction: row; overflow-x: auto; gap: 4px; scrollbar-width: none; }
+  .sidebar nav::-webkit-scrollbar { display: none; }
+  .class-btn { flex-direction: column; gap: 2px; padding: 5px 6px; min-width: 58px; position: relative; }
+  .class-btn span { font-size: 10px; text-align: center; }
+  .class-btn em { position: absolute; top: 0; right: 2px; font-size: 9px; padding: 0 4px; }
+
+  .content { overflow: visible; padding: 14px 16px 24px; gap: 14px; }
+  .view-tabs { align-self: stretch; }
+  .view-tabs button { flex: 1; }
+  .topbar { flex-direction: column; align-items: stretch; gap: 10px; }
+  .title h1, .guide-title { font-size: 22px; }
+  .stats { justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+  .progress { flex-basis: 100%; width: auto; }
+
+  .trees { gap: 14px; }
+  .share-row { flex-wrap: wrap; }
+  .share-row input { flex-basis: 100%; }
+  .share-row button { flex: 1; }
+
+  .mode-tabs { gap: 6px; }
+  .mode-tabs button { padding: 8px 10px; }
+  .mode-tabs button small { display: none; }
+  .community-bar div { font-size: 10px; }
+  .guide-card { padding: 12px; }
+  .guide-card > footer button { flex: 1; }
+}

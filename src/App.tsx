@@ -16,6 +16,8 @@ export default function App() {
   const [link, setLink] = useState("");
   const [toast, setToast] = useState<{ text: string; error?: boolean } | null>(null);
   const [importText, setImportText] = useState("");
+  // Sur écran tactile, pas de clic droit : un bouton bascule entre ajout et retrait.
+  const [removeMode, setRemoveMode] = useState(false);
   const toastTimer = useRef<number>(undefined);
 
   const notify = (text: string, error = false) => {
@@ -51,7 +53,7 @@ export default function App() {
 
   const change = async (tree: number, talent: number, delta: number) => {
     try {
-      update(await api.changeRank(build, tree, talent, delta));
+      update(await api.changeRank(build, tree, talent, removeMode ? -delta : delta));
     } catch (e) {
       notify(String(e), true);
     }
@@ -147,6 +149,14 @@ export default function App() {
             </div>
           </div>
           <div className="stats">
+            <div className="touch-mode" role="group" aria-label="Action au toucher">
+              <button className={removeMode ? "ghost" : ""} onClick={() => setRemoveMode(false)}>
+                + Ajouter
+              </button>
+              <button className={removeMode ? "danger-on" : "ghost"} onClick={() => setRemoveMode(true)}>
+                − Retirer
+              </button>
+            </div>
             <label>
               Niveau
               <select
