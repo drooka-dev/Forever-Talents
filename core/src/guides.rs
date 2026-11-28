@@ -1,227 +1,179 @@
-//! Guide : builds recommandés (PvP / PvE / PEX) et leur analyse.
+//! Guide : build recommandé par Wowhead Forever pour chaque spécialisation, en PvE, PvP et PEX.
 //!
-//! Les builds viennent de wowforever.gg et les taux de choix de wowforevertalent.com
-//! (voir scripts/import-guides.mjs). L'analyse est calculée ici : talents clés et leurs gains,
-//! écarts avec le build Raid de la même spécialisation, choix peu courants.
+//! scripts/import-guides.mjs fournit, pour chaque emplacement, les builds de la section Wowhead
+//! correspondante dans l'ordre de la page. On garde le premier qui respecte les règles du jeu,
+//! puis on calcule ce que l'interface affiche : talents clés et écarts avec le build PvE.
 
 use crate::talents::{find_class, Build, GameClass, MAX_LEVEL, DATA};
 use serde::{Deserialize, Serialize};
-use std::collections::HashMap;
+use std::cmp::Reverse;
 use std::sync::LazyLock;
 
-const HIGHLIGHTS: usize = 6;
-const DEEP_ROW: u8 = 5;
-const RARE_PICK_RATE: u32 = 20;
+const KEY_TALENTS: usize = 3;
+const MAX_CHANGES: usize = 3;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
-#[serde(rename_all = "camelCase")]
 pub struct Source {
     pub name: String,
     pub url: String,
-    pub updated_at: String,
-}
-
-#[derive(Debug, Clone, Serialize, Deserialize)]
-pub struct Sources {
-    pub builds: Source,
-    pub popularity: Source,
-}
-
-#[derive(Debug, Clone, Serialize, Deserialize)]
-#[serde(rename_all = "camelCase")]
-pub struct Popularity {
-    /// Nombre de builds complets analysés par la communauté.
-    pub builds: u32,
-    /// Répartition des points entre les trois arbres, en %.
-    pub spec: Vec<u32>,
-    /// Pourcentage de builds qui prennent chaque talent, par arbre.
-    pub pick_rates: Vec<Vec<u32>>,
 }
 
 #[derive(Debug, Clone, Deserialize)]
-struct RawBuild {
-    id: String,
-    mode: String,
-    context: String,
-    tree: usize,
+struct Candidate {
     ranks: Vec<Vec<u8>>,
     source: String,
-    note: Option<String>,
+    section: Option<String>,
 }
 
 #[derive(Debug, Clone, Deserialize)]
-struct RawClassGuide {
-    popularity: Popularity,
-    builds: Vec<RawBuild>,
+#[serde(rename_all = "camelCase")]
+struct Slot {
+    id: String,
+    class_id: String,
+    tree: usize,
+    mode: String,
+    variant: Option<String>,
+    candidates: Vec<Candidate>,
 }
 
 #[derive(Debug, Clone, Deserialize)]
 struct RawGuides {
-    sources: Sources,
-    classes: HashMap<String, RawClassGuide>,
+    source: Source,
+    guides: Vec<Slot>,
 }
 
-/// Un talent choisi, avec ce qu'il apporte au rang investi.
-#[derive(Debug, Clone, Serialize)]
-#[serde(rename_all = "camelCase")]
-pub struct Pick {
+/// Un talent du build ; `delta` est l'écart de rangs avec le build PvE (positif = ajouté).
+#[derive(Debug, Clone, PartialEq, Eq, Serialize)]
+pub struct TalentRef {
     pub tree: usize,
     pub index: usize,
-    pub name: String,
-    pub icon: String,
     pub rank: u8,
-    pub max_rank: u8,
-    /// Écart de rangs par rapport au build de référence (positif = ajouté).
     pub delta: i8,
-    pub gain: String,
-    pub pick_rate: Option<u32>,
 }
 
 #[derive(Debug, Clone, Serialize)]
 #[serde(rename_all = "camelCase")]
 pub struct GuideBuild {
     pub id: String,
-    pub mode: String,
-    pub context: String,
+    pub class_id: String,
     pub tree: usize,
-    pub spec_name: String,
+    pub mode: String,
+    pub variant: Option<String>,
     pub ranks: Vec<Vec<u8>>,
     pub points: Vec<u32>,
     pub source: String,
-    /// Ajustement fait à l'import pour respecter les règles de wowforevertalent.com.
-    pub note: Option<String>,
-    pub link: String,
-    /// Renseigné si le build ne respecte pas les règles de notre arbre.
-    pub error: Option<String>,
-    pub highlights: Vec<Pick>,
+    pub section: Option<String>,
+    pub key_talents: Vec<TalentRef>,
     pub reference: Option<String>,
-    pub added: Vec<Pick>,
-    pub removed: Vec<Pick>,
-    pub rare_picks: Vec<Pick>,
-}
-
-#[derive(Debug, Clone, Serialize)]
-#[serde(rename_all = "camelCase")]
-pub struct ClassGuide {
-    pub popularity: Popularity,
-    pub builds: Vec<GuideBuild>,
+    pub added: Vec<TalentRef>,
+    pub removed: Vec<TalentRef>,
 }
 
 #[derive(Debug, Clone, Serialize)]
 pub struct Guides {
-    pub sources: Sources,
-    pub classes: HashMap<String, ClassGuide>,
+    pub source: Source,
+    pub builds: Vec<GuideBuild>,
+    /// Emplacements sans aucun build valide (doit rester vide, voir les tests).
+    pub missing: Vec<String>,
 }
 
 pub static GUIDES: LazyLock<Guides> = LazyLock::new(|| {
     let raw: RawGuides = serde_json::from_str(include_str!("../../src/data/guides.json"))
         .expect("guides.json invalide");
-    let classes = raw
-        .classes
-        .into_iter()
-        .map(|(id, guide)| {
-            let class = find_class(&DATA, &id).expect("classe du guide inconnue");
-            let analysed = analyse_class(class, &guide);
-            (id, ClassGuide { popularity: guide.popularity, builds: analysed })
-        })
-        .collect();
-    Guides { sources: raw.sources, classes }
+    let mut builds = Vec::new();
+    let mut missing = Vec::new();
+    for slot in &raw.guides {
+        let valid = |c: &&Candidate| {
+            let build = Build { class_id: slot.class_id.clone(), level: MAX_LEVEL, ranks: c.ranks.clone() };
+            build.validate().is_ok()
+        };
+        // Certaines pages Wowhead reprennent le build d'une autre spécialisation (ex. un PvP
+        // Voleur commun aux trois arbres) : on préfère celui dont l'arbre principal est le bon.
+        let valid = slot
+            .candidates
+            .iter()
+            .filter(valid)
+            .find(|c| main_tree(&c.ranks) == slot.tree)
+            .or_else(|| slot.candidates.iter().find(valid));
+        match valid {
+            Some(c) => builds.push(GuideBuild {
+                id: slot.id.clone(),
+                class_id: slot.class_id.clone(),
+                tree: slot.tree,
+                mode: slot.mode.clone(),
+                variant: slot.variant.clone(),
+                points: c.ranks.iter().map(|t| t.iter().map(|&r| r as u32).sum()).collect(),
+                ranks: c.ranks.clone(),
+                source: c.source.clone(),
+                section: c.section.clone(),
+                key_talents: Vec::new(),
+                reference: None,
+                added: Vec::new(),
+                removed: Vec::new(),
+            }),
+            None => missing.push(slot.id.clone()),
+        }
+    }
+    analyse(&mut builds);
+    Guides { source: raw.source, builds, missing }
 });
 
-fn pick(class: &GameClass, pop: &Popularity, tree: usize, index: usize, rank: u8, delta: i8) -> Pick {
-    let talent = &class.trees[tree].talents[index];
-    // Pour un talent réduit, on montre ce qu'apportait le rang du build de référence.
-    let shown = if delta < 0 { (rank as i8 - delta) as u8 } else { rank };
-    Pick {
-        tree,
-        index,
-        name: talent.name.clone(),
-        icon: talent.icon.clone(),
-        rank,
-        max_rank: talent.max_rank,
-        delta,
-        gain: talent.ranks.get(shown as usize - 1).cloned().unwrap_or_default(),
-        pick_rate: pop.pick_rates.get(tree).and_then(|t| t.get(index)).copied(),
-    }
+/// Arbre qui reçoit le plus de points.
+fn main_tree(ranks: &[Vec<u8>]) -> usize {
+    let points = |t: &Vec<u8>| t.iter().map(|&r| r as u32).sum::<u32>();
+    (0..ranks.len()).max_by_key(|&i| (points(&ranks[i]), Reverse(i))).unwrap_or(0)
 }
 
-/// Le build qui sert de point de comparaison : le Raid de la même spécialisation
-/// (ou, pour un build Raid, le Donjon).
-fn reference_for<'a>(build: &RawBuild, all: &'a [RawBuild]) -> Option<&'a RawBuild> {
-    let same_spec = |b: &&RawBuild| b.tree == build.tree && b.id != build.id;
-    if build.context.starts_with("Raids") {
-        all.iter().filter(same_spec).find(|b| b.context.starts_with("Donjons"))
-    } else {
-        all.iter().filter(same_spec).find(|b| b.context.starts_with("Raids"))
-    }
+/// Talents classés du plus marquant au moins marquant : ceux de l'arbre principal d'abord,
+/// puis les plus profonds.
+fn by_depth(class: &GameClass, main_tree: usize, refs: &mut [TalentRef]) {
+    refs.sort_by_key(|r| (r.tree != main_tree, Reverse(class.trees[r.tree].talents[r.index].row)));
 }
 
-fn analyse_class(class: &GameClass, guide: &RawClassGuide) -> Vec<GuideBuild> {
-    let pop = &guide.popularity;
-    guide
-        .builds
-        .iter()
-        .map(|raw| {
-            let build = Build { class_id: class.id.clone(), level: MAX_LEVEL, ranks: raw.ranks.clone() };
-            let chosen = || {
-                raw.ranks.iter().enumerate().flat_map(|(t, ranks)| {
-                    ranks.iter().enumerate().filter(|(_, &r)| r > 0).map(move |(i, &r)| (t, i, r))
-                })
-            };
+fn analyse(builds: &mut [GuideBuild]) {
+    let pve: Vec<GuideBuild> = builds.iter().filter(|b| b.mode == "pve").cloned().collect();
+    for build in builds.iter_mut() {
+        let class = find_class(&DATA, &build.class_id).expect("classe du guide inconnue");
+        let mut key: Vec<TalentRef> = build
+            .ranks
+            .iter()
+            .enumerate()
+            .flat_map(|(t, ranks)| {
+                ranks.iter().enumerate().filter(|(_, &r)| r > 0).map(move |(i, &r)| TalentRef { tree: t, index: i, rank: r, delta: 0 })
+            })
+            .collect();
+        by_depth(class, build.tree, &mut key);
+        key.truncate(KEY_TALENTS);
+        build.key_talents = key;
 
-            // Talents clés : les plus profonds de l'arbre, puis les investissements complets.
-            let mut highlights: Vec<_> = chosen()
-                .filter(|&(t, i, r)| {
-                    let talent = &class.trees[t].talents[i];
-                    talent.row >= DEEP_ROW || (r == talent.max_rank && talent.max_rank >= 3)
-                })
-                .collect();
-            highlights.sort_by_key(|&(t, i, _)| {
-                let talent = &class.trees[t].talents[i];
-                (t != raw.tree, std::cmp::Reverse(talent.row))
-            });
-            highlights.truncate(HIGHLIGHTS);
-
-            let reference = reference_for(raw, &guide.builds);
-            let (mut added, mut removed) = (Vec::new(), Vec::new());
-            if let Some(reference) = reference {
-                for (t, ranks) in raw.ranks.iter().enumerate() {
-                    for (i, &r) in ranks.iter().enumerate() {
-                        let delta = r as i8 - reference.ranks[t][i] as i8;
-                        if delta > 0 {
-                            added.push(pick(class, pop, t, i, r, delta));
-                        } else if delta < 0 {
-                            removed.push(pick(class, pop, t, i, r, delta));
-                        }
-                    }
+        if build.mode == "pve" {
+            continue;
+        }
+        // Référence : le build PvE de la même spécialisation (en félin pour le druide farouche).
+        let same_spec = pve.iter().filter(|p| p.class_id == build.class_id && p.tree == build.tree);
+        let Some(reference) = same_spec.clone().find(|p| p.variant.as_deref() != Some("bear")).or(same_spec.clone().next()) else {
+            continue;
+        };
+        let (mut added, mut removed) = (Vec::new(), Vec::new());
+        for (t, ranks) in build.ranks.iter().enumerate() {
+            for (i, &r) in ranks.iter().enumerate() {
+                let delta = r as i8 - reference.ranks[t][i] as i8;
+                let change = TalentRef { tree: t, index: i, rank: r, delta };
+                if delta > 0 && reference.ranks[t][i] == 0 {
+                    added.push(change);
+                } else if delta < 0 && r == 0 {
+                    removed.push(change);
                 }
             }
-
-            let rare_picks = chosen()
-                .filter(|&(t, i, _)| pop.pick_rates[t][i] < RARE_PICK_RATE)
-                .map(|(t, i, r)| pick(class, pop, t, i, r, 0))
-                .collect();
-
-            GuideBuild {
-                id: raw.id.clone(),
-                mode: raw.mode.clone(),
-                context: raw.context.clone(),
-                tree: raw.tree,
-                spec_name: class.trees[raw.tree].name.clone(),
-                points: raw.ranks.iter().map(|t| t.iter().map(|&r| r as u32).sum()).collect(),
-                source: raw.source.clone(),
-                note: raw.note.clone(),
-                link: build.share_link("fr").unwrap_or_default(),
-                error: build.validate().err(),
-                highlights: highlights.into_iter().map(|(t, i, r)| pick(class, pop, t, i, r, 0)).collect(),
-                reference: reference.map(|r| r.context.clone()),
-                added,
-                removed,
-                rare_picks,
-                ranks: raw.ranks.clone(),
-            }
-        })
-        .collect()
+        }
+        by_depth(class, build.tree, &mut added);
+        by_depth(class, reference.tree, &mut removed);
+        added.truncate(MAX_CHANGES);
+        removed.truncate(MAX_CHANGES);
+        build.reference = Some(reference.id.clone());
+        build.added = added;
+        build.removed = removed;
+    }
 }
 
 #[cfg(test)]
@@ -229,31 +181,36 @@ mod tests {
     use super::*;
 
     #[test]
-    fn every_class_has_pvp_pve_and_leveling_builds() {
+    fn every_slot_has_a_valid_build() {
+        assert!(GUIDES.missing.is_empty(), "sans build valide : {:?}", GUIDES.missing);
+    }
+
+    #[test]
+    fn every_spec_has_pve_pvp_and_leveling() {
         for class in &DATA.classes {
-            let guide = &GUIDES.classes[&class.id];
-            for mode in ["pvp", "pve", "pex"] {
-                assert!(guide.builds.iter().any(|b| b.mode == mode), "{} sans build {mode}", class.id);
+            for tree in 0..class.trees.len() {
+                for mode in ["pve", "pvp", "pex"] {
+                    assert!(
+                        GUIDES.builds.iter().any(|b| b.class_id == class.id && b.tree == tree && b.mode == mode),
+                        "{} arbre {tree} sans build {mode}",
+                        class.id
+                    );
+                }
             }
         }
     }
 
     #[test]
-    fn every_build_respects_the_rules() {
-        let invalid: Vec<String> = GUIDES
-            .classes
-            .values()
-            .flat_map(|c| &c.builds)
-            .filter_map(|b| b.error.as_ref().map(|e| format!("{} : {e}", b.id)))
-            .collect();
-        assert!(invalid.is_empty(), "builds invalides :\n{}", invalid.join("\n"));
+    fn feral_pvp_build_is_mostly_feral() {
+        let build = GUIDES.builds.iter().find(|b| b.id == "druid-feral-pvp").unwrap();
+        assert_eq!(main_tree(&build.ranks), 1);
     }
 
     #[test]
-    fn every_build_spends_all_points() {
-        for build in GUIDES.classes.values().flat_map(|c| &c.builds) {
-            assert_eq!(build.points.iter().sum::<u32>(), 51, "{}", build.id);
+    fn key_talents_come_from_the_main_tree() {
+        for build in &GUIDES.builds {
+            assert_eq!(build.key_talents.len(), KEY_TALENTS, "{}", build.id);
+            assert_eq!(build.key_talents[0].tree, build.tree, "{}", build.id);
         }
     }
 }
-

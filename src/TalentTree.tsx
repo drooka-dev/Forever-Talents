@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Tree, Talent, iconUrl, backgroundUrl } from "./api";
+import { useI18n } from "./i18n";
 
 const CELL = 68;
 const ICON = 46;
@@ -19,6 +20,7 @@ const center = (t: Talent) => ({
 });
 
 export function TalentTree({ tree, ranks, pointsLeft, onChange, onReset }: Props) {
+  const { t: text, loc } = useI18n();
   const [hover, setHover] = useState<number | null>(null);
   const spent = ranks.reduce((a, b) => a + b, 0);
   const rows = Math.max(...tree.talents.map((t) => t.row));
@@ -42,9 +44,9 @@ export function TalentTree({ tree, ranks, pointsLeft, onChange, onReset }: Props
     <section className="tree">
       <header className="tree-header">
         <img src={iconUrl(tree.icon)} alt="" />
-        <h2>{tree.name}</h2>
+        <h2>{loc(tree.name)}</h2>
         <span className="tree-points">{spent}</span>
-        <button className="ghost small" onClick={onReset} disabled={spent === 0} title="Réinitialiser cet arbre">
+        <button className="ghost small" onClick={onReset} disabled={spent === 0} title={text.resetTree}>
           ↺
         </button>
       </header>
@@ -80,7 +82,7 @@ export function TalentTree({ tree, ranks, pointsLeft, onChange, onReset }: Props
               onMouseEnter={() => setHover(i)}
               onMouseLeave={() => setHover(null)}
             >
-              <img src={iconUrl(t.icon)} alt={t.name} draggable={false} />
+              <img src={iconUrl(t.icon)} alt={loc(t.name)} draggable={false} />
               <span className="rank">
                 {rank}/{t.maxRank}
               </span>
@@ -92,7 +94,7 @@ export function TalentTree({ tree, ranks, pointsLeft, onChange, onReset }: Props
             talent={tree.talents[hover]}
             rank={ranks[hover]}
             prerequisite={tree.talents.find((t) => t.id === tree.talents[hover].prerequisite)}
-            treeName={tree.name}
+            treeName={loc(tree.name)}
             unlocked={isUnlocked(tree.talents[hover])}
             above={center(tree.talents[hover]).y > height / 2}
           />
@@ -111,34 +113,30 @@ function TalentTooltip(props: {
   above: boolean;
 }) {
   const { talent, rank, prerequisite, treeName, unlocked, above } = props;
-  const current = rank > 0 ? talent.ranks[rank - 1] : null;
-  const next = rank < talent.maxRank ? talent.ranks[rank] : null;
+  const { t, loc } = useI18n();
+  const ranks = loc(talent.ranks);
+  const current = rank > 0 ? ranks[rank - 1] : null;
+  const next = rank < talent.maxRank ? ranks[rank] : null;
   return (
     <div className={`tooltip ${above ? "above" : "below"}`}>
-      <div className="tt-title">{talent.name}</div>
-      <div className="tt-rank">
-        Rang {rank}/{talent.maxRank}
-      </div>
+      <div className="tt-title">{loc(talent.name)}</div>
+      <div className="tt-rank">{t.rank(rank, talent.maxRank)}</div>
       {!unlocked && (
         <div className="tt-req">
-          {prerequisite && <div>Nécessite {prerequisite.maxRank} point(s) dans {prerequisite.name}</div>}
-          {talent.row > 1 && (
-            <div>
-              Nécessite {(talent.row - 1) * 5} points dans {treeName}
-            </div>
-          )}
+          {prerequisite && <div>{t.needsPoints(prerequisite.maxRank, loc(prerequisite.name))}</div>}
+          {talent.row > 1 && <div>{t.needsPoints((talent.row - 1) * 5, treeName)}</div>}
         </div>
       )}
-      {talent.cost && <div className="tt-cost">{talent.cost}</div>}
+      {talent.cost && <div className="tt-cost">{loc(talent.cost)}</div>}
       {current && <p>{current}</p>}
       {next && (
         <>
-          {current && <div className="tt-next">Rang suivant :</div>}
+          {current && <div className="tt-next">{t.nextRank}</div>}
           <p className={current ? "muted" : ""}>{next}</p>
         </>
       )}
-      <div className="tt-hint mouse-only">Clic gauche : ajouter · Clic droit : retirer</div>
-      <div className="tt-hint touch-only">Touchez pour ajouter, ou passez en mode « Retirer »</div>
+      <div className="tt-hint mouse-only">{t.hintMouse}</div>
+      <div className="tt-hint touch-only">{t.hintTouch}</div>
     </div>
   );
 }

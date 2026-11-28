@@ -1,8 +1,9 @@
 //! Fonctions exposées au navigateur. Elles reprennent une à une les commandes Tauri
 //! de src-tauri/src/lib.rs pour que le front React appelle la même logique partout.
+//! Une règle non respectée remonte comme l'objet `RuleError` sérialisé ({ code, ... }).
 
 use crate::guides::GUIDES;
-use crate::talents::{Build, DATA};
+use crate::talents::{Build, RuleError, DATA};
 use serde::{de::DeserializeOwned, Serialize};
 use wasm_bindgen::prelude::*;
 
@@ -16,8 +17,11 @@ fn from_js<T: DeserializeOwned>(value: JsValue) -> Result<T, JsValue> {
     serde_wasm_bindgen::from_value(value).map_err(|e| JsValue::from_str(&e.to_string()))
 }
 
-fn to_js_result<T: Serialize>(result: Result<T, String>) -> Result<JsValue, JsValue> {
-    result.map_err(|e| JsValue::from_str(&e)).and_then(|v| to_js(&v))
+fn to_js_result<T: Serialize>(result: Result<T, RuleError>) -> Result<JsValue, JsValue> {
+    match result {
+        Ok(value) => to_js(&value),
+        Err(error) => Err(to_js(&error)?),
+    }
 }
 
 #[wasm_bindgen(js_name = getData)]
@@ -42,9 +46,9 @@ pub fn change_rank(build: JsValue, tree: usize, talent: usize, delta: i8) -> Res
 }
 
 #[wasm_bindgen(js_name = shareLink)]
-pub fn share_link(build: JsValue, lang: &str) -> Result<String, JsValue> {
+pub fn share_link(build: JsValue, lang: &str) -> Result<JsValue, JsValue> {
     let build: Build = from_js(build)?;
-    build.share_link(lang).map_err(|e| JsValue::from_str(&e))
+    to_js_result(build.share_link(lang))
 }
 
 #[wasm_bindgen(js_name = importLink)]

@@ -1,20 +1,21 @@
 import { invoke } from "@tauri-apps/api/core";
+import type { Localized } from "./i18n";
 
 export interface Talent {
   id: string;
-  name: string;
+  name: Localized<string>;
   row: number;
   col: number;
   maxRank: number;
   icon: string;
   prerequisite: string | null;
-  cost: string | null;
-  ranks: string[];
+  cost: Localized<string> | null;
+  ranks: Localized<string[]>;
 }
 
 export interface Tree {
   id: string;
-  name: string;
+  name: Localized<string>;
   icon: string;
   background: number;
   talents: Talent[];
@@ -22,7 +23,7 @@ export interface Tree {
 
 export interface GameClass {
   id: string;
-  name: string;
+  name: Localized<string>;
   icon: string;
   trees: Tree[];
 }
@@ -38,49 +39,44 @@ export interface Build {
   ranks: number[][];
 }
 
-export interface Pick {
+/** Règle refusée par le cœur Rust ; l'interface la traduit (voir formatError). */
+export type RuleError =
+  | { code: "rowLocked"; tree: number; required: number }
+  | { code: "prerequisite"; tree: number; talent: number; points: number }
+  | { code: "dependent"; tree: number; talent: number }
+  | { code: "unknownClass"; classId: string }
+  | { code: "invalidLevel"; level: number }
+  | { code: "invalidBuild" | "tooManyPoints" | "maxRank" | "noPointsLeft" | "nothingToRemove" | "neededBelow" | "invalidLink" };
+
+export type Mode = "pve" | "pvp" | "pex";
+
+export interface TalentRef {
   tree: number;
   index: number;
-  name: string;
-  icon: string;
   rank: number;
-  maxRank: number;
   delta: number;
-  gain: string;
-  pickRate: number | null;
 }
 
 export interface GuideBuild {
   id: string;
-  mode: "pvp" | "pve" | "pex";
-  context: string;
+  classId: string;
   tree: number;
-  specName: string;
+  mode: Mode;
+  variant: "bear" | "cat" | null;
   ranks: number[][];
   points: number[];
   source: string;
-  note: string | null;
-  link: string;
-  error: string | null;
-  highlights: Pick[];
+  section: string | null;
+  keyTalents: TalentRef[];
   reference: string | null;
-  added: Pick[];
-  removed: Pick[];
-  rarePicks: Pick[];
-}
-
-export interface Source {
-  name: string;
-  url: string;
-  updatedAt: string;
+  added: TalentRef[];
+  removed: TalentRef[];
 }
 
 export interface Guides {
-  sources: { builds: Source; popularity: Source };
-  classes: Record<
-    string,
-    { popularity: { builds: number; spec: number[]; pickRates: number[][] }; builds: GuideBuild[] }
-  >;
+  source: { name: string; url: string };
+  builds: GuideBuild[];
+  missing: string[];
 }
 
 // Toute la logique (règles, encodage du lien, analyse des guides) vit côté Rust :

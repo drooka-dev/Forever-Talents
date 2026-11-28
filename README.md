@@ -25,10 +25,11 @@ En local : `npm run dev` (nécessite `rustup target add wasm32-unknown-unknown` 
 - `core/` : crate `forever-core` partagée. Les règles et les guides (`talents.rs`, `guides.rs`) sont utilisés par l'app Tauri, et compilés en WASM avec la feature `wasm` (`wasm.rs`) pour le navigateur. `src/api.ts` choisit Tauri ou WASM selon l'environnement.
 - `core/src/talents.rs` : règles des arbres (seuils de 5 points par ligne, prérequis, budget par niveau) et encodage/décodage du lien `#b=1~version~classe~niveau~arbre1-arbre2-arbre3`.
 - `src-tauri/src/lib.rs` : commandes Tauri appelées par le front (elles délèguent à `core`).
-- `src/` : interface React (`App.tsx`, `TalentTree.tsx`).
-- `src/data/talents.json` : données des 9 classes extraites du site (version indiquée dans le fichier), embarquées dans le binaire.
-- `core/src/guides.rs` : onglet Guide. Valide chaque build recommandé avec les règles de `talents.rs` et calcule son analyse (talents clés et leurs gains, écarts avec le build Raid de la même spécialisation, choix peu courants).
-- `src/data/guides.json` : 108 builds (9 classes × 3 spécialisations × Leveling/Donjons/Raids/PvP) de [wowforever.gg](https://wowforever.gg/en/builds/) et taux de choix de la communauté de wowforevertalent.com. Régénéré par `node scripts/import-guides.mjs` à partir des instantanés de `scripts/raw/`.
-- `src/guideTexts.ts` : textes du guide (intention de chaque mode, lecture de chaque build).
+- `src/` : interface React (`App.tsx`, `TalentTree.tsx`, `Guide.tsx`), en français et en anglais (`i18n.ts`). La langue suit le navigateur, et le choix FR/EN est mémorisé.
+- `src/data/talents.json` : talents des 9 classes en français et en anglais. Structure, ordre et version du lien de [wowforevertalent.com](https://wowforevertalent.com) ; noms et descriptions de [Wowhead Forever](https://www.wowhead.com/forever/talent-calc) quand le site ne les traduit pas. Régénéré par `node scripts/import-talents.mjs`.
+- `core/src/guides.rs` : onglet Guide. Pour chaque spécialisation et chaque mode (PvE, PvP, PEX), garde le build principal de la section Wowhead qui respecte les règles, puis calcule ses 3 talents clés et ses écarts avec le build PvE.
+- `src/data/guides.json` : builds des guides de classe [Wowhead Forever](https://www.wowhead.com/forever/guides/classes), dans l'ordre des pages. Régénéré par `node scripts/import-guides.mjs`.
+- `scripts/raw/` : instantanés des sources (wowforevertalent.com, données et builds Wowhead) utilisés par ces deux scripts.
+- `src/guideTexts.ts` : textes courts du guide (une ligne par mode, rôle de chaque spécialisation).
 
 Utilisation : clic gauche pour ajouter un rang, clic droit pour le retirer.

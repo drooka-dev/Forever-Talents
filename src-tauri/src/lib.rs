@@ -1,5 +1,5 @@
 use forever_core::guides::{Guides, GUIDES};
-use forever_core::talents::{Build, TalentData, DATA};
+use forever_core::talents::{Build, RuleError, TalentData, DATA};
 
 // Commandes exposées au front React via `invoke(...)`.
 
@@ -14,22 +14,22 @@ fn get_guides() -> &'static Guides {
 }
 
 #[tauri::command]
-fn empty_build(class_id: String, level: u8) -> Result<Build, String> {
+fn empty_build(class_id: String, level: u8) -> Result<Build, RuleError> {
     Build::empty(&class_id, level)
 }
 
 #[tauri::command]
-fn change_rank(build: Build, tree: usize, talent: usize, delta: i8) -> Result<Build, String> {
+fn change_rank(build: Build, tree: usize, talent: usize, delta: i8) -> Result<Build, RuleError> {
     build.change_rank(tree, talent, delta)
 }
 
 #[tauri::command]
-fn share_link(build: Build, lang: String) -> Result<String, String> {
+fn share_link(build: Build, lang: String) -> Result<String, RuleError> {
     build.share_link(&lang)
 }
 
 #[tauri::command]
-fn import_link(link: String) -> Result<Build, String> {
+fn import_link(link: String) -> Result<Build, RuleError> {
     Build::from_link(&link)
 }
 
