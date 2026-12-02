@@ -5,3 +5,4 @@ src-tauri/gen
 tauri-dev.log
 src/wasm
 core/target
+tauri-build.log
