@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { api, Build, GuideBuild, Guides, TalentData, iconUrl, openLink } from "./api";
 import { TalentTree } from "./TalentTree";
 import { Guide } from "./Guide";
+import { Macros } from "./Macros";
 import { I18nContext, Lang, formatError, initialLang, makeI18n, saveLang } from "./i18n";
 import { MODES, VARIANTS } from "./guideTexts";
 
@@ -11,7 +12,7 @@ export default function App() {
   const [lang, setLangState] = useState<Lang>(initialLang);
   const [data, setData] = useState<TalentData | null>(null);
   const [guides, setGuides] = useState<Guides | null>(null);
-  const [view, setView] = useState<"calculator" | "guide">("calculator");
+  const [view, setView] = useState<"calculator" | "guide" | "macros">("calculator");
   const [classId, setClassId] = useState("hunter");
   const [builds, setBuilds] = useState<Record<string, Build>>({});
   const [link, setLink] = useState("");
@@ -79,9 +80,9 @@ export default function App() {
   const resetTree = (tree: number) =>
     update({ ...build, ranks: build.ranks.map((r, i) => (i === tree ? r.map(() => 0) : r)) });
 
-  const copy = async (text: string) => {
+  const copy = async (text: string, message: string = t.copied) => {
     await navigator.clipboard.writeText(text);
-    notify(t.copied);
+    notify(message);
   };
 
   const guideName = (g: GuideBuild) =>
@@ -155,6 +156,9 @@ export default function App() {
               <button role="tab" aria-selected={view === "guide"} className={view === "guide" ? "active" : ""} onClick={() => setView("guide")}>
                 {t.guide}
               </button>
+              <button role="tab" aria-selected={view === "macros"} className={view === "macros" ? "active" : ""} onClick={() => setView("macros")}>
+                {t.macros}
+              </button>
             </div>
             <div className="lang-switch" role="group" aria-label={t.language}>
               {(["fr", "en"] as Lang[]).map((l) => (
@@ -165,7 +169,12 @@ export default function App() {
             </div>
           </div>
 
-          {view === "guide" ? (
+          {view === "macros" ? (
+            <>
+              <h1 className="guide-title">{t.macrosTitle(loc(gameClass.name))}</h1>
+              <Macros gameClass={gameClass} onCopy={(code) => copy(code, t.macroCopied)} />
+            </>
+          ) : view === "guide" ? (
             guides ? (
               <>
                 <h1 className="guide-title">{t.guideTitle(loc(gameClass.name))}</h1>

@@ -1,0 +1,819 @@
+{
+ "warrior": [
+  {
+   "id": "warrior-1",
+   "kind": "combat",
+   "title": {
+    "fr": "Frappe + attaque auto",
+    "en": "Strike + auto attack"
+   },
+   "text": {
+    "fr": "Lance l'attaque automatique avec la technique. Remplacez Sanguinaire par Frappe mortelle ou Heurt de bouclier.",
+    "en": "Starts auto attack with the ability. Swap Bloodthirst for Mortal Strike or Shield Slam."
+   },
+   "code": {
+    "fr": "#showtooltip Sanguinaire\n/startattack\n/cast Sanguinaire",
+    "en": "#showtooltip Bloodthirst\n/startattack\n/cast Bloodthirst"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/warrior/tank-macros"
+  },
+  {
+   "id": "warrior-2",
+   "kind": "combat",
+   "title": {
+    "fr": "Engagement selon la posture",
+    "en": "Stance-aware engage"
+   },
+   "text": {
+    "fr": "Charge en posture de combat, Interception en posture berserker, sinon passe en posture de combat.",
+    "en": "Charge in Battle Stance, Intercept in Berserker Stance, otherwise switches to Battle Stance."
+   },
+   "code": {
+    "fr": "#showtooltip\n/cast [stance:1] Charge; [stance:3] Interception; Posture de combat",
+    "en": "#showtooltip\n/cast [stance:1] Charge; [stance:3] Intercept; Battle Stance"
+   },
+   "source": null
+  },
+  {
+   "id": "warrior-3",
+   "kind": "control",
+   "title": {
+    "fr": "Charge au survol",
+    "en": "Mouseover Charge"
+   },
+   "text": {
+    "fr": "Charge l'ennemi sous la souris sans changer de cible, sinon votre cible.",
+    "en": "Charges the enemy under your mouse without retargeting, otherwise your target."
+   },
+   "code": {
+    "fr": "#showtooltip Charge\n/cast [@mouseover,harm,nodead][] Charge",
+    "en": "#showtooltip Charge\n/cast [@mouseover,harm,nodead][] Charge"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/warrior/tank-macros"
+  },
+  {
+   "id": "warrior-4",
+   "kind": "control",
+   "title": {
+    "fr": "Interception au survol",
+    "en": "Mouseover Intercept"
+   },
+   "text": {
+    "fr": "Rejoint ou interrompt un ennemi survolé, idéal en PvP.",
+    "en": "Reaches or interrupts a hovered enemy, great in PvP."
+   },
+   "code": {
+    "fr": "#showtooltip Interception\n/cast [@mouseover,harm,nodead][] Interception",
+    "en": "#showtooltip Intercept\n/cast [@mouseover,harm,nodead][] Intercept"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/warrior/tank-macros"
+  },
+  {
+   "id": "warrior-5",
+   "kind": "combat",
+   "title": {
+    "fr": "Provocation au survol",
+    "en": "Mouseover Taunt"
+   },
+   "text": {
+    "fr": "Reprend un monstre sur un allié sans perdre votre cible.",
+    "en": "Pulls a mob off an ally without losing your target."
+   },
+   "code": {
+    "fr": "#showtooltip Provocation\n/cast [@mouseover,harm,nodead][] Provocation",
+    "en": "#showtooltip Taunt\n/cast [@mouseover,harm,nodead][] Taunt"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/warrior/tank-macros"
+  },
+  {
+   "id": "warrior-6",
+   "kind": "utility",
+   "title": {
+    "fr": "Annuler Bénédiction de protection",
+    "en": "Cancel Blessing of Protection"
+   },
+   "text": {
+    "fr": "Retire la bénédiction qui empêche d'attaquer, puis frappe.",
+    "en": "Removes the blessing that blocks your attacks, then strikes."
+   },
+   "code": {
+    "fr": "#showtooltip Sanguinaire\n/cancelaura Bénédiction de protection\n/startattack\n/cast Sanguinaire",
+    "en": "#showtooltip Bloodthirst\n/cancelaura Blessing of Protection\n/startattack\n/cast Bloodthirst"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/warrior/tank-macros"
+  }
+ ],
+ "paladin": [
+  {
+   "id": "paladin-1",
+   "kind": "healing",
+   "title": {
+    "fr": "Lumière sacrée intelligente",
+    "en": "Smart Holy Light"
+   },
+   "text": {
+    "fr": "Soigne l'allié survolé, sinon votre cible amie, sinon vous-même.",
+    "en": "Heals the hovered ally, otherwise your friendly target, otherwise yourself."
+   },
+   "code": {
+    "fr": "#showtooltip Lumière sacrée\n/cast [@mouseover,help,nodead][help,nodead][@player] Lumière sacrée",
+    "en": "#showtooltip Holy Light\n/cast [@mouseover,help,nodead][help,nodead][@player] Holy Light"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/paladin/healer-macros"
+  },
+  {
+   "id": "paladin-2",
+   "kind": "healing",
+   "title": {
+    "fr": "Horion sacré soin ou dégâts",
+    "en": "Holy Shock heal or damage"
+   },
+   "text": {
+    "fr": "Soigne un allié, ou frappe si votre cible est un ennemi.",
+    "en": "Heals an ally, or hits if your target is an enemy."
+   },
+   "code": {
+    "fr": "#showtooltip Horion sacré\n/cast [@mouseover,help,nodead][help,nodead] Horion sacré; [harm,nodead] Horion sacré",
+    "en": "#showtooltip Holy Shock\n/cast [@mouseover,help,nodead][help,nodead] Holy Shock; [harm,nodead] Holy Shock"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/paladin/healer-macros"
+  },
+  {
+   "id": "paladin-3",
+   "kind": "utility",
+   "title": {
+    "fr": "Bénédiction de liberté au survol",
+    "en": "Mouseover Blessing of Freedom"
+   },
+   "text": {
+    "fr": "Libère l'allié survolé d'un ralentissement sans changer de cible.",
+    "en": "Frees the hovered ally from a slow without retargeting."
+   },
+   "code": {
+    "fr": "#showtooltip Bénédiction de liberté\n/cast [@mouseover,help,nodead][help,nodead][@player] Bénédiction de liberté",
+    "en": "#showtooltip Blessing of Freedom\n/cast [@mouseover,help,nodead][help,nodead][@player] Blessing of Freedom"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/paladin/healer-macros"
+  },
+  {
+   "id": "paladin-4",
+   "kind": "control",
+   "title": {
+    "fr": "Marteau de la justice immédiat",
+    "en": "Instant Hammer of Justice"
+   },
+   "text": {
+    "fr": "Interrompt votre incantation pour étourdir aussitôt.",
+    "en": "Stops your cast to stun right away."
+   },
+   "code": {
+    "fr": "#showtooltip Marteau de la justice\n/stopcasting\n/cast Marteau de la justice",
+    "en": "#showtooltip Hammer of Justice\n/stopcasting\n/cast Hammer of Justice"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/paladin/healer-macros"
+  },
+  {
+   "id": "paladin-5",
+   "kind": "healing",
+   "title": {
+    "fr": "Épuration intelligente",
+    "en": "Smart Cleanse"
+   },
+   "text": {
+    "fr": "Dissipe l'allié survolé, sinon votre cible, sinon vous-même.",
+    "en": "Cleanses the hovered ally, otherwise your target, otherwise yourself."
+   },
+   "code": {
+    "fr": "#showtooltip Epuration\n/cast [@mouseover,help,nodead][help,nodead][@player] Epuration",
+    "en": "#showtooltip Cleanse\n/cast [@mouseover,help,nodead][help,nodead][@player] Cleanse"
+   },
+   "source": null
+  }
+ ],
+ "hunter": [
+  {
+   "id": "hunter-1",
+   "kind": "combat",
+   "title": {
+    "fr": "Tir automatique sans coupure",
+    "en": "Auto Shot that never toggles off"
+   },
+   "text": {
+    "fr": "Cible l'ennemi le plus proche si besoin et ne coupe jamais le tir quand on spamme.",
+    "en": "Targets the nearest enemy if needed and never cancels the shot when spammed."
+   },
+   "code": {
+    "fr": "#showtooltip Tir automatique\n/cleartarget [dead]\n/targetenemy [noharm]\n/cast !Tir automatique",
+    "en": "#showtooltip Auto Shot\n/cleartarget [dead]\n/targetenemy [noharm]\n/cast !Auto Shot"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/hunter/dps-macros"
+  },
+  {
+   "id": "hunter-2",
+   "kind": "combat",
+   "title": {
+    "fr": "Ouverture complète",
+    "en": "Full opener"
+   },
+   "text": {
+    "fr": "Tir automatique, familier à l'attaque et Marque du chasseur en une touche.",
+    "en": "Auto Shot, pet attack and Hunter's Mark on one key."
+   },
+   "code": {
+    "fr": "#showtooltip Tir automatique\n/cleartarget [dead]\n/targetenemy [noharm]\n/cast !Tir automatique\n/petattack\n/cast Marque du chasseur",
+    "en": "#showtooltip Auto Shot\n/cleartarget [dead]\n/targetenemy [noharm]\n/cast !Auto Shot\n/petattack\n/cast Hunter's Mark"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/hunter/dps-macros"
+  },
+  {
+   "id": "hunter-3",
+   "kind": "combat",
+   "title": {
+    "fr": "Mêlée",
+    "en": "Melee"
+   },
+   "text": {
+    "fr": "Enchaîne la meilleure attaque de mêlée disponible quand un ennemi vous colle.",
+    "en": "Uses the best available melee attack when an enemy is on you."
+   },
+   "code": {
+    "fr": "/startattack\n/cast Attaque du raptor\n/cast Contre-attaque\n/cast Morsure de la mangouste",
+    "en": "/startattack\n/cast Raptor Strike\n/cast Counterattack\n/cast Mongoose Bite"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/hunter/dps-macros"
+  },
+  {
+   "id": "hunter-4",
+   "kind": "control",
+   "title": {
+    "fr": "Flèche de dispersion sûre",
+    "en": "Safe Scatter Shot"
+   },
+   "text": {
+    "fr": "Met le familier en passif pour qu'il ne casse pas le contrôle.",
+    "en": "Sets the pet to passive so it doesn't break the crowd control."
+   },
+   "code": {
+    "fr": "#showtooltip Flèche de dispersion\n/petpassive\n/cast Flèche de dispersion",
+    "en": "#showtooltip Scatter Shot\n/petpassive\n/cast Scatter Shot"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/hunter/dps-macros"
+  },
+  {
+   "id": "hunter-5",
+   "kind": "control",
+   "title": {
+    "fr": "Feindre la mort + piège",
+    "en": "Feign Death + trap"
+   },
+   "text": {
+    "fr": "Fait tomber l'aggro puis pose un Piège givrant, familier en passif.",
+    "en": "Drops aggro then lays a Freezing Trap, with the pet on passive."
+   },
+   "code": {
+    "fr": "#showtooltip Piège givrant\n/cast Feindre la mort\n/petpassive\n/cast Piège givrant",
+    "en": "#showtooltip Freezing Trap\n/cast Feign Death\n/petpassive\n/cast Freezing Trap"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/hunter/dps-macros"
+  },
+  {
+   "id": "hunter-6",
+   "kind": "pet",
+   "title": {
+    "fr": "Attaque du familier",
+    "en": "Pet attack"
+   },
+   "text": {
+    "fr": "Envoie le familier avec Charge et Célérité.",
+    "en": "Sends the pet in with Charge and Dash."
+   },
+   "code": {
+    "fr": "/petattack\n/cast Charge\n/cast Célérité",
+    "en": "/petattack\n/cast Charge\n/cast Dash"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/hunter/dps-macros"
+  }
+ ],
+ "rogue": [
+  {
+   "id": "rogue-1",
+   "kind": "combat",
+   "title": {
+    "fr": "Frappe + attaque auto",
+    "en": "Strike + auto attack"
+   },
+   "text": {
+    "fr": "Attaque avec la technique et lance l'attaque automatique. Variante : Attaque sournoise ou Hémorragie.",
+    "en": "Uses the ability and starts auto attack. Variant: Backstab or Hemorrhage."
+   },
+   "code": {
+    "fr": "#showtooltip\n/cast Attaque pernicieuse\n/startattack",
+    "en": "#showtooltip\n/cast Sinister Strike\n/startattack"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/rogue/dps-macros"
+  },
+  {
+   "id": "rogue-2",
+   "kind": "utility",
+   "title": {
+    "fr": "Camouflage sans annulation",
+    "en": "Stealth that never cancels"
+   },
+   "text": {
+    "fr": "Arrête l'attaque et entre en camouflage, sans en sortir si on appuie deux fois.",
+    "en": "Stops attacking and enters Stealth, without leaving it on a second press."
+   },
+   "code": {
+    "fr": "#showtooltip Camouflage\n/stopattack\n/cast !Camouflage",
+    "en": "#showtooltip Stealth\n/stopattack\n/cast !Stealth"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/rogue/dps-macros"
+  },
+  {
+   "id": "rogue-3",
+   "kind": "control",
+   "title": {
+    "fr": "Assommer un joueur camouflé",
+    "en": "Sap a stealthed player"
+   },
+   "text": {
+    "fr": "Cible le joueur ennemi le plus proche et l'assomme.",
+    "en": "Targets the nearest enemy player and saps them."
+   },
+   "code": {
+    "fr": "#showtooltip Assommer\n/cleartarget\n/targetenemyplayer\n/cast Assommer",
+    "en": "#showtooltip Sap\n/cleartarget\n/targetenemyplayer\n/cast Sap"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/rogue/dps-macros"
+  },
+  {
+   "id": "rogue-4",
+   "kind": "control",
+   "title": {
+    "fr": "Coup de pied au survol",
+    "en": "Mouseover Kick"
+   },
+   "text": {
+    "fr": "Interrompt l'ennemi survolé sans changer de cible.",
+    "en": "Interrupts the hovered enemy without retargeting."
+   },
+   "code": {
+    "fr": "#showtooltip Coup de pied\n/cast [@mouseover,harm,nodead][] Coup de pied",
+    "en": "#showtooltip Kick\n/cast [@mouseover,harm,nodead][] Kick"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/rogue/dps-macros"
+  },
+  {
+   "id": "rogue-5",
+   "kind": "control",
+   "title": {
+    "fr": "Cécité au survol",
+    "en": "Mouseover Blind"
+   },
+   "text": {
+    "fr": "Neutralise un second ennemi pendant que vous frappez votre cible.",
+    "en": "Takes a second enemy out while you keep hitting your target."
+   },
+   "code": {
+    "fr": "#showtooltip Cécité\n/cast [@mouseover,harm,nodead][] Cécité",
+    "en": "#showtooltip Blind\n/cast [@mouseover,harm,nodead][] Blind"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/rogue/dps-macros"
+  }
+ ],
+ "priest": [
+  {
+   "id": "priest-1",
+   "kind": "healing",
+   "title": {
+    "fr": "Soins rapides intelligents",
+    "en": "Smart Flash Heal"
+   },
+   "text": {
+    "fr": "Coupe l'incantation en cours et soigne l'allié survolé, sinon la cible, sinon vous.",
+    "en": "Cancels your cast and heals the hovered ally, otherwise your target, otherwise you."
+   },
+   "code": {
+    "fr": "#showtooltip Soins rapides\n/stopcasting\n/cast [@mouseover,help,nodead][help,nodead][@player] Soins rapides",
+    "en": "#showtooltip Flash Heal\n/stopcasting\n/cast [@mouseover,help,nodead][help,nodead][@player] Flash Heal"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/priest/healer-macros"
+  },
+  {
+   "id": "priest-2",
+   "kind": "healing",
+   "title": {
+    "fr": "Mot de pouvoir : Bouclier au survol",
+    "en": "Mouseover Power Word: Shield"
+   },
+   "text": {
+    "fr": "Protège l'allié survolé sans changer de cible.",
+    "en": "Shields the hovered ally without retargeting."
+   },
+   "code": {
+    "fr": "#showtooltip Mot de pouvoir : Bouclier\n/cast [@mouseover,help,nodead][help,nodead][@player] Mot de pouvoir : Bouclier",
+    "en": "#showtooltip Power Word: Shield\n/cast [@mouseover,help,nodead][help,nodead][@player] Power Word: Shield"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/priest/healer-macros"
+  },
+  {
+   "id": "priest-3",
+   "kind": "healing",
+   "title": {
+    "fr": "Dissipation intelligente",
+    "en": "Smart Dispel Magic"
+   },
+   "text": {
+    "fr": "Dissipe un allié survolé, purge un ennemi ciblé, sinon vous-même.",
+    "en": "Cleanses a hovered ally, purges a targeted enemy, otherwise yourself."
+   },
+   "code": {
+    "fr": "#showtooltip Dissipation de la magie\n/cast [@mouseover,help,nodead][help,nodead][harm,nodead][@player] Dissipation de la magie",
+    "en": "#showtooltip Dispel Magic\n/cast [@mouseover,help,nodead][help,nodead][harm,nodead][@player] Dispel Magic"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/priest/healer-macros"
+  },
+  {
+   "id": "priest-4",
+   "kind": "healing",
+   "title": {
+    "fr": "Abolir maladie intelligent",
+    "en": "Smart Abolish Disease"
+   },
+   "text": {
+    "fr": "Retire les maladies de l'allié survolé, de la cible ou de vous-même.",
+    "en": "Removes diseases from the hovered ally, your target or yourself."
+   },
+   "code": {
+    "fr": "#showtooltip Abolir maladie\n/cast [@mouseover,help,nodead][help,nodead][@player] Abolir maladie",
+    "en": "#showtooltip Abolish Disease\n/cast [@mouseover,help,nodead][help,nodead][@player] Abolish Disease"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/priest/healer-macros"
+  },
+  {
+   "id": "priest-5",
+   "kind": "combat",
+   "title": {
+    "fr": "Soin ou Châtiment",
+    "en": "Heal or Smite"
+   },
+   "text": {
+    "fr": "Soigne un allié, ou lance Châtiment si la cible est un ennemi.",
+    "en": "Heals an ally, or casts Smite if your target is an enemy."
+   },
+   "code": {
+    "fr": "#showtooltip\n/cast [@mouseover,help,nodead][help,nodead] Soins; [harm,nodead] Châtiment",
+    "en": "#showtooltip\n/cast [@mouseover,help,nodead][help,nodead] Heal; [harm,nodead] Smite"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/priest/healer-macros"
+  }
+ ],
+ "shaman": [
+  {
+   "id": "shaman-1",
+   "kind": "healing",
+   "title": {
+    "fr": "Salve de guérison intelligente",
+    "en": "Smart Chain Heal"
+   },
+   "text": {
+    "fr": "Soigne l'allié survolé, sinon la cible, sinon vous-même.",
+    "en": "Heals the hovered ally, otherwise your target, otherwise yourself."
+   },
+   "code": {
+    "fr": "#showtooltip Salve de guérison\n/cast [@mouseover,help,nodead][help,nodead][@player] Salve de guérison",
+    "en": "#showtooltip Chain Heal\n/cast [@mouseover,help,nodead][help,nodead][@player] Chain Heal"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/shaman/healer-macros"
+  },
+  {
+   "id": "shaman-2",
+   "kind": "control",
+   "title": {
+    "fr": "Interruption immédiate",
+    "en": "Instant interrupt"
+   },
+   "text": {
+    "fr": "Coupe votre incantation pour lancer Horion de terre tout de suite.",
+    "en": "Stops your cast to fire Earth Shock right away."
+   },
+   "code": {
+    "fr": "#showtooltip Horion de terre\n/stopcasting\n/cast Horion de terre",
+    "en": "#showtooltip Earth Shock\n/stopcasting\n/cast Earth Shock"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/shaman/healer-macros"
+  },
+  {
+   "id": "shaman-3",
+   "kind": "combat",
+   "title": {
+    "fr": "Horion de flammes + attaque auto",
+    "en": "Flame Shock + auto attack"
+   },
+   "text": {
+    "fr": "Ouvre avec Horion de flammes et lance l'attaque automatique.",
+    "en": "Opens with Flame Shock and starts auto attack."
+   },
+   "code": {
+    "fr": "#showtooltip Horion de flammes\n/cast Horion de flammes\n/startattack",
+    "en": "#showtooltip Flame Shock\n/cast Flame Shock\n/startattack"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/shaman/healer-macros"
+  },
+  {
+   "id": "shaman-4",
+   "kind": "utility",
+   "title": {
+    "fr": "Améliorations en une touche",
+    "en": "One-key buffs"
+   },
+   "text": {
+    "fr": "Bouclier de foudre puis Arme Furie-des-vents en appuyant deux fois.",
+    "en": "Lightning Shield, then Windfury Weapon on the second press."
+   },
+   "code": {
+    "fr": "#showtooltip\n/castsequence reset=2 Bouclier de foudre, Arme Furie-des-vents",
+    "en": "#showtooltip\n/castsequence reset=2 Lightning Shield, Windfury Weapon"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/shaman/healer-macros"
+  },
+  {
+   "id": "shaman-5",
+   "kind": "combat",
+   "title": {
+    "fr": "Soin ou Éclair",
+    "en": "Heal or Lightning Bolt"
+   },
+   "text": {
+    "fr": "Soigne un allié, ou lance Éclair si la cible est un ennemi.",
+    "en": "Heals an ally, or casts Lightning Bolt if your target is an enemy."
+   },
+   "code": {
+    "fr": "#showtooltip\n/cast [@mouseover,help,nodead][help,nodead] Vague de soins inférieurs; [harm,nodead] Eclair",
+    "en": "#showtooltip\n/cast [@mouseover,help,nodead][help,nodead] Lesser Healing Wave; [harm,nodead] Lightning Bolt"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/shaman/healer-macros"
+  }
+ ],
+ "mage": [
+  {
+   "id": "mage-1",
+   "kind": "control",
+   "title": {
+    "fr": "Métamorphose au survol",
+    "en": "Mouseover Polymorph"
+   },
+   "text": {
+    "fr": "Transforme un second ennemi sans perdre votre cible.",
+    "en": "Sheeps a second enemy without losing your target."
+   },
+   "code": {
+    "fr": "#showtooltip Métamorphose\n/cast [@mouseover,harm,nodead][] Métamorphose",
+    "en": "#showtooltip Polymorph\n/cast [@mouseover,harm,nodead][] Polymorph"
+   },
+   "source": null
+  },
+  {
+   "id": "mage-2",
+   "kind": "control",
+   "title": {
+    "fr": "Contresort immédiat",
+    "en": "Instant Counterspell"
+   },
+   "text": {
+    "fr": "Coupe votre incantation et interrompt l'ennemi survolé ou ciblé.",
+    "en": "Stops your cast and interrupts the hovered or targeted enemy."
+   },
+   "code": {
+    "fr": "#showtooltip Contresort\n/stopcasting\n/cast [@mouseover,harm,nodead][] Contresort",
+    "en": "#showtooltip Counterspell\n/stopcasting\n/cast [@mouseover,harm,nodead][] Counterspell"
+   },
+   "source": null
+  },
+  {
+   "id": "mage-3",
+   "kind": "combat",
+   "title": {
+    "fr": "Explosion pyrotechnique instantanée",
+    "en": "Instant Pyroblast"
+   },
+   "text": {
+    "fr": "Présence spirituelle puis Explosion pyrotechnique en une touche.",
+    "en": "Presence of Mind then Pyroblast on one key."
+   },
+   "code": {
+    "fr": "#showtooltip Explosion pyrotechnique\n/stopcasting\n/cast Présence spirituelle\n/stopcasting\n/cast Explosion pyrotechnique",
+    "en": "#showtooltip Pyroblast\n/stopcasting\n/cast Presence of Mind\n/stopcasting\n/cast Pyroblast"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/mage/dps-macros"
+  },
+  {
+   "id": "mage-4",
+   "kind": "healing",
+   "title": {
+    "fr": "Délivrance de la malédiction mineure",
+    "en": "Smart Remove Lesser Curse"
+   },
+   "text": {
+    "fr": "Retire une malédiction de l'allié survolé, de la cible ou de vous-même.",
+    "en": "Removes a curse from the hovered ally, your target or yourself."
+   },
+   "code": {
+    "fr": "#showtooltip Délivrance de la malédiction mineure\n/cast [@mouseover,help,nodead][help,nodead][@player] Délivrance de la malédiction mineure",
+    "en": "#showtooltip Remove Lesser Curse\n/cast [@mouseover,help,nodead][help,nodead][@player] Remove Lesser Curse"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/mage/dps-macros"
+  },
+  {
+   "id": "mage-5",
+   "kind": "utility",
+   "title": {
+    "fr": "Eau puis nourriture",
+    "en": "Water then food"
+   },
+   "text": {
+    "fr": "Invoque l'eau, puis la nourriture à l'appui suivant.",
+    "en": "Conjures water, then food on the next press."
+   },
+   "code": {
+    "fr": "#showtooltip\n/castsequence reset=4 Invocation d'eau, Invocation de nourriture",
+    "en": "#showtooltip\n/castsequence reset=4 Conjure Water, Conjure Food"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/mage/dps-macros"
+  }
+ ],
+ "warlock": [
+  {
+   "id": "warlock-1",
+   "kind": "control",
+   "title": {
+    "fr": "Peur au survol",
+    "en": "Mouseover Fear"
+   },
+   "text": {
+    "fr": "Effraie un second ennemi sans perdre votre cible.",
+    "en": "Fears a second enemy without losing your target."
+   },
+   "code": {
+    "fr": "#showtooltip Peur\n/cast [@mouseover,harm,nodead][] Peur",
+    "en": "#showtooltip Fear\n/cast [@mouseover,harm,nodead][] Fear"
+   },
+   "source": null
+  },
+  {
+   "id": "warlock-2",
+   "kind": "combat",
+   "title": {
+    "fr": "Plaie d'agonie au survol",
+    "en": "Mouseover Bane of Agony"
+   },
+   "text": {
+    "fr": "Pose la plaie sur plusieurs ennemis en survolant chacun. Dans Forever, Malédiction d'agonie devient Plaie d'agonie.",
+    "en": "Spreads the bane by hovering each enemy. In Forever, Curse of Agony is now Bane of Agony."
+   },
+   "code": {
+    "fr": "#showtooltip Plaie d'agonie\n/cast [@mouseover,harm,nodead][] Plaie d'agonie",
+    "en": "#showtooltip Bane of Agony\n/cast [@mouseover,harm,nodead][] Bane of Agony"
+   },
+   "source": null
+  },
+  {
+   "id": "warlock-3",
+   "kind": "pet",
+   "title": {
+    "fr": "Capacité du démon, une touche",
+    "en": "One-key demon ability"
+   },
+   "text": {
+    "fr": "Lance la capacité clé du démon invoqué, quel qu'il soit.",
+    "en": "Casts the key ability of whichever demon is summoned."
+   },
+   "code": {
+    "fr": "/cast Bouclier de feu\n/cast Sacrifice\n/cast Verrou magique\n/cast Séduction",
+    "en": "/cast Fire Shield\n/cast Sacrifice\n/cast Spell Lock\n/cast Seduction"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/warlock/dps-macros"
+  },
+  {
+   "id": "warlock-4",
+   "kind": "pet",
+   "title": {
+    "fr": "Démon sur les totems",
+    "en": "Demon on totems"
+   },
+   "text": {
+    "fr": "Envoie le démon sur les totems gênants en PvP.",
+    "en": "Sends your demon at the annoying totems in PvP."
+   },
+   "code": {
+    "fr": "/petattack [@Totem de Vague de mana]\n/petattack [@Totem de Séisme]\n/petattack [@Totem de Glèbe]\n/petattack [@Totem Furie-des-vents]",
+    "en": "/petattack [@Mana Tide Totem]\n/petattack [@Tremor Totem]\n/petattack [@Grounding Totem]\n/petattack [@Windfury Totem]"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/warlock/dps-macros"
+  }
+ ],
+ "druid": [
+  {
+   "id": "druid-1",
+   "kind": "utility",
+   "title": {
+    "fr": "Forme d'ours depuis n'importe quelle forme",
+    "en": "Bear Form from any form"
+   },
+   "text": {
+    "fr": "Quitte la forme en cours et passe en ours en un seul appui.",
+    "en": "Leaves your current form and goes Bear in a single press."
+   },
+   "code": {
+    "fr": "/cancelaura [stance:2] Forme aquatique; [stance:3] Forme de félin; [stance:4] Forme de voyage\n/stopcasting\n/cast [nostance] Forme d’ours",
+    "en": "/cancelaura [stance:2] Aquatic Form; [stance:3] Cat Form; [stance:4] Travel Form\n/stopcasting\n/cast [nostance] Bear Form"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/druid/healer-macros"
+  },
+  {
+   "id": "druid-2",
+   "kind": "utility",
+   "title": {
+    "fr": "Félin + Rôder, même à cheval",
+    "en": "Cat + Prowl, even mounted"
+   },
+   "text": {
+    "fr": "Descend de monture, passe en félin puis rôde hors combat.",
+    "en": "Dismounts, shifts to Cat, then Prowls out of combat."
+   },
+   "code": {
+    "fr": "#showtooltip Rôder\n/dismount\n/cast [nostance:3] Forme de félin; [nostealth,nocombat] Rôder",
+    "en": "#showtooltip Prowl\n/dismount\n/cast [nostance:3] Cat Form; [nostealth,nocombat] Prowl"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/druid/healer-macros"
+  },
+  {
+   "id": "druid-3",
+   "kind": "healing",
+   "title": {
+    "fr": "Rétablissement intelligent",
+    "en": "Smart Regrowth"
+   },
+   "text": {
+    "fr": "Soigne l'allié survolé, la cible, la cible de la cible, sinon vous-même.",
+    "en": "Heals the hovered ally, your target, your target's target, otherwise yourself."
+   },
+   "code": {
+    "fr": "#showtooltip Rétablissement\n/cast [@mouseover,help][help,nodead][@targettarget,help,nodead][@player] Rétablissement",
+    "en": "#showtooltip Regrowth\n/cast [@mouseover,help][help,nodead][@targettarget,help,nodead][@player] Regrowth"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/druid/healer-macros"
+  },
+  {
+   "id": "druid-4",
+   "kind": "healing",
+   "title": {
+    "fr": "Soin instantané d'urgence",
+    "en": "Emergency instant heal"
+   },
+   "text": {
+    "fr": "Quitte la forme, active Rapidité de la nature et lance Toucher guérisseur.",
+    "en": "Leaves form, pops Nature's Swiftness and casts Healing Touch."
+   },
+   "code": {
+    "fr": "#showtooltip Rapidité de la nature\n/cancelform\n/cast Rapidité de la nature\n/cast [@mouseover,help,nodead][help,nodead][@player] Toucher guérisseur",
+    "en": "#showtooltip Nature's Swiftness\n/cancelform\n/cast Nature's Swiftness\n/cast [@mouseover,help,nodead][help,nodead][@player] Healing Touch"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/druid/healer-macros"
+  },
+  {
+   "id": "druid-5",
+   "kind": "control",
+   "title": {
+    "fr": "Charge farouche depuis n'importe où",
+    "en": "Feral Charge from anywhere"
+   },
+   "text": {
+    "fr": "Passe en ours si besoin puis charge.",
+    "en": "Shifts to Bear if needed, then charges."
+   },
+   "code": {
+    "fr": "#showtooltip Charge farouche\n/cancelform [noform:1]\n/cast [noform:1] Forme d’ours redoutable\n/cast Charge farouche",
+    "en": "#showtooltip Feral Charge\n/cancelform [noform:1]\n/cast [noform:1] Dire Bear Form\n/cast Feral Charge"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/druid/healer-macros"
+  },
+  {
+   "id": "druid-6",
+   "kind": "combat",
+   "title": {
+    "fr": "Ouragan au curseur",
+    "en": "Hurricane at cursor"
+   },
+   "text": {
+    "fr": "Lance Ouragan directement là où pointe la souris.",
+    "en": "Casts Hurricane right where your mouse points."
+   },
+   "code": {
+    "fr": "#showtooltip Ouragan\n/cast [@cursor] Ouragan",
+    "en": "#showtooltip Hurricane\n/cast [@cursor] Hurricane"
+   },
+   "source": "https://www.wowhead.com/classic/guide/classes/druid/healer-macros"
+  }
+ ]
+}

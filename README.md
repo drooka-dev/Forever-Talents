@@ -29,7 +29,8 @@ En local : `npm run dev` (nécessite `rustup target add wasm32-unknown-unknown` 
 - `src/data/talents.json` : talents des 9 classes en français et en anglais. Structure, ordre et version du lien de [wowforevertalent.com](https://wowforevertalent.com) ; noms et descriptions de [Wowhead Forever](https://www.wowhead.com/forever/talent-calc) quand le site ne les traduit pas. Régénéré par `node scripts/import-talents.mjs`.
 - `core/src/guides.rs` : onglet Guide. Pour chaque spécialisation et chaque mode (PvE, PvP, PEX), garde le build principal de la section Wowhead qui respecte les règles, puis calcule ses 3 talents clés et ses écarts avec le build PvE.
 - `src/data/guides.json` : builds des guides de classe [Wowhead Forever](https://www.wowhead.com/forever/guides/classes), dans l'ordre des pages. Régénéré par `node scripts/import-guides.mjs`.
-- `scripts/raw/` : instantanés des sources (wowforevertalent.com, données et builds Wowhead) utilisés par ces deux scripts.
+- `src/data/macros.json` : onglet Macros (47 macros, 4 à 6 par classe), en français et en anglais. Écrites dans `scripts/macros-source.mjs` à partir des guides de macros de Wowhead Classic, plus quelques modèles courants ; `node scripts/build-macros.mjs` vérifie que chaque sort existe dans WoW Forever, le traduit pour le client français et contrôle la limite de 255 caractères. Les noms des sorts viennent de `node scripts/fetch-spell-names.mjs` (infobulles Wowhead Forever).
+- `scripts/raw/` : instantanés des sources (wowforevertalent.com, données, builds, macros et noms de sorts Wowhead) utilisés par ces scripts.
 - `src/guideTexts.ts` : textes courts du guide (une ligne par mode, rôle de chaque spécialisation).
 
 Utilisation : clic gauche pour ajouter un rang, clic droit pour le retirer.

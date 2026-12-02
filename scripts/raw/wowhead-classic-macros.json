@@ -1,0 +1,666 @@
+[
+ {
+  "page": "druid/healer",
+  "section": "Shapeshifting",
+  "title": null,
+  "code": "/cancelaura [stance:1] Bear Form; [stance:2] Aquatic Form; [stance:3] Cat Form; [stance:4] Travel Form",
+  "desc": "This will cancel out any form you are in.",
+  "before": "nvoluted at times. The forms are not on a global cooldown, but many spells can only be used in certain forms. Additionally, you can only talk to NPCs while in humanoid form. To minimize how many buttons you need to press to use an ability, or to shapeshift more efficiently, try some of these macros."
+ },
+ {
+  "page": "druid/healer",
+  "section": "Shapeshifting",
+  "title": null,
+  "code": "/cancelaura [stance:2] Aquatic Form; [stance:3] Cat Form; [stance:4] Travel Form\n/stopcasting\n/cast [nostance] Bear Form",
+  "desc": "This will cancel any form, stop your cast, and shapeshift you into Bear Form. If you are already in Bear Form, it does not shift you out. If you want it to shift you out when you press it again, add \"/cast Bear Form\" to the end of the macro.",
+  "before": "n forms. Additionally, you can only talk to NPCs while in humanoid form. To minimize how many buttons you need to press to use an ability, or to shapeshift more efficiently, try some of these macros. /cancelaura Bear Form; Aquatic Form; Cat Form; Travel Form This will cancel out any form you are in."
+ },
+ {
+  "page": "druid/healer",
+  "section": "Shapeshifting",
+  "title": null,
+  "code": "/cancelaura [stance:1] Bear Form; [stance:2] Aquatic Form; [stance:4] Travel Form\n/stopcasting\n/cast [nostance] Cat Form",
+  "desc": "This will cancel any form, stop your cast, and shapeshift you into Cat Form. If you are already in Cat Form, it does not shift you out. Just like above, if you'd like to press it again to shapeshift back out of Cat Form, simply add \"/cast Cat Form\" to the end.",
+  "before": "c Form; Cat Form; Travel Form /stopcasting /cast Bear Form This will cancel any form, stop your cast, and shapeshift you into Bear Form. If you are already in Bear Form, it does not shift you out. If you want it to shift you out when you press it again, add \"/cast Bear Form\" to the end of the macro."
+ },
+ {
+  "page": "druid/healer",
+  "section": "Shapeshifting",
+  "title": null,
+  "code": "/cancelaura [stance:1] Bear Form; [stance:2] Aquatic Form; [stance:3] Cat Form\n/stopcasting\n/cast [nostance] Travel Form",
+  "desc": "This will cancel any form, stop your cast, and shapeshift you into Travel Form. If you are already in Travel Form, it does not shift you out. If you would like to press this macro again to shapeshift back out, add \"/cast Travel Form\" to the end of the macro.",
+  "before": "Travel Form /stopcasting /cast Cat Form This will cancel any form, stop your cast, and shapeshift you into Cat Form. If you are already in Cat Form, it does not shift you out. Just like above, if you'd like to press it again to shapeshift back out of Cat Form, simply add \"/cast Cat Form\" to the end."
+ },
+ {
+  "page": "druid/healer",
+  "section": "Shapeshifting",
+  "title": null,
+  "code": "#showtooltip Dash\n/cancelaura [stance:1] Bear Form; [stance:2] Aquatic Form; [stance:4] Travel Form\n/cast [nostance] Cat Form\n/cast Dash",
+  "desc": "This will cancel any form that does not allow the use of Dash, and then cast Dash.",
+  "before": "; Cat Form /stopcasting /cast Travel Form This will cancel any form, stop your cast, and shapeshift you into Travel Form. If you are already in Travel Form, it does not shift you out. If you would like to press this macro again to shapeshift back out, add \"/cast Travel Form\" to the end of the macro."
+ },
+ {
+  "page": "druid/healer",
+  "section": "Shapeshifting",
+  "title": null,
+  "code": "#showtooltip Prowl\n/cancelaura [stance:1] Bear Form; [stance:2] Aquatic Form\n/cast [nostance:3] Cat Form(Shapeshift); [nostealth, nocombat]\n/cast Prowl",
+  "desc": "This will cancel your form, shift you to Cat Form, and then cast Prowl if you are not already stealthed.",
+  "before": "ou out. If you would like to press this macro again to shapeshift back out, add \"/cast Travel Form\" to the end of the macro. #showtooltip Dash /cancelaura Bear Form; Aquatic Form; Travel Form /cast Cat Form /cast Dash This will cancel any form that does not allow the use of Dash, and then cast Dash."
+ },
+ {
+  "page": "druid/healer",
+  "section": "Shapeshifting",
+  "title": null,
+  "code": "#showtooltip Prowl\n/dismount\n/cast Cat Form\n/cast Prowl",
+  "desc": "This will let you cast Prowl from a mount.",
+  "before": "t Form /cast Dash This will cancel any form that does not allow the use of Dash, and then cast Dash. #showtooltip Prowl /cancelaura Bear Form; Aquatic Form /cast Cat Form(Shapeshift); /cast Prowl This will cancel your form, shift you to Cat Form, and then cast Prowl if you are not already stealthed."
+ },
+ {
+  "page": "druid/healer",
+  "section": "Shapeshifting",
+  "title": null,
+  "code": "#showtooltip Entangling Roots\n/cancelform\n/cast Entangling Roots",
+  "desc": "This allows you to cast any ability that requires humanoid form by canceling your existing form. You can substitute in any spell that requires you to be in humanoid form.",
+  "before": ". #showtooltip Prowl /cancelaura Bear Form; Aquatic Form /cast Cat Form(Shapeshift); /cast Prowl This will cancel your form, shift you to Cat Form, and then cast Prowl if you are not already stealthed. #showtooltip Prowl /dismount /cast Cat Form /cast Prowl This will let you cast Prowl from a mount."
+ },
+ {
+  "page": "druid/healer",
+  "section": "Healing",
+  "title": null,
+  "code": "#showtooltip Regrowth\n/cast [@mouseover,help][help,nodead][@targettarget,help,nodead][@player] Regrowth",
+  "desc": "This is a mouseover macro. Replace \"Regrowth\" with whatever spell you wish to use.",
+  "before": "m /cast Prowl This will let you cast Prowl from a mount. #showtooltip Entangling Roots /cancelform /cast Entangling Roots This allows you to cast any ability that requires humanoid form by canceling your existing form. You can substitute in any spell that requires you to be in humanoid form. Healing"
+ },
+ {
+  "page": "druid/healer",
+  "section": "Healing",
+  "title": null,
+  "code": "#showtooltip\n/cast [mod:alt]Regrowth; Healing Touch",
+  "desc": "This is a modifier macro. If you press Alt, it casts Regrowth. Otherwise, it casts Healing Touch. You can substitute these spells for any other abilities.",
+  "before": "manoid form by canceling your existing form. You can substitute in any spell that requires you to be in humanoid form. Healing #showtooltip Regrowth /cast [@mouseover,help][@targettarget,help,nodead][@player] Regrowth This is a mouseover macro. Replace \"Regrowth\" with whatever spell you wish to use."
+ },
+ {
+  "page": "druid/healer",
+  "section": "Healing",
+  "title": null,
+  "code": "#showtooltip Nature's Swiftness\n/cancelform\n/cast Nature's Swiftness\n/cast [@mouseover,help][help,nodead][@targettarget,help,nodead][@player] Healing Touch",
+  "desc": "This macro pairs your {spell:17116} talent with a powerful Healing Touch.",
+  "before": "][@player] Regrowth This is a mouseover macro. Replace \"Regrowth\" with whatever spell you wish to use. #showtooltip /cast Regrowth; Healing Touch This is a modifier macro. If you press Alt, it casts Regrowth. Otherwise, it casts Healing Touch. You can substitute these spells for any other abilities."
+ },
+ {
+  "page": "druid/healer",
+  "section": "Other",
+  "title": null,
+  "code": "#showtooltip Feral Charge\n/cancelform [noform:1]\n/cast [noform:1] Dire Bear Form\n/cast Feral Charge",
+  "desc": "This macro swaps you into Bear and will Feral Charge, but requires you to be taking the Furor talent.",
+  "before": "casts Healing Touch. You can substitute these spells for any other abilities. #showtooltip Nature's Swiftness /cancelform /cast Nature's Swiftness /cast [@mouseover,help][@targettarget,help,nodead][@player] Healing Touch This macro pairs your {spell:17116} talent with a powerful Healing Touch. Other"
+ },
+ {
+  "page": "druid/healer",
+  "section": "Weapon Swaps",
+  "title": null,
+  "code": "/cast Bear Form\n/equip WEAPON",
+  "desc": "Replace \"WEAPON\" with the weapon you want to use with Bear Form. Replace \"Bear Form\" with any other form.",
+  "before": "cast Feral Charge This macro swaps you into Bear and will Feral Charge, but requires you to be taking the Furor talent. Weapon Swaps Since weapons are glorified stat sticks for Druids in Classic, you can actually swap out weapons while in combat to optimize your performance. Below are some examples."
+ },
+ {
+  "page": "druid/healer",
+  "section": "Weapon Swaps",
+  "title": null,
+  "code": "/cast Rejuvenation\n/equip WEAPON",
+  "desc": "You can even swap weapons for each cast you do. Replace \"WEAPON\" with your choice of weapon and \"Rejuvenation\" with whatever spell you want to use.",
+  "before": "ce weapons are glorified stat sticks for Druids in Classic, you can actually swap out weapons while in combat to optimize your performance. Below are some examples. /cast Bear Form /equip WEAPON Replace \"WEAPON\" with the weapon you want to use with Bear Form. Replace \"Bear Form\" with any other form."
+ },
+ {
+  "page": "druid/healer",
+  "section": "Weapon Swaps",
+  "title": null,
+  "code": "#showtooltip Innervate\n/equip WEAPON\n/cast Innervate",
+  "desc": "Similarly, you can get more benefit out of your Innervate (if you choose to use it on yourself) by swapping out a weapon with higher Spirit. Replace \"WEAPON\" with your choice of weapon.",
+  "before": "/equip WEAPON Replace \"WEAPON\" with the weapon you want to use with Bear Form. Replace \"Bear Form\" with any other form. /cast Rejuvenation /equip WEAPON You can even swap weapons for each cast you do. Replace \"WEAPON\" with your choice of weapon and \"Rejuvenation\" with whatever spell you want to use."
+ },
+ {
+  "page": "druid/healer",
+  "section": "Other",
+  "title": null,
+  "code": "#showtooltip Hurricane\n/cast [@cursor] Hurricane",
+  "desc": "This will cast Hurricane at your cursor location.",
+  "before": "and \"Rejuvenation\" with whatever spell you want to use. #showtooltip Innervate /equip WEAPON /cast Innervate Similarly, you can get more benefit out of your Innervate (if you choose to use it on yourself) by swapping out a weapon with higher Spirit. Replace \"WEAPON\" with your choice of weapon. Other"
+ },
+ {
+  "page": "hunter/dps",
+  "section": "DPS Macros",
+  "title": "Auto Shot Macro",
+  "code": "#showtooltip Auto Shot\n/cleartarget [dead]\n/targetenemy [noharm]\n/cast !Auto Shot",
+  "desc": "This is a must-have for all Hunters for both PvE and PvP; it will make you {spell:75} but also will not cancel it if you spam it, unlike the built-in spell book version. It also will clear your target if it is friendly or dead and target the nearest hostile then cast Auto-Shot. You can remove the 2nd and 3rd line if you don't wish to have the targeting function.",
+  "before": "ities depending on whether the target is friendly or hostile, define targeting conditions, and much more. For more information on creating macros, including full lists of conditionals, modifiers, and other command customizations you can use, refer to our full Macros guide. DPS Macros Auto Shot Macro"
+ },
+ {
+  "page": "hunter/dps",
+  "section": "DPS Macros",
+  "title": "Auto Shot - Pet Attack Macro",
+  "code": "#showtooltip Auto Shot\n/cast !Auto Shot\n/petattack",
+  "desc": "Similar to the Auto Shot Macro but with the added function that your pet will attack your current target. This can be used for target swapping or initiating but be wary when using this on some encounters or situations where you want your pet on passive or a different target. You can also add in the targeting functions from the previous Macro, but I generally avoid this as it is mainly used to swap to a specific target and not just target the closest enemy and send your pet in.",
+  "before": "o will not cancel it if you spam it, unlike the built-in spell book version. It also will clear your target if it is friendly or dead and target the nearest hostile then cast Auto-Shot. You can remove the 2nd and 3rd line if you don't wish to have the targeting function. Auto Shot - Pet Attack Macro"
+ },
+ {
+  "page": "hunter/dps",
+  "section": "DPS Macros",
+  "title": "Initiation Macro",
+  "code": "#showtooltip Auto Shot\n/cleartarget [dead]\n/targetenemy [noharm]\n/cast !Auto Shot\n/petattack\n/cast Hunter's Mark",
+  "desc": "This is a nice lazy macro for initiating a fight; it will auto-target the nearest hostile, send your pet in to attack, use {spell:75} and cast {spell:1130} at the same time. This isn't always useful as you may want to mana up after casting Hunter's Mark, but for open world and non-raid-boss encounters, it is convenient. You can also replace Hunter's Mark with any of your instant shots if that suits your situation better.",
+  "before": "nters or situations where you want your pet on passive or a different target. You can also add in the targeting functions from the previous Macro, but I generally avoid this as it is mainly used to swap to a specific target and not just target the closest enemy and send your pet in. Initiation Macro"
+ },
+ {
+  "page": "hunter/dps",
+  "section": "DPS Macros",
+  "title": "Melee Macro",
+  "code": "/startattack\n/cast Raptor Strike\n/cast Counterattack\n/cast Mongoose Bite",
+  "desc": "This will start melee Auto-Attacks and cast {spell:14266} as a priority and then either {spell:20910} (if specced) or {spell:14271} on the second press. A good one keybind macro for your melee weaving.",
+  "before": "d cast {spell:1130} at the same time. This isn't always useful as you may want to mana up after casting Hunter's Mark, but for open world and non-raid-boss encounters, it is convenient. You can also replace Hunter's Mark with any of your instant shots if that suits your situation better. Melee Macro"
+ },
+ {
+  "page": "hunter/dps",
+  "section": "DPS Macros",
+  "title": "Target Enemy/Use Ability Macro",
+  "code": "#showtooltip Auto Shot\n/cleartarget [dead]\n/targetenemy [noharm]\n/cast Arcane Shot",
+  "desc": "This will target the nearest hostile and cast {spell:14287}. You can replace \"Arcane Shot\" with other abilities such as \"{spell:25295}\" and it will have the same function.",
+  "before": "tattack /cast Raptor Strike /cast Counterattack /cast Mongoose Bite This will start melee Auto-Attacks and cast {spell:14266} as a priority and then either {spell:20910} (if specced) or {spell:14271} on the second press. A good one keybind macro for your melee weaving. Target Enemy/Use Ability Macro"
+ },
+ {
+  "page": "hunter/dps",
+  "section": "CC Macros",
+  "title": "Scatter Shot Macro",
+  "code": "#showtooltip Scatter Shot\n/petpassive\n/cast Scatter Shot",
+  "desc": "This puts your pet on passive as you cast {spell:19503} so that no damage will go off and cancel the effect. A convenient macro to successfully get your traps off.",
+  "before": ". Target Enemy/Use Ability Macro #showtooltip Auto Shot /cleartarget /targetenemy /cast Arcane Shot This will target the nearest hostile and cast {spell:14287}. You can replace \"Arcane Shot\" with other abilities such as \"{spell:25295}\" and it will have the same function. CC Macros Scatter Shot Macro"
+ },
+ {
+  "page": "hunter/dps",
+  "section": "CC Macros",
+  "title": "Feign Death - Trap",
+  "code": "#showtooltip Freezing Trap\n/cast Feign Death\n/petpassive\n/cast Freezing Trap",
+  "desc": "Similar to the Scatter Shot Macro, this will also place your pet on Passive while casting {spell:5384} and {spell:1499} simultaneously. Very useful to guarantee that your pet does not break your trap as you place it, you can also replace \"Freezing Trap\" with any of your other traps you wish to place during combat.",
+  "before": "it will have the same function. CC Macros Scatter Shot Macro #showtooltip Scatter Shot /petpassive /cast Scatter Shot This puts your pet on passive as you cast {spell:19503} so that no damage will go off and cancel the effect. A convenient macro to successfully get your traps off. Feign Death - Trap"
+ },
+ {
+  "page": "hunter/dps",
+  "section": "CC Macros",
+  "title": "Low Mana Wing Clip",
+  "code": "#showtooltip Wing Clip\n/cast Wing Clip\n/cast Wing Clip(Rank 2)\n/cast Wing Clip(Rank 1)",
+  "desc": "This is a fail-safe macro for Wing Clip that will operate regularly unless you don't have enough mana for a max rank {spell:14268}. Without enough mana for a rank 3, It will attempt to use rank 2, and if you still don't have the mana for that, it will use rank 1 all in the single press.",
+  "before": " this will also place your pet on Passive while casting {spell:5384} and {spell:1499} simultaneously. Very useful to guarantee that your pet does not break your trap as you place it, you can also replace \"Freezing Trap\" with any of your other traps you wish to place during combat. Low Mana Wing Clip"
+ },
+ {
+  "page": "hunter/dps",
+  "section": "Pet Macros",
+  "title": "Pet attack",
+  "code": "/petattack\n/cast Charge\n/cast Dash",
+  "desc": "This will send your pet onto your current target to attack and cast it's Charge or Dash abilities if available. You can use this in combination with your abilities or by itself, which is mainly useful for target switching.",
+  "before": " fail-safe macro for Wing Clip that will operate regularly unless you don't have enough mana for a max rank {spell:14268}. Without enough mana for a rank 3, It will attempt to use rank 2, and if you still don't have the mana for that, it will use rank 1 all in the single press. Pet Macros Pet attack"
+ },
+ {
+  "page": "hunter/dps",
+  "section": "Pet Macros",
+  "title": "Pet Passive",
+  "code": "/petpassive",
+  "desc": "This will set your pet to passive, instantly calling it back towards you and stopping it from dealing damage until commanded to. Similar to Pet Attack, you can combine this with other spells or use it alone.",
+  "before": "e press. Pet Macros Pet attack /petattack /cast Charge /cast Dash This will send your pet onto your current target to attack and cast it's Charge or Dash abilities if available. You can use this in combination with your abilities or by itself, which is mainly useful for target switching. Pet Passive"
+ },
+ {
+  "page": "hunter/dps",
+  "section": "Pet Macros",
+  "title": "Pet Growl",
+  "code": "/cast Growl",
+  "desc": "This uses your pet's taunt ability {spell:2649} on your current target which I find it mainly useful to help pull aggro off group members that shouldn't have it such as a healer or other DPS.",
+  "before": "or by itself, which is mainly useful for target switching. Pet Passive /petpassive This will set your pet to passive, instantly calling it back towards you and stopping it from dealing damage until commanded to. Similar to Pet Attack, you can combine this with other spells or use it alone. Pet Growl"
+ },
+ {
+  "page": "hunter/dps",
+  "section": "Pet Macros",
+  "title": "Pet Stay",
+  "code": "/petstay",
+  "desc": "This commands your pet to stay where it currently is until told to attack or follow. This is mainly useful to keep your pet out of harm's way on certain fights. You can also use it to trick people of your location if you are a using {spell:20580}.",
+  "before": "imilar to Pet Attack, you can combine this with other spells or use it alone. Pet Growl /cast Growl This uses your pet's taunt ability {spell:2649} on your current target which I find it mainly useful to help pull aggro off group members that shouldn't have it such as a healer or other DPS. Pet Stay"
+ },
+ {
+  "page": "hunter/dps",
+  "section": "Pet Macros",
+  "title": "Pet Follow",
+  "code": "/petfollow",
+  "desc": "This commands your pet to follow you, useful if you have commanded it to stay recently.",
+  "before": " a healer or other DPS. Pet Stay /petstay This commands your pet to stay where it currently is until told to attack or follow. This is mainly useful to keep your pet out of harm's way on certain fights. You can also use it to trick people of your location if you are a using {spell:20580}. Pet Follow"
+ },
+ {
+  "page": "hunter/dps",
+  "section": "Defensive Macros",
+  "title": "Aspect of the Monkey/Deterrence",
+  "code": "/cast Aspect of the Monkey\n/cast Deterrence",
+  "desc": "This will activate {spell:13163} and {spell:19263} on a single GCD, a very useful panic button.",
+  "before": " to keep your pet out of harm's way on certain fights. You can also use it to trick people of your location if you are a using {spell:20580}. Pet Follow /petfollow This commands your pet to follow you, useful if you have commanded it to stay recently. Defensive Macros Aspect of the Monkey/Deterrence"
+ },
+ {
+  "page": "mage/dps",
+  "section": "Mage Macros",
+  "title": "Immediate Spell macro",
+  "code": "/SpellStopCasting()\n/cast Spell",
+  "desc": "This macro is for immediately casting a spell, rather than having to cancel the spell cast manually. Just replace “Spell” with a spell and its rank. For example, rank 1 {spell:12826} would be /cast Polymorph (Rank 1). If a spell has no rank, such as {spell:1953}, you only need to put the spell name.",
+  "before": " customizations you can use, refer to our full Macros guide. Mage Macros There are quite a lot of useful macros for Mages, both for PvP and PvE. These macros are mainly used to make your life easier and are generally recommended to be used. However, you must learn what they do. Immediate Spell macro"
+ },
+ {
+  "page": "mage/dps",
+  "section": "Mage Macros",
+  "title": "Totem target macro",
+  "code": "/target Earthbind Totem\n/target Searing Totem\n/target Magma Totem\n/target Mana Spring Totem\n/target Grounding Totem\n/target Healing Stream Totem\n/cast Shoot\n/targetlasttarget",
+  "desc": "This macro checks for Shaman totems, and destroys them with your wand if it finds any. It is generally used for destroying single totems, and then automatically returning the target to the Shaman, or the last targeted enemy.",
+  "before": "mmediately casting a spell, rather than having to cancel the spell cast manually. Just replace “Spell” with a spell and its rank. For example, rank 1 {spell:12826} would be /cast Polymorph (Rank 1). If a spell has no rank, such as {spell:1953}, you only need to put the spell name. Totem target macro"
+ },
+ {
+  "page": "mage/dps",
+  "section": "Mage Macros",
+  "title": "Self & mouse-over de-curse",
+  "code": "/cast [@mouseover, help, nodead][help, nodead][@player]Remove Lesser Curse",
+  "desc": "Very quick and easy way to self de-curse, as well as others by mousing over them.",
+  "before": "aling Stream Totem /cast Shoot /targetlasttarget This macro checks for Shaman totems, and destroys them with your wand if it finds any. It is generally used for destroying single totems, and then automatically returning the target to the Shaman, or the last targeted enemy. Self & mouse-over de-curse"
+ },
+ {
+  "page": "mage/dps",
+  "section": "Mage Macros",
+  "title": "Instant Pyroblast",
+  "code": "/SpellStopCasting()\n/cast Presence of Mind\n/SpellStopCasting()\n/cast Pyroblast",
+  "desc": "If you have {spell:12043} and want to hit someone with an instant {spell:18809} easily, then this is the macro for you. Rather than having to stop casting and click two spells, you can click this one macro.",
+  "before": "destroying single totems, and then automatically returning the target to the Shaman, or the last targeted enemy. Self & mouse-over de-curse /cast [@mouseover, help, nodead][@player]Remove Lesser Curse Very quick and easy way to self de-curse, as well as others by mousing over them. Instant Pyroblast"
+ },
+ {
+  "page": "mage/dps",
+  "section": "Mage Macros",
+  "title": "Mob Tagging Macro",
+  "code": "/target name\n/cast Fire Blast",
+  "desc": "This macro lets you cast an instant Fire Blast on a named mob. Simply change \"name\" with a mobs name, then spam away. It comes in very handy when there's competition for a quest.",
+  "before": "ellStopCasting() /cast Presence of Mind /SpellStopCasting() /cast Pyroblast If you have {spell:12043} and want to hit someone with an instant {spell:18809} easily, then this is the macro for you. Rather than having to stop casting and click two spells, you can click this one macro. Mob Tagging Macro"
+ },
+ {
+  "page": "mage/dps",
+  "section": "Mage Macros",
+  "title": "Water and Food Creation Macro",
+  "code": "#showtooltip\n/castsequence reset=4 Conjure Water, Conjure Food",
+  "desc": "This macro allows you to create the highest rank Water and Food in just one click. It's purely for convenience, but saves you a space on your action bars!",
+  "before": "k two spells, you can click this one macro. Mob Tagging Macro /target name /cast Fire Blast This macro lets you cast an instant Fire Blast on a named mob. Simply change \"name\" with a mobs name, then spam away. It comes in very handy when there's competition for a quest. Water and Food Creation Macro"
+ },
+ {
+  "page": "mage/dps",
+  "section": "Mage Macros",
+  "title": "Macro modifier keys",
+  "code": "[mod:shift] [mod:alt] [mod:ctrl]",
+  "desc": "These three commands will change your macro so you can cast different spells by merely clicking the macro and holding another button. Outro Paragraph Previous Page: Consumables Next Page: Addons",
+  "before": "there's competition for a quest. Water and Food Creation Macro #showtooltip /castsequence reset=4 Conjure Water, Conjure Food This macro allows you to create the highest rank Water and Food in just one click. It's purely for convenience, but saves you a space on your action bars! Macro modifier keys"
+ },
+ {
+  "page": "paladin/healer",
+  "section": "Using #showtooltip",
+  "title": null,
+  "code": "#showtooltip\n/cast Holy Light",
+  "desc": "",
+  "before": "his line, such as the example below. There are two options. First, you can include just \"#showtooltip\" which will default to the tooltip of the first spell used, or you can do \"#showtooltip Holy Light\" which specifies a spell to use the tooltip from. You can include any spell after the #showtooltip."
+ },
+ {
+  "page": "paladin/healer",
+  "section": "Healing Macros",
+  "title": "Mouseover healing macro",
+  "code": "#showtooltip\n/cast [@mouseover, help, nodead] Holy Light",
+  "desc": "A common healing playstyle is to use mouseover macros for your healing spells. This means that instead of having to target a player to heal them, you can simply hover your mouse cursor over their health bar in your raid frames, which can make healing them quicker and more efficient since it requires fewer actions per heal. This can be adapted for any spell that you would cast on a friendly target, like in the example below.",
+  "before": "u can include just \"#showtooltip\" which will default to the tooltip of the first spell used, or you can do \"#showtooltip Holy Light\" which specifies a spell to use the tooltip from. You can include any spell after the #showtooltip. #showtooltip /cast Holy Light Healing Macros Mouseover healing macro"
+ },
+ {
+  "page": "paladin/healer",
+  "section": "Healing Macros",
+  "title": "Mouseover healing macro",
+  "code": "#showtooltip\n/cast [@mouseover, help, nodead] Blessing of Freedom",
+  "desc": "",
+  "before": "ayer to heal them, you can simply hover your mouse cursor over their health bar in your raid frames, which can make healing them quicker and more efficient since it requires fewer actions per heal. This can be adapted for any spell that you would cast on a friendly target, like in the example below."
+ },
+ {
+  "page": "paladin/healer",
+  "section": "DPS Macros",
+  "title": "Holy Shock",
+  "code": "#showtooltip Holy Shock\n/cast [@mouseover, help, nodead] [help, nodead] Holy Shock;\n[harm, nodead] Holy Shock",
+  "desc": "This allows you to cast {spell:20930} on both friendly and enemy targets as a mouseover macro. This also ensures that if you have auto self casting on as an option, it will not automatically cast Holy Shock on yourself if there is not a valid mouseover target.",
+  "before": "raid frames, which can make healing them quicker and more efficient since it requires fewer actions per heal. This can be adapted for any spell that you would cast on a friendly target, like in the example below. #showtooltip /cast [@mouseover, help, nodead] Blessing of Freedom DPS Macros Holy Shock"
+ },
+ {
+  "page": "paladin/healer",
+  "section": "Utility Macros",
+  "title": "Hammer of Justice",
+  "code": "#showtooltip Hammer of Justice\n/script SpellStopCasting()\n/cast Hammer of Justice",
+  "desc": "{spell:10308} is an important control spell that can save your life, in PvP especially. This ensures that you will always stop whatever you are casting to use Hammer of Justice, which means you will never delay it. You can also adapt this for any spell that you feel is important enough, such as {spell:10310}. Outro Paragraph Previous Page: Consumables Next Page: Addons",
+  "before": " Shock This allows you to cast {spell:20930} on both friendly and enemy targets as a mouseover macro. This also ensures that if you have auto self casting on as an option, it will not automatically cast Holy Shock on yourself if there is not a valid mouseover target. Utility Macros Hammer of Justice"
+ },
+ {
+  "page": "paladin/dps",
+  "section": "Using #showtooltip",
+  "title": null,
+  "code": "#showtooltip\n/cast Judgement",
+  "desc": "",
+  "before": "this line, such as the example below. There are two options. First, you can include just \"#showtooltip\" which will default to the tooltip of the first spell used, or you can do \"#showtooltip Judgement\" which specifies a spell to use the tooltip from. You can include any spell after the #showtooltip."
+ },
+ {
+  "page": "paladin/dps",
+  "section": "Healing Macros",
+  "title": "Mouseover healing macro",
+  "code": "#showtooltip\n/cast [@mouseover, help, nodead] Holy Light",
+  "desc": "A common healing playstyle is to use mouseover macros for your healing spells. This means that instead of having to target a player to heal them, you can simply hover your mouse cursor over their health bar in your raid frames, which can make healing them quicker and more efficient since it requires fewer actions per heal. This can be adapted for any spell that you would cast on a friendly target, like in the example below.",
+  "before": "you can include just \"#showtooltip\" which will default to the tooltip of the first spell used, or you can do \"#showtooltip Judgement\" which specifies a spell to use the tooltip from. You can include any spell after the #showtooltip. #showtooltip /cast Judgement Healing Macros Mouseover healing macro"
+ },
+ {
+  "page": "paladin/dps",
+  "section": "Healing Macros",
+  "title": "Mouseover healing macro",
+  "code": "#showtooltip\n/cast [@mouseover, help, nodead] Blessing of Freedom",
+  "desc": "",
+  "before": "ayer to heal them, you can simply hover your mouse cursor over their health bar in your raid frames, which can make healing them quicker and more efficient since it requires fewer actions per heal. This can be adapted for any spell that you would cast on a friendly target, like in the example below."
+ },
+ {
+  "page": "paladin/dps",
+  "section": "DPS Macros",
+  "title": "Consecration",
+  "code": "#showtooltip Consecration\n/cast Consecration(rank 2)\n/cast [mod:shift] Consecration(rank 1)",
+  "desc": "As a Ret Paladin, you will sometimes need to downrank your spells if you have mana issues. One way to make this easier is to add modifiers to your spells, where when you press the modifier, it will cast a downranked version of the spell instead of the normal max rank version.",
+  "before": "id frames, which can make healing them quicker and more efficient since it requires fewer actions per heal. This can be adapted for any spell that you would cast on a friendly target, like in the example below. #showtooltip /cast [@mouseover, help, nodead] Blessing of Freedom DPS Macros Consecration"
+ },
+ {
+  "page": "paladin/dps",
+  "section": "Utility Macros",
+  "title": "Hammer of Justice",
+  "code": "#showtooltip Hammer of Justice\n/script SpellStopCasting()\n/cast Hammer of Justice",
+  "desc": "{spell:10308} is an important control spell that can save your life in PvP, especially. This ensures that you will always stop whatever you are casting to use Hammer of Justice, which means you will never delay it. You can also adapt this for any spell that you feel is important enough, such as {spell:10310}. Outro Paragraph Previous Page: Consumables Next Page: Addons",
+  "before": "Paladin, you will sometimes need to downrank your spells if you have mana issues. One way to make this easier is to add modifiers to your spells, where when you press the modifier, it will cast a downranked version of the spell instead of the normal max rank version. Utility Macros Hammer of Justice"
+ },
+ {
+  "page": "priest/healer",
+  "section": "Using #showtooltip",
+  "title": null,
+  "code": "#showtooltip\n/cast Greater Heal",
+  "desc": "",
+  "before": "splay the first ability or item you specify in the main body of your macro. That said, if you want it to display a certain spell or item when you hover over the button, you can specify its name after #showtooltip. Here's an example of using #showtooltip in a basic macro that will cast {spell:25314}:"
+ },
+ {
+  "page": "priest/healer",
+  "section": "Healing Macros",
+  "title": "Mouseover healing macro",
+  "code": "#showtooltip\n/stopcasting\n/cast [@mouseover, help, nodead] Flash Heal",
+  "desc": "You can bind most of your healing spells to a simple mouseover macro without too much trouble. This helps when you need to cast a particular ability but don't want physically to target the unit. This also stops the previous spell from casting, if you need quickly to switch targets in emergencies. Bear in mind, though, that your global cooldown will still take effect if you just started casting the spell. This works on your direct healing spells ({spell:6064}, {spell:10916}, {spell:25314}) as well as your HoT effect, {spell:25315}.",
+  "before": "cro. That said, if you want it to display a certain spell or item when you hover over the button, you can specify its name after #showtooltip. Here's an example of using #showtooltip in a basic macro that will cast {spell:25314}: #showtooltip /cast Greater Heal Healing Macros Mouseover healing macro"
+ },
+ {
+  "page": "priest/healer",
+  "section": "Healing Macros",
+  "title": "Downranking",
+  "code": "#showtooltip\n/cast Greater Heal(Rank 1)",
+  "desc": "By simply including the rank of the spell you want to use in a bracket after the spell name, you can downrank to any rank you want in macros. If you leave this out, the macro will always default to the highest rank.",
+  "before": "ou need quickly to switch targets in emergencies. Bear in mind, though, that your global cooldown will still take effect if you just started casting the spell. This works on your direct healing spells ({spell:6064}, {spell:10916}, {spell:25314}) as well as your HoT effect, {spell:25315}. Downranking"
+ },
+ {
+  "page": "priest/healer",
+  "section": "Healing Macros",
+  "title": "Dispelling Mind Controls",
+  "code": "#showtooltip\n/targetenemyplayer\n/cast Dispel Magic",
+  "desc": "A macro like this allows for quick mind control dispels on encounters like . Simply press the macro once or twice when the mind controls go out and you'll easily dispel anyone affected by it.",
+  "before": "25315}. Downranking #showtooltip /cast Greater Heal(Rank 1) By simply including the rank of the spell you want to use in a bracket after the spell name, you can downrank to any rank you want in macros. If you leave this out, the macro will always default to the highest rank. Dispelling Mind Controls"
+ },
+ {
+  "page": "priest/healer",
+  "section": "Healing Macros",
+  "title": "Power Word: Shield",
+  "code": "#showtooltip\n/cast [@mouseover, help, nodead] Power Word: Shield",
+  "desc": "This macro will cast {spell:10901} on mouseover, provided your target is friendly and alive.",
+  "before": "highest rank. Dispelling Mind Controls #showtooltip /targetenemyplayer /cast Dispel Magic A macro like this allows for quick mind control dispels on encounters like . Simply press the macro once or twice when the mind controls go out and you'll easily dispel anyone affected by it. Power Word: Shield"
+ },
+ {
+  "page": "priest/healer",
+  "section": "Utility Macros",
+  "title": "Dispel Magic",
+  "code": "#showtooltip\n/cast [@mouseover, help, nodead] Dispel Magic;\n[harm, nodead] [exists, nodead] [@player] Dispel Magic",
+  "desc": "Setting up a one-button-does-all macro for your dispel magic is a bit more complicated, but here's how this breaks down. Like the healing macro, you can set this up as a mouseover macro. That way you can hover your cursor over the dispel target, hit the button, and cast {spell:988} without breaking your current target. The way this mouseover macro is set up, it will only cast the spell if the target is friendly and alive. The other two components require you to target the unit you want to dispel. The first one () will cast dispel on a hostile target as long as they're still alive. The second one ( will trigger the macro on any target that exists, regardless of whether they're friendly or hostile. Finally, if you aren't targeting anything, [@player] will trigger the macro to cast {spell:988} on yourself.",
+  "before": "cro once or twice when the mind controls go out and you'll easily dispel anyone affected by it. Power Word: Shield #showtooltip /cast [@mouseover, help, nodead] Power Word: Shield This macro will cast {spell:10901} on mouseover, provided your target is friendly and alive. Utility Macros Dispel Magic"
+ },
+ {
+  "page": "priest/healer",
+  "section": "Utility Macros",
+  "title": "Cure/Abolish Disease",
+  "code": "#showtooltip\n/cast [@mouseover, help, nodead] Abolish Disease;\n[exists, nodead] [@player] Abolish Disease",
+  "desc": "Same principle as the one above, but meant to cast {spell:552} (you can also use {spell:528} if you're lower level) on targets which can benefit from the dispel.",
+  "before": " on a hostile target as long as they're still alive. The second one ( will trigger the macro on any target that exists, regardless of whether they're friendly or hostile. Finally, if you aren't targeting anything, [@player] will trigger the macro to cast {spell:988} on yourself. Cure/Abolish Disease"
+ },
+ {
+  "page": "priest/healer",
+  "section": "DPS Macros",
+  "title": "Spell-swapping macros",
+  "code": "#showtooltip Heal\n/cast [@mouseover, help, nodead] [help, nodead] Heal;\n[harm, nodead] Smite",
+  "desc": "These sorts of macros give you two spells in one button. The idea is straightforward: If your target with this macro button is friendly, you'll cast a heal on them — in this case {spell:6064}. If your target is hostile, you'll cast a damage spell ({spell:10934}) instead. If you're trying to take a minimalist approach to your action bars and you don't plan on casting damage spells all that often, like in dungeons or raids, this can be useful. If you keep healing spells and DPS spells on different sections of the main action bars, this also saves the effort of cycling between them. Ou",
+  "before": "/Abolish Disease #showtooltip /cast [@mouseover, help, nodead] Abolish Disease; [@player] Abolish Disease Same principle as the one above, but meant to cast {spell:552} (you can also use {spell:528} if you're lower level) on targets which can benefit from the dispel. DPS Macros Spell-swapping macros"
+ },
+ {
+  "page": "rogue/dps",
+  "section": "Macros",
+  "title": "Auto-Attack Macro",
+  "code": "#showtooltip\n/cast Backstab\n/startattack",
+  "desc": "",
+  "before": "ore. For more information on creating macros, including full lists of conditionals, modifiers, and other command customizations you can use, refer to our full Macros guide. Note: Not all macro conditions listed in the guide linked above will function properly in WoW Classic. Macros Auto-Attack Macro"
+ },
+ {
+  "page": "rogue/dps",
+  "section": "Macros",
+  "title": "Auto-Attack Macro",
+  "code": "#showtooltip\n/cast Hemorrhage\n/startattack",
+  "desc": "",
+  "before": "ros, including full lists of conditionals, modifiers, and other command customizations you can use, refer to our full Macros guide. Note: Not all macro conditions listed in the guide linked above will function properly in WoW Classic. Macros Auto-Attack Macro #showtooltip /cast Backstab /startattack"
+ },
+ {
+  "page": "rogue/dps",
+  "section": "Macros",
+  "title": "Auto-Attack Macro",
+  "code": "#showtooltip\n/cast Sinister Strike\n/startattack",
+  "desc": "Be sure to change this macro between Backstab, Hemorrhage, or Sinister Strike, depending on your build. The point of this maro is to automatically being auto-attacking a new target whenever you tab target a new enemy, because by default the auto-attack doesn't start automatically.",
+  "before": "modifiers, and other command customizations you can use, refer to our full Macros guide. Note: Not all macro conditions listed in the guide linked above will function properly in WoW Classic. Macros Auto-Attack Macro #showtooltip /cast Backstab /startattack #showtooltip /cast Hemorrhage /startattack"
+ },
+ {
+  "page": "rogue/dps",
+  "section": "Macros",
+  "title": "Spammable Stealth",
+  "code": "#show stealth\n/stopcasting\n/stopattack\n/cast !stealth",
+  "desc": "If you've ever accidentally entered {spell:1785} and then immediately canceled it by clicking the keybind too many times, then this is the macro for you. This Macro will check first to see if the Player is in {spell:1785} and if they are, it won't cancel it.",
+  "before": " Be sure to change this macro between Backstab, Hemorrhage, or Sinister Strike, depending on your build. The point of this maro is to automatically being auto-attacking a new target whenever you tab target a new enemy, because by default the auto-attack doesn't start automatically. Spammable Stealth"
+ },
+ {
+  "page": "rogue/dps",
+  "section": "Macros",
+  "title": "Sap Stealthed Target",
+  "code": "#show sap\n/cleartarget\n/targetenemyplayer\n/cast sap",
+  "desc": "This Macro is useful when two s are both in {spell:1785} and looking for one another. With this Macro, it is spammable, and the moment the enemy Rogue comes into range, they will be hit with a {spell:11297}.",
+  "before": "ttack /cast !stealth If you've ever accidentally entered {spell:1785} and then immediately canceled it by clicking the keybind too many times, then this is the macro for you. This Macro will check first to see if the Player is in {spell:1785} and if they are, it won't cancel it. Sap Stealthed Target"
+ },
+ {
+  "page": "rogue/dps",
+  "section": "Macros",
+  "title": "Cancel {item:4984} / Weapon Swap",
+  "code": "/cancelaura flee\n/equipslot 17 <Off-Hand Weapon name>",
+  "desc": "The reason you need a Skull of Impending Doom Weapon Swap Macro is after you activate {item:4984} and start taking damage, after you break a crowd control ability like an enemy Rogue's Blind or a Mage's Polymorph, there isn't much of a reason to continue taking damage from Skull. In this scenario, you should use this macro to turn off Skull and swap your Off Hand to your normal weapon.",
+  "before": " Target #show sap /cleartarget /targetenemyplayer /cast sap This Macro is useful when two s are both in {spell:1785} and looking for one another. With this Macro, it is spammable, and the moment the enemy Rogue comes into range, they will be hit with a {spell:11297}. Cancel {item:4984} / Weapon Swap"
+ },
+ {
+  "page": "rogue/dps",
+  "section": "Macros",
+  "title": "Mouse-Over Blind, Kick, {item:10588}",
+  "code": "#showtooltip\n/cast [target=mouseover] Blind",
+  "desc": "",
+  "before": "ter you break a crowd control ability like an enemy Rogue's Blind or a Mage's Polymorph, there isn't much of a reason to continue taking damage from Skull. In this scenario, you should use this macro to turn off Skull and swap your Off Hand to your normal weapon. Mouse-Over Blind, Kick, {item:10588}"
+ },
+ {
+  "page": "rogue/dps",
+  "section": "Macros",
+  "title": "Mouse-Over Blind, Kick, {item:10588}",
+  "code": "#showtooltip\n/cast [target=mouseover] Kick",
+  "desc": "",
+  "before": "trol ability like an enemy Rogue's Blind or a Mage's Polymorph, there isn't much of a reason to continue taking damage from Skull. In this scenario, you should use this macro to turn off Skull and swap your Off Hand to your normal weapon. Mouse-Over Blind, Kick, {item:10588} #showtooltip /cast Blind"
+ },
+ {
+  "page": "rogue/dps",
+  "section": "Macros",
+  "title": "Mouse-Over Blind, Kick, {item:10588}",
+  "code": "#showtooltip\n/cast [target=mouseover] Goblin Rocket Helmet",
+  "desc": "These Macros allow for a Rogue to Crowd Control an enemy without having to swap targets. The most necessary of the three is definitely Mouse-Over Blind, and it's important to remember to use it after you spend your Combo Points, otherwise, they will be wiped!",
+  "before": "my Rogue's Blind or a Mage's Polymorph, there isn't much of a reason to continue taking damage from Skull. In this scenario, you should use this macro to turn off Skull and swap your Off Hand to your normal weapon. Mouse-Over Blind, Kick, {item:10588} #showtooltip /cast Blind #showtooltip /cast Kick"
+ },
+ {
+  "page": "rogue/dps",
+  "section": "Macros",
+  "title": "Expose Armor",
+  "code": "#showtooltip\n/cast expose armor\n/stopattack\n/cleartarget\n/targetlasttarget",
+  "desc": "This is a simple addon that will put Expose Armor on your target and stop your auto-attack. This is useful if you ever Blind your target and have extra combo points on them. You can use this macro to do the Expose Armor and not auto-attack, breaking the Blind. Doing so will allow you to re-stealth and open with Cheap Shot! Outro Paragraph Previous Page: Consumables Next Page: Addons",
+  "before": " /cast Goblin Rocket Helmet These Macros allow for a Rogue to Crowd Control an enemy without having to swap targets. The most necessary of the three is definitely Mouse-Over Blind, and it's important to remember to use it after you spend your Combo Points, otherwise, they will be wiped! Expose Armor"
+ },
+ {
+  "page": "shaman/healer",
+  "section": "Healing Macros",
+  "title": "Mouseover healing macro",
+  "code": "#showtooltip Chain Heal\n/cast [@mouseover,help,nodead] Chain Heal",
+  "desc": "You can bind most of your healing spells to a simple mouseover macro without too much trouble. This helps when you need to cast a particular ability but don't want physically to target the unit. Due to help,nodead it will only cast the spell if the target is friendly and alive. Feel free to use similar macros for your other healing spells, {spell:25357} and {spell:10468}.",
+  "before": "o stop casting and instantly cast {spell:10414} on the target, it will just say Interrupt or whatever you named it as. However, if you use #showtooltip Earth Shock at the start of the macro, instead, mousing over your macro will display {spell:10414}'s tooltip. Healing Macros Mouseover healing macro"
+ },
+ {
+  "page": "shaman/healer",
+  "section": "Utility Macros",
+  "title": "One-button Buffing",
+  "code": "#showtooltip\n/castsequence reset=2 Lightning Shield, Windfury Weapon",
+  "desc": "Since you should aim to have these two buffs on you at all times, it can be useful to condense their application into a single button. Press twice for {spell:16362}, once for {spell:10432}.",
+  "before": "en you need to cast a particular ability but don't want physically to target the unit. Due to help,nodead it will only cast the spell if the target is friendly and alive. Feel free to use similar macros for your other healing spells, {spell:25357} and {spell:10468}. Utility Macros One-button Buffing"
+ },
+ {
+  "page": "shaman/healer",
+  "section": "Utility Macros",
+  "title": "Stopcasting Macro",
+  "code": "#showtooltip Earth Shock\n/stopcasting\n/cast Earth Shock",
+  "desc": "In order to successfully interrupt an enemy, you need to land {spell:10414} while they are casting. Since you are probably casting yourself when the timing is right, adding /stopcasting to your macro will automatically stop anything spells are casting at the moment to cast the interrupt instantly. This can easily be applied to other spells/macros, but be careful of accidentally stopping your casts when you don't want to.",
+  "before": "cros One-button Buffing #showtooltip /castsequence reset=2 Lightning Shield, Windfury Weapon Since you should aim to have these two buffs on you at all times, it can be useful to condense their application into a single button. Press twice for {spell:16362}, once for {spell:10432}. Stopcasting Macro"
+ },
+ {
+  "page": "shaman/healer",
+  "section": "DPS Macros",
+  "title": "StartAttack macros",
+  "code": "#showtooltip Flame Shock\n/cast Flame Shock\n/startattack",
+  "desc": "Using spells, such as {spell:29228}, doesn't automatically start your auto-attacks in WoW Classic. This macro will allow you to use it and automatically start auto-attacking, without requiring a right-click on the enemy or a separate button.",
+  "before": "g is right, adding /stopcasting to your macro will automatically stop anything spells are casting at the moment to cast the interrupt instantly. This can easily be applied to other spells/macros, but be careful of accidentally stopping your casts when you don't want to. DPS Macros StartAttack macros"
+ },
+ {
+  "page": "shaman/healer",
+  "section": "DPS Macros",
+  "title": "Gear-swapping macros",
+  "code": "/startattack\n/equip Lok'amir il Romathis\n/equip Sapphiron's Left Eye\n/equip Scepter of the False Prophet\n/equip Shield of Condemnation",
+  "desc": "This sort of macro is meant to allow you to easily swap between different sets of weapons / off-hands in combat. This is especially relevant for PvP Shamans, who are likely to be swapping between DPSing and Healing as required, and thus you should swap between DPS gear and Healing gear for maximum effectiveness.",
+  "before": " Shock /cast Flame Shock /startattack Using spells, such as {spell:29228}, doesn't automatically start your auto-attacks in WoW Classic. This macro will allow you to use it and automatically start auto-attacking, without requiring a right-click on the enemy or a separate button. Gear-swapping macros"
+ },
+ {
+  "page": "shaman/healer",
+  "section": "DPS Macros",
+  "title": "Spell-swapping macros",
+  "code": "#showtooltip\n/cast [@mouseover, help, nodead] [help, nodead] Lesser Healing Wave;\n[harm, nodead] Lightning Bolt",
+  "desc": "These sorts of macros give you two spells in one button. The idea is straightforward: If your mouseover target with this macro button is friendly, you'll cast a heal on them — in this case {spell:10468}. If your target is hostile, however, you'll cast a damage spell ({spell:15208}) instead. If you're trying to take a minimalist approach to your action bars, this can be useful, as it saves you one button. Outro Paragraph Previous Page: Consumables [url=/guides/shaman-h",
+  "before": "w you to easily swap between different sets of weapons / off-hands in combat. This is especially relevant for PvP Shamans, who are likely to be swapping between DPSing and Healing as required, and thus you should swap between DPS gear and Healing gear for maximum effectiveness. Spell-swapping macros"
+ },
+ {
+  "page": "warlock/dps",
+  "section": "Utility Macros",
+  "title": "Remove your soulshards while leveling",
+  "code": "#showtooltip\n/cast Drain Soul(Rank 1)\n/run PickupContainerItem(4,GetContainerNumSlots(4)) DeleteCursorItem()",
+  "desc": "This handy macro will remove your item in slot 4 of container 4. If you have a {item:6265} bag, this is the perfect bag to use. This will take a bit of experimenting with, but the goal of this is it will keep you from overflowing your bags with {item:6265} while you take advantage of the {spell:18372} talent's bonus mana regen.",
+  "before": "ifiers, and other command customizations you can use, refer to our full Macros guide. DPS Macros Due to an utter lack of DPS cooldown abilities, there are no real major DPS macros for the warlock currently. This will be updated if more are needed. Utility Macros Remove your soulshards while leveling"
+ },
+ {
+  "page": "warlock/dps",
+  "section": "Utility Macros",
+  "title": "Totem Stomp",
+  "code": "/petattack\n/petattack [target=mana tide totem]\n/petattack [target=tremor totem]\n/petattack [target=grounding totem]\n/petattack [target=windfury totem]",
+  "desc": "This is a series of commands you can have attached to any of your abilities to automatically make your pet attack the nearest totem of the required type. This is very handy for removing important totems like Tremor totem and Windfury Totem and saves a lot of clicks that would otherwise have to be spent manually attacking them.",
+  "before": " slot 4 of container 4. If you have a {item:6265} bag, this is the perfect bag to use. This will take a bit of experimenting with, but the goal of this is it will keep you from overflowing your bags with {item:6265} while you take advantage of the {spell:18372} talent's bonus mana regen. Totem Stomp"
+ },
+ {
+  "page": "warlock/dps",
+  "section": "Utility Macros",
+  "title": "All in one Pet casts",
+  "code": "/cast Fire Shield(Rank 5)\n/cast Sacrifice(Rank 6)\n/cast Spell Lock(Rank 2)\n/cast Seduction",
+  "desc": "This will cast a major ability for each pet you could have active. This will cast on your current target if possible.",
+  "before": "d to any of your abilities to automatically make your pet attack the nearest totem of the required type. This is very handy for removing important totems like Tremor totem and Windfury Totem and saves a lot of clicks that would otherwise have to be spent manually attacking them. All in one Pet casts"
+ },
+ {
+  "page": "warlock/dps",
+  "section": "Utility Macros",
+  "title": "Self Dispell",
+  "code": "/target <PLAYER NAME>\n/script CastPetAction(4)\n/script TargetLastTarget()",
+  "desc": "This will dispel yourself if you've got your out and if you have the {spell:19736} on action button # 4.",
+  "before": "would otherwise have to be spent manually attacking them. All in one Pet casts /cast Fire Shield(Rank 5) /cast Sacrifice(Rank 6) /cast Spell Lock(Rank 2) /cast Seduction This will cast a major ability for each pet you could have active. This will cast on your current target if possible. Self Dispell"
+ },
+ {
+  "page": "warlock/dps",
+  "section": "Utility Macros",
+  "title": "Focus Target",
+  "code": "/target focus\n/cast SPELL_NAME_HERE\n/script TargetLastTarget()",
+  "desc": "This will cast any spell listed in SPELL_NAME_HERE and then re-target your last target. Use this for quick dot applications on another target, interrupting your focus target, dispelling, {spell:17926}, or whatever you may need! Previous Page: Consumables Next Page: Addons",
+  "before": " ability for each pet you could have active. This will cast on your current target if possible. Self Dispell /target <PLAYER NAME> /script CastPetAction(4) /script TargetLastTarget() This will dispel yourself if you've got your out and if you have the {spell:19736} on action button # 4. Focus Target"
+ },
+ {
+  "page": "warrior/tank",
+  "section": "Recommended $spec Warrior Macros",
+  "title": null,
+  "code": "#showtooltip Bloodthirst\n/startattack\n/cast Bloodthirst",
+  "desc": "Cancelaura Macros This is another modern-day macro command this is going to be extremely nice for Classic World of Warcraft. In Classic, there are enough buffs to where you won't be able to see all of the buffs that are on your character during a raid, because of this it's very convenient to have a way to cancel buffs at certain times. Beyond that, you'll be able to use this macro to dispel any buff for any reason including dismounting more easily, as well as preventing any Paladins from BoPing you as a joke. To build on the previous macro, I'm going to show you what a Bloodthirst macro with cancelaura BoP is going to look like: {spell:23894} Building upon our previous macro this macro will show the {spell:23894} tooltip on your bar, remove {spell:10278} from your character, tell your character to attack your current target, and of course attempt to cast BT on your target. Personally, I would include /cancelaura BoP on all of my offensive abilities as a Warrior, but you could also make a separate ma",
+  "before": "this macro will show the tooltip for Bloodthirst on your bar, tell your character to attack your target, and of course attempt to use Bloodthirst on the target as well. This macro can be repeated for every offensive ability that you have by simply replacing \"Bloodthirst\" with the other spell's name."
+ },
+ {
+  "page": "warrior/tank",
+  "section": "Recommended $spec Warrior Macros",
+  "title": null,
+  "code": "#showtooltip Bloodthirst\n/cancelaura Blessing of Protection\n/startattack\n/cast Bloodthirst",
+  "desc": "Mouseover Macros One of the things that make Warriors so powerful in Classic is the fact that they don't have any downtime when switching targets, which makes mouseover macros very useful. Mouseover macros are another modern macro that allows you to cast an ability on something other than your primary target by hovering your mouse cursor over the intended target. These macros are also very convenient because if you don't have a mouseover target, it will simply cast on your primary target like usual. Here are some examples of the more useful mouseover macros: {spell:11578} {spell:11578} is unfortunately not usable in combat but this macro will still provide some quality of life as it will allow you to charge your mouseover target without needing actually to target them, this will allow you react a bit faster in world PVP situations. This macro will show the tooltip for Charge on your bar, and then it will attempt to cast Charge on your mouseover target, and if you don't have a mouseover target, it will simply cast Char",
+  "before": "ll your character to attack your current target, and of course attempt to cast BT on your target. Personally, I would include /cancelaura BoP on all of my offensive abilities as a Warrior, but you could also make a separate macro for just dispelling BoP and place it on a separate bind if you prefer."
+ },
+ {
+  "page": "warrior/tank",
+  "section": "Recommended $spec Warrior Macros",
+  "title": null,
+  "code": "#showtooltip Charge\n/cast [target=mouseover, exists] Charge; Charge",
+  "desc": "{spell:20617} {spell:20617} is basically a Charge that you are able to use in combat, this macro will show the tooltip for Intercept on your bar, attempt to cast Intercept on your mouseover target, and if you don't have a mouseover target, it will simply cast on your primary target. This is going to be a very nice tool in both PVE and PVP as it will allow you to move to a target by simply mousing over it and using this macro, useful for swapping targets quickly or interrupting a cast from an enemy player at range.",
+  "before": "ally to target them, this will allow you react a bit faster in world PVP situations. This macro will show the tooltip for Charge on your bar, and then it will attempt to cast Charge on your mouseover target, and if you don't have a mouseover target, it will simply cast Charge on your primary target."
+ },
+ {
+  "page": "warrior/tank",
+  "section": "Recommended $spec Warrior Macros",
+  "title": null,
+  "code": "#showtooltip Intercept\n/cast [target=mouseover, exists] Intercept; Intercept",
+  "desc": "{spell:355} Mouseover {spell:355} is especially useful for tank Warriors as it'll allow you taunt a mob other than your primary target using the mouseover feature, this can be life-saving for a DPS player in your raid who pulls threat on an off-target. This macro will show the Taunt tooltip on your bar, attempt to cast Taunt on your mouseover target (if there is one), and then it'll simply just cast taunt on your primary target if you don't have a mouseover target.",
+  "before": " a mouseover target, it will simply cast on your primary target. This is going to be a very nice tool in both PVE and PVP as it will allow you to move to a target by simply mousing over it and using this macro, useful for swapping targets quickly or interrupting a cast from an enemy player at range."
+ },
+ {
+  "page": "warrior/tank",
+  "section": "Recommended $spec Warrior Macros",
+  "title": null,
+  "code": "#showtooltip Taunt\n/cast [target=mouseover, exists] Taunt; Taunt",
+  "desc": "Weapon Swap Macro And last but not least is going to be your standard weapon swap macro: this is going to be mainly used in PVP for swapping between a two-hander and your one-hander and shield. Before we take a look at the example macro below, it's worth noting that certain gear-swapping addons will allow you to keybind item sets and that's an alternate way to swap your weapons if you prefer that; but, either way you'll want to make sure you have a bind for swapping weapons as it's a pretty crucial part of playing a Warrior in Classic, especially for PVP. Weapon Swap This macro is going to let you swap between using your one-hand and shield and your two-hander, when you press the macro, it'll equip the items that you don't currently have equipped. When making this macro, you'll need to replace \"one-hander\", \"shield\", and \"two-hander\" with the names of the weapons that your character is specifically using. For instance, if you were using {item:18822} you would write Obsidian Edged Blade instead of \"two-hander\". I'll give",
+  "before": "can be life-saving for a DPS player in your raid who pulls threat on an off-target. This macro will show the Taunt tooltip on your bar, attempt to cast Taunt on your mouseover target (if there is one), and then it'll simply just cast taunt on your primary target if you don't have a mouseover target."
+ },
+ {
+  "page": "warrior/tank",
+  "section": "Recommended $spec Warrior Macros",
+  "title": null,
+  "code": "/equip \"shield\"\n/equip \"one-hander\"\n/equip \"two-hander\"",
+  "desc": "Weapon Swap This is simply an example of how you would type the macro using example items: for this example we'll be using {item:18832}, {item:17066}, and {item:18822}.",
+  "before": "cro, you'll need to replace \"one-hander\", \"shield\", and \"two-hander\" with the names of the weapons that your character is specifically using. For instance, if you were using {item:18822} you would write Obsidian Edged Blade instead of \"two-hander\". I'll give you a filled-out example in the next tab."
+ },
+ {
+  "page": "warrior/tank",
+  "section": "Recommended $spec Warrior Macros",
+  "title": null,
+  "code": "/equip Drillborer Disk\n/equip Brutality Blade\n/equip Obsidian Edged Blade",
+  "desc": "Previous Page: Consumables Next Page: Addons",
+  "before": "nstead of \"two-hander\". I'll give you a filled-out example in the next tab. /equip \"shield\" /equip \"one-hander\" /equip \"two-hander\" Weapon Swap This is simply an example of how you would type the macro using example items: for this example we'll be using {item:18832}, {item:17066}, and {item:18822}."
+ }
+]

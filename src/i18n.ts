@@ -58,6 +58,14 @@ const STRINGS = {
     sourceBuilds: "Builds : recommandations principales des guides",
     sourceTexts: "Textes des talents : Wowhead et wowforevertalent.com",
     language: "Langue",
+    macros: "Macros",
+    macrosTitle: (cls: string) => `Macros · ${cls}`,
+    macroHint:
+      "Copiez une macro puis collez-la dans le jeu (/macro). Les noms des sorts suivent la langue choisie : gardez FR pour un client français, EN pour un client anglais.",
+    all: "Toutes",
+    copyMacro: "Copier la macro",
+    macroCopied: "Macro copiée",
+    template: "Modèle courant",
   },
   en: {
     loading: "Loading…",
@@ -90,6 +98,14 @@ const STRINGS = {
     sourceBuilds: "Builds: main recommendations from the guides",
     sourceTexts: "Talent texts: Wowhead and wowforevertalent.com",
     language: "Language",
+    macros: "Macros",
+    macrosTitle: (cls: string) => `Macros · ${cls}`,
+    macroHint:
+      "Copy a macro and paste it in game (/macro). Spell names follow the selected language: keep EN for an English client, FR for a French one.",
+    all: "All",
+    copyMacro: "Copy macro",
+    macroCopied: "Macro copied",
+    template: "Common template",
   },
 } satisfies Localized<Record<string, unknown>>;
 
