@@ -1,7 +1,7 @@
 {
   "name": "wow-talents",
   "private": true,
-  "version": "0.2.0",
+  "version": "0.3.0",
   "type": "module",
   "scripts": {
     "build:wasm": "wasm-pack build core --target web --out-dir ../src/wasm --out-name forever_core --no-pack --release -- --features wasm",
