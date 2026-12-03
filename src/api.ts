@@ -79,6 +79,46 @@ export interface Guides {
   missing: string[];
 }
 
+// Générateur de macros (core/src/macros.rs).
+export interface Spell {
+  en: string;
+  fr: string;
+  icon: string;
+}
+
+export type MacroTarget = "current" | "mouseoverEnemy" | "mouseoverAlly" | "player" | "cursor" | "targetOfTarget";
+export type MacroModifier = "shift" | "ctrl" | "alt";
+export type MacroMode = "priority" | "eachLine" | "sequence";
+
+export interface SpellSlot {
+  spell: string;
+  target: MacroTarget;
+  modifier: MacroModifier | null;
+  combat: "in" | "out" | null;
+  keepActive: boolean;
+}
+
+export interface MacroSpec {
+  classId: string;
+  mode: MacroMode;
+  tooltip: "auto" | "firstSpell" | "none";
+  reset: { target: boolean; combat: boolean; seconds: number | null; stopAtEnd: boolean };
+  extras: { dismount: boolean; cancelForm: boolean; stopCasting: boolean; autoTarget: boolean; startAttack: boolean; petAttack: boolean };
+  spells: SpellSlot[];
+}
+
+export type MacroIssue =
+  | { code: "tooLong"; length: number }
+  | { code: "unknownSpell"; spell: string }
+  | { code: "unreachable"; spell: string }
+  | { code: "shortSequence" };
+
+export interface MacroOutput {
+  text: string;
+  length: number;
+  issues: MacroIssue[];
+}
+
 // Toute la logique (règles, encodage du lien, analyse des guides) vit côté Rust :
 // via les commandes Tauri dans l'app, via le même code compilé en WebAssembly dans le navigateur.
 const isTauri = "__TAURI_INTERNALS__" in window;
@@ -103,6 +143,8 @@ export const api = isTauri
         invoke<Build>("change_rank", { build, tree, talent, delta }),
       shareLink: (build: Build, lang: string) => invoke<string>("share_link", { build, lang }),
       importLink: (link: string) => invoke<Build>("import_link", { link }),
+      getSpells: (classId: string) => invoke<Spell[]>("get_spells", { classId }),
+      buildMacro: (spec: MacroSpec, lang: string) => invoke<MacroOutput>("build_macro", { spec, lang }),
     }
   : {
       getData: () => web<TalentData>((m) => m.getData()),
@@ -112,6 +154,8 @@ export const api = isTauri
         web<Build>((m) => m.changeRank(build, tree, talent, delta)),
       shareLink: (build: Build, lang: string) => web((m) => m.shareLink(build, lang)),
       importLink: (link: string) => web<Build>((m) => m.importLink(link)),
+      getSpells: (classId: string) => web<Spell[]>((m) => m.getSpells(classId)),
+      buildMacro: (spec: MacroSpec, lang: string) => web<MacroOutput>((m) => m.buildMacro(spec, lang)),
     };
 
 export const openLink = (url: string) =>
@@ -122,3 +166,5 @@ export const openLink = (url: string) =>
 const ASSETS = "https://wowforevertalent.com/assets";
 export const iconUrl = (icon: string) => `${ASSETS}/icons/${icon}.jpg`;
 export const backgroundUrl = (bg: number) => `${ASSETS}/bg/${bg}.jpg`;
+// Icônes des sorts des maîtres de classe : CDN d'images de Wowhead.
+export const spellIconUrl = (icon: string) => `https://wow.zamimg.com/images/wow/icons/medium/${icon}.jpg`;

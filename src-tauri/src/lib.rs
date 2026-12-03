@@ -1,4 +1,5 @@
 use forever_core::guides::{Guides, GUIDES};
+use forever_core::macros::{self, MacroOutput, MacroSpec, Spell};
 use forever_core::talents::{Build, RuleError, TalentData, DATA};
 
 // Commandes exposées au front React via `invoke(...)`.
@@ -33,6 +34,16 @@ fn import_link(link: String) -> Result<Build, RuleError> {
     Build::from_link(&link)
 }
 
+#[tauri::command]
+fn get_spells(class_id: String) -> Vec<Spell> {
+    macros::spells_for(&class_id)
+}
+
+#[tauri::command]
+fn build_macro(spec: MacroSpec, lang: String) -> MacroOutput {
+    macros::build(&spec, &lang)
+}
+
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
     tauri::Builder::default()
@@ -43,7 +54,9 @@ pub fn run() {
             empty_build,
             change_rank,
             share_link,
-            import_link
+            import_link,
+            get_spells,
+            build_macro
         ])
         .run(tauri::generate_context!())
         .expect("erreur au lancement de l'application");

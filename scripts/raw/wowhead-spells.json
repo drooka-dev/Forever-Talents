@@ -1,0 +1,2666 @@
+{
+ "warrior": [
+  {
+   "en": "Battle Shout",
+   "fr": "Cri de guerre",
+   "icon": "ability_warrior_battleshout",
+   "passive": false
+  },
+  {
+   "en": "Battle Stance",
+   "fr": "Posture de combat",
+   "icon": "ability_warrior_offensivestance",
+   "passive": false
+  },
+  {
+   "en": "Berserker Rage",
+   "fr": "Rage berserker",
+   "icon": "spell_nature_ancestralguardian",
+   "passive": false
+  },
+  {
+   "en": "Berserker Stance",
+   "fr": "Posture berserker",
+   "icon": "ability_racial_avatar",
+   "passive": false
+  },
+  {
+   "en": "Bloodrage",
+   "fr": "Rage sanguinaire",
+   "icon": "ability_racial_bloodrage",
+   "passive": false
+  },
+  {
+   "en": "Bloodthirst",
+   "fr": "Sanguinaire",
+   "icon": "spell_nature_bloodlust",
+   "passive": false
+  },
+  {
+   "en": "Challenging Shout",
+   "fr": "Cri de défi",
+   "icon": "ability_bullrush",
+   "passive": false
+  },
+  {
+   "en": "Charge",
+   "fr": "Charge",
+   "icon": "ability_warrior_charge",
+   "passive": false
+  },
+  {
+   "en": "Cleave",
+   "fr": "Enchaînement",
+   "icon": "ability_warrior_cleave",
+   "passive": false
+  },
+  {
+   "en": "Defensive Stance",
+   "fr": "Posture défensive",
+   "icon": "ability_warrior_defensivestance",
+   "passive": false
+  },
+  {
+   "en": "Demoralizing Shout",
+   "fr": "Cri démoralisant",
+   "icon": "ability_warrior_warcry",
+   "passive": false
+  },
+  {
+   "en": "Disarm",
+   "fr": "Désarmement",
+   "icon": "ability_warrior_disarm",
+   "passive": false
+  },
+  {
+   "en": "Execute",
+   "fr": "Exécution",
+   "icon": "inv_sword_48",
+   "passive": false
+  },
+  {
+   "en": "Hamstring",
+   "fr": "Brise-genou",
+   "icon": "ability_shockwave",
+   "passive": false
+  },
+  {
+   "en": "Heroic Strike",
+   "fr": "Frappe héroïque",
+   "icon": "ability_rogue_ambush",
+   "passive": false
+  },
+  {
+   "en": "Improved Cleave",
+   "fr": "Enchaînement amélioré",
+   "icon": "ability_warrior_cleave",
+   "passive": true
+  },
+  {
+   "en": "Improved Overpower",
+   "fr": "Fulgurance améliorée",
+   "icon": "inv_sword_05",
+   "passive": true
+  },
+  {
+   "en": "Intercept",
+   "fr": "Interception",
+   "icon": "ability_rogue_sprint",
+   "passive": false
+  },
+  {
+   "en": "Intimidating Shout",
+   "fr": "Cri d’intimidation",
+   "icon": "ability_golemthunderclap",
+   "passive": false
+  },
+  {
+   "en": "Mocking Blow",
+   "fr": "Coup railleur",
+   "icon": "ability_warrior_punishingblow",
+   "passive": false
+  },
+  {
+   "en": "Mortal Strike",
+   "fr": "Frappe mortelle",
+   "icon": "ability_warrior_savageblow",
+   "passive": false
+  },
+  {
+   "en": "Overpower",
+   "fr": "Fulgurance",
+   "icon": "ability_meleedamage",
+   "passive": false
+  },
+  {
+   "en": "Pummel",
+   "fr": "Volée de coups",
+   "icon": "inv_gauntlets_04",
+   "passive": false
+  },
+  {
+   "en": "Recklessness",
+   "fr": "Témérité",
+   "icon": "ability_criticalstrike",
+   "passive": false
+  },
+  {
+   "en": "Rend",
+   "fr": "Pourfendre",
+   "icon": "ability_gouge",
+   "passive": false
+  },
+  {
+   "en": "Retaliation",
+   "fr": "Représailles",
+   "icon": "ability_warrior_challange",
+   "passive": false
+  },
+  {
+   "en": "Revenge",
+   "fr": "Vengeance",
+   "icon": "ability_warrior_revenge",
+   "passive": false
+  },
+  {
+   "en": "Shield Bash",
+   "fr": "Coup de bouclier",
+   "icon": "ability_warrior_shieldbash",
+   "passive": false
+  },
+  {
+   "en": "Shield Block",
+   "fr": "Maîtrise du blocage",
+   "icon": "ability_defend",
+   "passive": false
+  },
+  {
+   "en": "Shield Slam",
+   "fr": "Heurt de bouclier",
+   "icon": "inv_shield_05",
+   "passive": false
+  },
+  {
+   "en": "Shield Wall",
+   "fr": "Mur protecteur",
+   "icon": "ability_warrior_shieldwall",
+   "passive": false
+  },
+  {
+   "en": "Slam",
+   "fr": "Heurtoir",
+   "icon": "ability_warrior_decisivestrike",
+   "passive": false
+  },
+  {
+   "en": "Sunder Armor",
+   "fr": "Fracasser armure",
+   "icon": "ability_warrior_sunder",
+   "passive": false
+  },
+  {
+   "en": "Tactical Mastery",
+   "fr": "Maîtrise tactique",
+   "icon": "spell_nature_enchantarmor",
+   "passive": true
+  },
+  {
+   "en": "Taunt",
+   "fr": "Provocation",
+   "icon": "spell_nature_reincarnation",
+   "passive": false
+  },
+  {
+   "en": "Thunder Clap",
+   "fr": "Coup de tonnerre",
+   "icon": "spell_nature_thunderclap",
+   "passive": false
+  },
+  {
+   "en": "Toughness",
+   "fr": "Résistance",
+   "icon": "spell_holy_devotion",
+   "passive": true
+  },
+  {
+   "en": "Victory Rush",
+   "fr": "Ivresse de la victoire",
+   "icon": "ability_warrior_devastate",
+   "passive": false
+  },
+  {
+   "en": "Whirlwind",
+   "fr": "Tourbillon",
+   "icon": "ability_whirlwind",
+   "passive": false
+  }
+ ],
+ "paladin": [
+  {
+   "en": "Blessing of Freedom",
+   "fr": "Bénédiction de liberté",
+   "icon": "spell_holy_sealofvalor",
+   "passive": false
+  },
+  {
+   "en": "Blessing of Kings",
+   "fr": "Bénédiction des rois",
+   "icon": "spell_magic_magearmor",
+   "passive": false
+  },
+  {
+   "en": "Blessing of Might",
+   "fr": "Bénédiction de puissance",
+   "icon": "spell_holy_fistofjustice",
+   "passive": false
+  },
+  {
+   "en": "Blessing of Protection",
+   "fr": "Bénédiction de protection",
+   "icon": "spell_holy_sealofprotection",
+   "passive": false
+  },
+  {
+   "en": "Blessing of Sacrifice",
+   "fr": "Bénédiction de sacrifice",
+   "icon": "spell_holy_sealofsacrifice",
+   "passive": false
+  },
+  {
+   "en": "Blessing of Wisdom",
+   "fr": "Bénédiction de sagesse",
+   "icon": "spell_holy_sealofwisdom",
+   "passive": false
+  },
+  {
+   "en": "Cleanse",
+   "fr": "Epuration",
+   "icon": "spell_holy_renew",
+   "passive": false
+  },
+  {
+   "en": "Concentration Aura",
+   "fr": "Aura de concentration",
+   "icon": "spell_holy_mindsooth",
+   "passive": false
+  },
+  {
+   "en": "Consecration",
+   "fr": "Consécration",
+   "icon": "spell_holy_innerfire",
+   "passive": false
+  },
+  {
+   "en": "Devotion Aura",
+   "fr": "Aura de dévotion",
+   "icon": "spell_holy_devotionaura",
+   "passive": false
+  },
+  {
+   "en": "Divine Intervention",
+   "fr": "Intervention divine",
+   "icon": "spell_nature_timestop",
+   "passive": false
+  },
+  {
+   "en": "Divine Protection",
+   "fr": "Protection divine",
+   "icon": "spell_holy_restoration",
+   "passive": false
+  },
+  {
+   "en": "Divine Shield",
+   "fr": "Bouclier divin",
+   "icon": "spell_holy_divineintervention",
+   "passive": false
+  },
+  {
+   "en": "Exorcism",
+   "fr": "Exorcisme",
+   "icon": "spell_holy_excorcism_02",
+   "passive": false
+  },
+  {
+   "en": "Fire Resistance Aura",
+   "fr": "Aura de résistance au Feu",
+   "icon": "spell_fire_sealoffire",
+   "passive": false
+  },
+  {
+   "en": "Flash of Light",
+   "fr": "Eclair lumineux",
+   "icon": "spell_holy_flashheal",
+   "passive": false
+  },
+  {
+   "en": "Frost Resistance Aura",
+   "fr": "Aura de résistance au Givre",
+   "icon": "spell_frost_wizardmark",
+   "passive": false
+  },
+  {
+   "en": "Greater Blessing of Kings",
+   "fr": "Bénédiction des rois supérieure",
+   "icon": "spell_magic_greaterblessingofkings",
+   "passive": false
+  },
+  {
+   "en": "Greater Blessing of Might",
+   "fr": "Bénédiction de puissance supérieure",
+   "icon": "spell_holy_greaterblessingofkings",
+   "passive": false
+  },
+  {
+   "en": "Greater Blessing of Wisdom",
+   "fr": "Bénédiction de sagesse supérieure",
+   "icon": "spell_holy_greaterblessingofwisdom",
+   "passive": false
+  },
+  {
+   "en": "Hammer of Justice",
+   "fr": "Marteau de la justice",
+   "icon": "spell_holy_sealofmight",
+   "passive": false
+  },
+  {
+   "en": "Hammer of Wrath",
+   "fr": "Marteau de courroux",
+   "icon": "ability_thunderclap",
+   "passive": false
+  },
+  {
+   "en": "Holy Light",
+   "fr": "Lumière sacrée",
+   "icon": "spell_holy_holybolt",
+   "passive": false
+  },
+  {
+   "en": "Holy Shield",
+   "fr": "Bouclier sacré",
+   "icon": "spell_holy_blessingofprotection",
+   "passive": false
+  },
+  {
+   "en": "Holy Shock",
+   "fr": "Horion sacré",
+   "icon": "spell_holy_searinglight",
+   "passive": false
+  },
+  {
+   "en": "Holy Strike",
+   "fr": "Frappe sacrée",
+   "icon": "classicon_paladin",
+   "passive": false
+  },
+  {
+   "en": "Holy Wrath",
+   "fr": "Colère divine",
+   "icon": "spell_holy_excorcism",
+   "passive": false
+  },
+  {
+   "en": "Judgement",
+   "fr": "Jugement",
+   "icon": "spell_holy_righteousfury",
+   "passive": false
+  },
+  {
+   "en": "Judgement of Fury",
+   "fr": "Jugement de fureur",
+   "icon": "spell_holy_retributionaura",
+   "passive": false
+  },
+  {
+   "en": "Lay on Hands",
+   "fr": "Imposition des mains",
+   "icon": "spell_holy_layonhands",
+   "passive": false
+  },
+  {
+   "en": "Light's Vigil",
+   "fr": "Vigile de Lumière",
+   "icon": "ability_paladin_judgementofthepure",
+   "passive": false
+  },
+  {
+   "en": "One-Handed Weapon Specialization",
+   "fr": "Spécialisation Arme 1M",
+   "icon": "inv_sword_20",
+   "passive": true
+  },
+  {
+   "en": "Purify",
+   "fr": "Purification",
+   "icon": "spell_holy_purify",
+   "passive": false
+  },
+  {
+   "en": "Redemption",
+   "fr": "Rédemption",
+   "icon": "spell_holy_resurrection",
+   "passive": false
+  },
+  {
+   "en": "Retribution Aura",
+   "fr": "Aura de vindicte",
+   "icon": "spell_holy_auraoflight",
+   "passive": false
+  },
+  {
+   "en": "Righteous Fury",
+   "fr": "Fureur vertueuse",
+   "icon": "spell_holy_sealoffury",
+   "passive": false
+  },
+  {
+   "en": "Seal of Command",
+   "fr": "Sceau d'autorité",
+   "icon": "ability_warrior_innerrage",
+   "passive": false
+  },
+  {
+   "en": "Seal of Fury",
+   "fr": "Sceau de fureur",
+   "icon": "spell_holy_retributionaura",
+   "passive": false
+  },
+  {
+   "en": "Seal of Justice",
+   "fr": "Sceau de justice",
+   "icon": "spell_holy_sealofwrath",
+   "passive": false
+  },
+  {
+   "en": "Seal of Light",
+   "fr": "Sceau de lumière",
+   "icon": "spell_holy_healingaura",
+   "passive": false
+  },
+  {
+   "en": "Seal of Righteousness",
+   "fr": "Sceau de piété",
+   "icon": "ability_thunderbolt",
+   "passive": false
+  },
+  {
+   "en": "Seal of the Crusader",
+   "fr": "Sceau du Croisé",
+   "icon": "spell_holy_holysmite",
+   "passive": false
+  },
+  {
+   "en": "Seal of Wisdom",
+   "fr": "Sceau de sagesse",
+   "icon": "spell_holy_righteousnessaura",
+   "passive": false
+  },
+  {
+   "en": "Shadow Resistance Aura",
+   "fr": "Aura de résistance à l'Ombre",
+   "icon": "spell_shadow_sealofkings",
+   "passive": false
+  },
+  {
+   "en": "Turn Undead",
+   "fr": "Renvoi des morts-vivants",
+   "icon": "spell_holy_turnundead",
+   "passive": false
+  },
+  {
+   "en": "Voice of Truth",
+   "fr": "Voix de la vérité",
+   "icon": "inv_misc_horn_03",
+   "passive": false
+  }
+ ],
+ "hunter": [
+  {
+   "en": "Aimed Shot",
+   "fr": "Visée",
+   "icon": "inv_spear_07",
+   "passive": false
+  },
+  {
+   "en": "Arcane Resistance",
+   "fr": "Résistance aux Arcanes",
+   "icon": "spell_nature_starfall",
+   "passive": false
+  },
+  {
+   "en": "Arcane Shot",
+   "fr": "Tir des arcanes",
+   "icon": "ability_impalingbolt",
+   "passive": false
+  },
+  {
+   "en": "Aspect of the Beast",
+   "fr": "Aspect de la bête",
+   "icon": "ability_mount_pinktiger",
+   "passive": false
+  },
+  {
+   "en": "Aspect of the Cheetah",
+   "fr": "Aspect du guépard",
+   "icon": "ability_mount_jungletiger",
+   "passive": false
+  },
+  {
+   "en": "Aspect of the Hawk",
+   "fr": "Aspect du faucon",
+   "icon": "spell_nature_ravenform",
+   "passive": false
+  },
+  {
+   "en": "Aspect of the Monkey",
+   "fr": "Aspect du singe",
+   "icon": "ability_hunter_aspectofthemonkey",
+   "passive": false
+  },
+  {
+   "en": "Aspect of the Pack",
+   "fr": "Aspect de la meute",
+   "icon": "ability_mount_whitetiger",
+   "passive": false
+  },
+  {
+   "en": "Aspect of the Wild",
+   "fr": "Aspect de la nature",
+   "icon": "spell_nature_protectionformnature",
+   "passive": false
+  },
+  {
+   "en": "Auto Shot",
+   "fr": "Tir automatique",
+   "icon": "ability_whirlwind",
+   "passive": false
+  },
+  {
+   "en": "Beast Lore",
+   "fr": "Connaissance des bêtes",
+   "icon": "ability_physical_taunt",
+   "passive": false
+  },
+  {
+   "en": "Call Pet",
+   "fr": "Appel du familier",
+   "icon": "ability_hunter_beastcall",
+   "passive": false
+  },
+  {
+   "en": "Concussive Shot",
+   "fr": "Trait de choc",
+   "icon": "spell_frost_stun",
+   "passive": false
+  },
+  {
+   "en": "Counterattack",
+   "fr": "Contre-attaque",
+   "icon": "ability_warrior_challange",
+   "passive": false
+  },
+  {
+   "en": "Disengage",
+   "fr": "Désengagement",
+   "icon": "ability_rogue_feint",
+   "passive": false
+  },
+  {
+   "en": "Dismiss Pet",
+   "fr": "Renvoyer le familier",
+   "icon": "spell_nature_spiritwolf",
+   "passive": false
+  },
+  {
+   "en": "Distracting Shot",
+   "fr": "Trait provocateur",
+   "icon": "spell_arcane_blink",
+   "passive": false
+  },
+  {
+   "en": "Eagle Eye",
+   "fr": "Oeil d'aigle",
+   "icon": "ability_hunter_eagleeye",
+   "passive": false
+  },
+  {
+   "en": "Explosive Trap",
+   "fr": "Piège explosif",
+   "icon": "spell_fire_selfdestruct",
+   "passive": false
+  },
+  {
+   "en": "Eyes of the Beast",
+   "fr": "Oeil de la bête",
+   "icon": "ability_eyeoftheowl",
+   "passive": false
+  },
+  {
+   "en": "Feed Pet",
+   "fr": "Nourrir le familier",
+   "icon": "ability_hunter_beasttraining",
+   "passive": false
+  },
+  {
+   "en": "Feign Death",
+   "fr": "Feindre la mort",
+   "icon": "ability_rogue_feigndeath",
+   "passive": false
+  },
+  {
+   "en": "Fire Resistance",
+   "fr": "Résistance au Feu",
+   "icon": "spell_fire_firearmor",
+   "passive": false
+  },
+  {
+   "en": "Flare",
+   "fr": "Fusée éclairante",
+   "icon": "spell_fire_flare",
+   "passive": false
+  },
+  {
+   "en": "Freezing Trap",
+   "fr": "Piège givrant",
+   "icon": "spell_frost_chainsofice",
+   "passive": false
+  },
+  {
+   "en": "Frost Resistance",
+   "fr": "Résistance au Givre",
+   "icon": "spell_frost_frostward",
+   "passive": false
+  },
+  {
+   "en": "Frost Trap",
+   "fr": "Piège de givre",
+   "icon": "spell_frost_freezingbreath",
+   "passive": false
+  },
+  {
+   "en": "Great Stamina",
+   "fr": "Endurance supérieure",
+   "icon": "spell_nature_unyeildingstamina",
+   "passive": false
+  },
+  {
+   "en": "Growl",
+   "fr": "Grondement",
+   "icon": "ability_physical_taunt",
+   "passive": false
+  },
+  {
+   "en": "Hunter's Mark",
+   "fr": "Marque du chasseur",
+   "icon": "ability_hunter_snipershot",
+   "passive": false
+  },
+  {
+   "en": "Immolation Trap",
+   "fr": "Piège d'Immolation",
+   "icon": "spell_fire_flameshock",
+   "passive": false
+  },
+  {
+   "en": "Lacerate",
+   "fr": "Lacérer",
+   "icon": "ability_gouge",
+   "passive": false
+  },
+  {
+   "en": "Mend Pet",
+   "fr": "Guérison du familier",
+   "icon": "ability_hunter_mendpet",
+   "passive": false
+  },
+  {
+   "en": "Mongoose Bite",
+   "fr": "Morsure de la mangouste",
+   "icon": "ability_hunter_swiftstrike",
+   "passive": false
+  },
+  {
+   "en": "Multi-Shot",
+   "fr": "Flèches multiples",
+   "icon": "ability_upgrademoonglaive",
+   "passive": false
+  },
+  {
+   "en": "Natural Armor",
+   "fr": "Armure naturelle",
+   "icon": "spell_nature_spiritarmor",
+   "passive": false
+  },
+  {
+   "en": "Nature Resistance",
+   "fr": "Résistance à la Nature",
+   "icon": "spell_nature_resistnature",
+   "passive": false
+  },
+  {
+   "en": "Rapid Fire",
+   "fr": "Tir rapide",
+   "icon": "ability_hunter_runningshot",
+   "passive": false
+  },
+  {
+   "en": "Raptor Strike",
+   "fr": "Attaque du raptor",
+   "icon": "ability_meleedamage",
+   "passive": false
+  },
+  {
+   "en": "Revive Pet",
+   "fr": "Ressusciter le familier",
+   "icon": "ability_hunter_beastsoothe",
+   "passive": false
+  },
+  {
+   "en": "Scare Beast",
+   "fr": "Effrayer une bête",
+   "icon": "ability_druid_cower",
+   "passive": false
+  },
+  {
+   "en": "Scorpid Sting",
+   "fr": "Piqûre de scorpide",
+   "icon": "ability_hunter_criticalshot",
+   "passive": false
+  },
+  {
+   "en": "Serpent Sting",
+   "fr": "Morsure de serpent",
+   "icon": "ability_hunter_quickshot",
+   "passive": false
+  },
+  {
+   "en": "Shadow Resistance",
+   "fr": "Résistance à l'Ombre",
+   "icon": "spell_shadow_antishadow",
+   "passive": false
+  },
+  {
+   "en": "Sniper Shot",
+   "fr": "Tir de précision",
+   "icon": "hunter_pvp_snipershot",
+   "passive": false
+  },
+  {
+   "en": "Summon Hawk",
+   "fr": "Invocation de faucon",
+   "icon": "ability_hunter_animalhandler",
+   "passive": false
+  },
+  {
+   "en": "Tame Beast",
+   "fr": "Apprivoise une bête",
+   "icon": "ability_hunter_beasttaming",
+   "passive": false
+  },
+  {
+   "en": "Thunderstomp",
+   "fr": "Grondeterre",
+   "icon": "ability_hunter_pet_gorilla",
+   "passive": false
+  },
+  {
+   "en": "Track Beasts",
+   "fr": "Pistage des bêtes",
+   "icon": "ability_tracking",
+   "passive": false
+  },
+  {
+   "en": "Track Demons",
+   "fr": "Pistage des démons",
+   "icon": "spell_shadow_summonfelhunter",
+   "passive": false
+  },
+  {
+   "en": "Track Dragonkin",
+   "fr": "Pistage des draconiens",
+   "icon": "inv_misc_head_dragon_01",
+   "passive": false
+  },
+  {
+   "en": "Track Elementals",
+   "fr": "Pistage des élémentaires",
+   "icon": "spell_frost_summonwaterelemental",
+   "passive": false
+  },
+  {
+   "en": "Track Giants",
+   "fr": "Pistage des géants",
+   "icon": "ability_racial_avatar",
+   "passive": false
+  },
+  {
+   "en": "Track Hidden",
+   "fr": "Pistage des camouflés",
+   "icon": "ability_stealth",
+   "passive": false
+  },
+  {
+   "en": "Track Humanoids",
+   "fr": "Pistage des humanoïdes",
+   "icon": "spell_holy_prayerofhealing",
+   "passive": false
+  },
+  {
+   "en": "Track Undead",
+   "fr": "Pistage des morts-vivants",
+   "icon": "spell_shadow_darksummoning",
+   "passive": false
+  },
+  {
+   "en": "Tranquilizing Shot",
+   "fr": "Tir tranquillisant",
+   "icon": "spell_nature_drowsy",
+   "passive": false
+  },
+  {
+   "en": "Trickster's Dance",
+   "fr": "Danse d’entourloupeur",
+   "icon": "ability_hunter_aspectofthefox",
+   "passive": false
+  },
+  {
+   "en": "Trueshot Aura",
+   "fr": "Aura de précision",
+   "icon": "ability_trueshot",
+   "passive": false
+  },
+  {
+   "en": "Viper Sting",
+   "fr": "Morsure de vipère",
+   "icon": "ability_hunter_aimedshot",
+   "passive": false
+  },
+  {
+   "en": "Volley",
+   "fr": "Salve",
+   "icon": "ability_marksmanship",
+   "passive": false
+  },
+  {
+   "en": "Wing Clip",
+   "fr": "Coupure d'ailes",
+   "icon": "ability_rogue_trip",
+   "passive": false
+  },
+  {
+   "en": "Charge",
+   "fr": "Charge",
+   "icon": "ability_hunter_pet_boar",
+   "passive": false
+  },
+  {
+   "en": "Dash",
+   "fr": "Célérité",
+   "icon": "ability_druid_dash",
+   "passive": false
+  }
+ ],
+ "rogue": [
+  {
+   "en": "Ambush",
+   "fr": "Embuscade",
+   "icon": "ability_rogue_ambush",
+   "passive": false
+  },
+  {
+   "en": "Backstab",
+   "fr": "Attaque sournoise",
+   "icon": "ability_backstab",
+   "passive": false
+  },
+  {
+   "en": "Blind",
+   "fr": "Cécité",
+   "icon": "spell_shadow_mindsteal",
+   "passive": false
+  },
+  {
+   "en": "Cheap Shot",
+   "fr": "Coup bas",
+   "icon": "ability_cheapshot",
+   "passive": false
+  },
+  {
+   "en": "Death Mark",
+   "fr": "Marque de mort",
+   "icon": "ability_creature_cursed_02",
+   "passive": false
+  },
+  {
+   "en": "Detect Traps",
+   "fr": "Détection des pièges",
+   "icon": "ability_spy",
+   "passive": true
+  },
+  {
+   "en": "Disarm Trap",
+   "fr": "Désarmement de piège",
+   "icon": "spell_shadow_grimward",
+   "passive": false
+  },
+  {
+   "en": "Distract",
+   "fr": "Distraction",
+   "icon": "ability_rogue_distract",
+   "passive": false
+  },
+  {
+   "en": "Evasion",
+   "fr": "Evasion",
+   "icon": "spell_shadow_shadowward",
+   "passive": false
+  },
+  {
+   "en": "Eviscerate",
+   "fr": "Eviscération",
+   "icon": "ability_rogue_eviscerate",
+   "passive": false
+  },
+  {
+   "en": "Expose Armor",
+   "fr": "Exposer l'armure",
+   "icon": "ability_warrior_riposte",
+   "passive": false
+  },
+  {
+   "en": "Feint",
+   "fr": "Feinte",
+   "icon": "ability_rogue_feint",
+   "passive": false
+  },
+  {
+   "en": "Garrote",
+   "fr": "Garrot",
+   "icon": "ability_rogue_garrote",
+   "passive": false
+  },
+  {
+   "en": "Gouge",
+   "fr": "Suriner",
+   "icon": "ability_gouge",
+   "passive": false
+  },
+  {
+   "en": "Kick",
+   "fr": "Coup de pied",
+   "icon": "ability_kick",
+   "passive": false
+  },
+  {
+   "en": "Kidney Shot",
+   "fr": "Aiguillon perfide",
+   "icon": "ability_rogue_kidneyshot",
+   "passive": false
+  },
+  {
+   "en": "Mutilate",
+   "fr": "Estropier",
+   "icon": "ability_rogue_deadlybrew",
+   "passive": false
+  },
+  {
+   "en": "Pick Pocket",
+   "fr": "Vol à la tire",
+   "icon": "inv_misc_bag_11",
+   "passive": false
+  },
+  {
+   "en": "Poised",
+   "fr": "En garde",
+   "icon": "ability_rogue_fleetfooted",
+   "passive": true
+  },
+  {
+   "en": "Rupture",
+   "fr": "Rupture",
+   "icon": "ability_rogue_rupture",
+   "passive": false
+  },
+  {
+   "en": "Safe Fall",
+   "fr": "Chute amortie",
+   "icon": "inv_feather_01",
+   "passive": true
+  },
+  {
+   "en": "Sap",
+   "fr": "Assommer",
+   "icon": "ability_sap",
+   "passive": false
+  },
+  {
+   "en": "Shank",
+   "fr": "Surin",
+   "icon": "ability_theblackarrow",
+   "passive": false
+  },
+  {
+   "en": "Sinister Strike",
+   "fr": "Attaque pernicieuse",
+   "icon": "spell_shadow_ritualofsacrifice",
+   "passive": false
+  },
+  {
+   "en": "Slice and Dice",
+   "fr": "Débiter",
+   "icon": "ability_rogue_slicedice",
+   "passive": false
+  },
+  {
+   "en": "Sprint",
+   "fr": "Sprint",
+   "icon": "ability_rogue_sprint",
+   "passive": false
+  },
+  {
+   "en": "Stealth",
+   "fr": "Camouflage",
+   "icon": "ability_stealth",
+   "passive": false
+  },
+  {
+   "en": "Vanish",
+   "fr": "Disparition",
+   "icon": "ability_vanish",
+   "passive": false
+  }
+ ],
+ "priest": [
+  {
+   "en": "Abolish Disease",
+   "fr": "Abolir maladie",
+   "icon": "spell_nature_nullifydisease",
+   "passive": false
+  },
+  {
+   "en": "Chastise",
+   "fr": "Châtiment",
+   "icon": "spell_holy_chastise",
+   "passive": false
+  },
+  {
+   "en": "Confounding Flash",
+   "fr": "Éclair déconcertant",
+   "icon": "ability_paladin_blindinglight2",
+   "passive": false
+  },
+  {
+   "en": "Contingency Plan",
+   "fr": "Plan d’urgence",
+   "icon": "ability_priest_soulwarding",
+   "passive": false
+  },
+  {
+   "en": "Cure Disease",
+   "fr": "Guérison des maladies",
+   "icon": "spell_holy_nullifydisease",
+   "passive": false
+  },
+  {
+   "en": "Dark Sacrifice",
+   "fr": "Sombre sacrifice",
+   "icon": "spell_holy_powerinfusion_shadow",
+   "passive": false
+  },
+  {
+   "en": "Desperate Prayer",
+   "fr": "Prière du désespoir",
+   "icon": "spell_holy_restoration",
+   "passive": false
+  },
+  {
+   "en": "Devouring Plague",
+   "fr": "Peste dévorante",
+   "icon": "spell_shadow_devouringplague",
+   "passive": false
+  },
+  {
+   "en": "Dispel Magic",
+   "fr": "Dissipation de la magie",
+   "icon": "spell_holy_dispelmagic",
+   "passive": false
+  },
+  {
+   "en": "Divine Grace",
+   "fr": "Grâce divine",
+   "icon": "ability_priest_savinggrace",
+   "passive": false
+  },
+  {
+   "en": "Divine Spirit",
+   "fr": "Esprit divin",
+   "icon": "spell_holy_divinespirit",
+   "passive": false
+  },
+  {
+   "en": "Elune's Grace",
+   "fr": "Grâce d'Elune",
+   "icon": "spell_holy_elunesgrace",
+   "passive": false
+  },
+  {
+   "en": "Fade",
+   "fr": "Oubli",
+   "icon": "spell_magic_lesserinvisibilty",
+   "passive": false
+  },
+  {
+   "en": "Fear Ward",
+   "fr": "Gardien de peur",
+   "icon": "spell_holy_excorcism",
+   "passive": false
+  },
+  {
+   "en": "Feedback",
+   "fr": "Réaction",
+   "icon": "spell_shadow_ritualofsacrifice",
+   "passive": false
+  },
+  {
+   "en": "Flash Heal",
+   "fr": "Soins rapides",
+   "icon": "spell_holy_flashheal",
+   "passive": false
+  },
+  {
+   "en": "Greater Heal",
+   "fr": "Soins supérieurs",
+   "icon": "spell_holy_greaterheal",
+   "passive": false
+  },
+  {
+   "en": "Heal",
+   "fr": "Soins",
+   "icon": "spell_holy_heal",
+   "passive": false
+  },
+  {
+   "en": "Hex of Weakness",
+   "fr": "Maléfice de faiblesse",
+   "icon": "spell_shadow_fingerofdeath",
+   "passive": false
+  },
+  {
+   "en": "Holy Fire",
+   "fr": "Flammes sacrées",
+   "icon": "spell_holy_searinglight",
+   "passive": false
+  },
+  {
+   "en": "Holy Nova",
+   "fr": "Nova sacrée",
+   "icon": "spell_holy_holynova",
+   "passive": false
+  },
+  {
+   "en": "Inner Fire",
+   "fr": "Feu intérieur",
+   "icon": "spell_holy_innerfire",
+   "passive": false
+  },
+  {
+   "en": "Lesser Heal",
+   "fr": "Soins inférieurs",
+   "icon": "spell_holy_lesserheal",
+   "passive": false
+  },
+  {
+   "en": "Levitate",
+   "fr": "Lévitation",
+   "icon": "spell_holy_layonhands",
+   "passive": false
+  },
+  {
+   "en": "Lightwell",
+   "fr": "Puits de lumière",
+   "icon": "spell_holy_summonlightwell",
+   "passive": false
+  },
+  {
+   "en": "Mana Burn",
+   "fr": "Brûlure de mana",
+   "icon": "spell_shadow_manaburn",
+   "passive": false
+  },
+  {
+   "en": "Mind Blast",
+   "fr": "Attaque mentale",
+   "icon": "spell_shadow_unholyfrenzy",
+   "passive": false
+  },
+  {
+   "en": "Mind Control",
+   "fr": "Contrôle mental",
+   "icon": "spell_shadow_shadowworddominate",
+   "passive": false
+  },
+  {
+   "en": "Mind Flay",
+   "fr": "Fouet mental",
+   "icon": "spell_shadow_siphonmana",
+   "passive": false
+  },
+  {
+   "en": "Mind Soothe",
+   "fr": "Apaisement",
+   "icon": "spell_holy_mindsooth",
+   "passive": false
+  },
+  {
+   "en": "Mind Vision",
+   "fr": "Vision télépathique",
+   "icon": "spell_holy_mindvision",
+   "passive": false
+  },
+  {
+   "en": "Penance",
+   "fr": "Pénitence",
+   "icon": "spell_holy_penance",
+   "passive": false
+  },
+  {
+   "en": "Power Word: Fortitude",
+   "fr": "Mot de pouvoir : Robustesse",
+   "icon": "spell_holy_wordfortitude",
+   "passive": false
+  },
+  {
+   "en": "Power Word: Shield",
+   "fr": "Mot de pouvoir : Bouclier",
+   "icon": "spell_holy_powerwordshield",
+   "passive": false
+  },
+  {
+   "en": "Prayer of Fortitude",
+   "fr": "Prière de robustesse",
+   "icon": "spell_holy_prayeroffortitude",
+   "passive": false
+  },
+  {
+   "en": "Prayer of Healing",
+   "fr": "Prière de soins",
+   "icon": "spell_holy_prayerofhealing02",
+   "passive": false
+  },
+  {
+   "en": "Prayer of Mending",
+   "fr": "Prière de guérison",
+   "icon": "spell_holy_prayerofmendingtga",
+   "passive": false
+  },
+  {
+   "en": "Prayer of Shadow Protection",
+   "fr": "Prière de protection contre l'Ombre",
+   "icon": "spell_holy_prayerofshadowprotection",
+   "passive": false
+  },
+  {
+   "en": "Prayer of Spirit",
+   "fr": "Prière d'Esprit",
+   "icon": "spell_holy_prayerofspirit",
+   "passive": false
+  },
+  {
+   "en": "Psychic Scream",
+   "fr": "Cri psychique",
+   "icon": "spell_shadow_psychicscream",
+   "passive": false
+  },
+  {
+   "en": "Renew",
+   "fr": "Rénovation",
+   "icon": "spell_holy_renew",
+   "passive": false
+  },
+  {
+   "en": "Resurrection",
+   "fr": "Résurrection",
+   "icon": "spell_holy_resurrection",
+   "passive": false
+  },
+  {
+   "en": "Shackle Undead",
+   "fr": "Entraves des morts-vivants",
+   "icon": "spell_nature_slow",
+   "passive": false
+  },
+  {
+   "en": "Shadow Protection",
+   "fr": "Protection contre l'Ombre",
+   "icon": "spell_shadow_antishadow",
+   "passive": false
+  },
+  {
+   "en": "Shadow Word: Death",
+   "fr": "Mot de l’ombre : Mort",
+   "icon": "spell_shadow_demonicfortitude",
+   "passive": false
+  },
+  {
+   "en": "Shadow Word: Pain",
+   "fr": "Mot de l'ombre : Douleur",
+   "icon": "spell_shadow_shadowwordpain",
+   "passive": false
+  },
+  {
+   "en": "Shadowguard",
+   "fr": "Garde de l'ombre",
+   "icon": "spell_nature_lightningshield",
+   "passive": false
+  },
+  {
+   "en": "Smite",
+   "fr": "Châtiment",
+   "icon": "spell_holy_holysmite",
+   "passive": false
+  },
+  {
+   "en": "Starshards",
+   "fr": "Eclats stellaires",
+   "icon": "spell_arcane_starfire",
+   "passive": false
+  },
+  {
+   "en": "Touch of Weakness",
+   "fr": "Toucher de faiblesse",
+   "icon": "spell_shadow_deadofnight",
+   "passive": false
+  }
+ ],
+ "shaman": [
+  {
+   "en": "Ancestral Spirit",
+   "fr": "Esprit ancestral",
+   "icon": "spell_nature_regenerate",
+   "passive": false
+  },
+  {
+   "en": "Astral Recall",
+   "fr": "Rappel astral",
+   "icon": "spell_nature_astralrecal",
+   "passive": false
+  },
+  {
+   "en": "Call of the Ancestors",
+   "fr": "Appel des ancêtres",
+   "icon": "spell_shaman_dropall_02",
+   "passive": false
+  },
+  {
+   "en": "Call of the Elements",
+   "fr": "Appel des éléments",
+   "icon": "spell_shaman_dropall_01",
+   "passive": false
+  },
+  {
+   "en": "Call of the Spirits",
+   "fr": "Appel des esprits",
+   "icon": "spell_shaman_dropall_03",
+   "passive": false
+  },
+  {
+   "en": "Chain Heal",
+   "fr": "Salve de guérison",
+   "icon": "spell_nature_healingwavegreater",
+   "passive": false
+  },
+  {
+   "en": "Chain Lightning",
+   "fr": "Chaîne d'éclairs",
+   "icon": "spell_nature_chainlightning",
+   "passive": false
+  },
+  {
+   "en": "Cure Disease",
+   "fr": "Guérison des maladies",
+   "icon": "spell_nature_removedisease",
+   "passive": false
+  },
+  {
+   "en": "Cure Poison",
+   "fr": "Guérison du poison",
+   "icon": "spell_nature_nullifypoison",
+   "passive": false
+  },
+  {
+   "en": "Disease Cleansing Totem",
+   "fr": "Totem de Purification des maladies",
+   "icon": "spell_nature_diseasecleansingtotem",
+   "passive": false
+  },
+  {
+   "en": "Earth Shock",
+   "fr": "Horion de terre",
+   "icon": "spell_nature_earthshock",
+   "passive": false
+  },
+  {
+   "en": "Earthbind Totem",
+   "fr": "Totem de lien terrestre",
+   "icon": "spell_nature_strengthofearthtotem02",
+   "passive": false
+  },
+  {
+   "en": "Far Sight",
+   "fr": "Double vue",
+   "icon": "spell_nature_farsight",
+   "passive": false
+  },
+  {
+   "en": "Fire Nova",
+   "fr": "Nova de feu",
+   "icon": "spell_fire_sealoffire",
+   "passive": false
+  },
+  {
+   "en": "Fire Resistance Totem",
+   "fr": "Totem de résistance au Feu",
+   "icon": "spell_fireresistancetotem_01",
+   "passive": false
+  },
+  {
+   "en": "Flame Shock",
+   "fr": "Horion de flammes",
+   "icon": "spell_fire_flameshock",
+   "passive": false
+  },
+  {
+   "en": "Flametongue Totem",
+   "fr": "Totem Langue de feu",
+   "icon": "spell_nature_guardianward",
+   "passive": false
+  },
+  {
+   "en": "Flametongue Weapon",
+   "fr": "Arme Langue de feu",
+   "icon": "spell_fire_flametounge",
+   "passive": false
+  },
+  {
+   "en": "Frost Resistance Totem",
+   "fr": "Totem de résistance au Givre",
+   "icon": "spell_frostresistancetotem_01",
+   "passive": false
+  },
+  {
+   "en": "Frost Shock",
+   "fr": "Horion de givre",
+   "icon": "spell_frost_frostshock",
+   "passive": false
+  },
+  {
+   "en": "Frostbrand Weapon",
+   "fr": "Arme de givre",
+   "icon": "spell_frost_frostbrand",
+   "passive": false
+  },
+  {
+   "en": "Ghost Wolf",
+   "fr": "Loup fantôme",
+   "icon": "spell_nature_spiritwolf",
+   "passive": false
+  },
+  {
+   "en": "Grace of Air Totem",
+   "fr": "Totem de Grâce aérienne",
+   "icon": "spell_nature_invisibilitytotem",
+   "passive": false
+  },
+  {
+   "en": "Grounding Totem",
+   "fr": "Totem de Glèbe",
+   "icon": "spell_nature_groundingtotem",
+   "passive": false
+  },
+  {
+   "en": "Healing Stream Totem",
+   "fr": "Totem guérisseur",
+   "icon": "inv_spear_04",
+   "passive": false
+  },
+  {
+   "en": "Healing Wave",
+   "fr": "Vague de soins",
+   "icon": "spell_nature_magicimmunity",
+   "passive": false
+  },
+  {
+   "en": "Lesser Healing Wave",
+   "fr": "Vague de soins inférieurs",
+   "icon": "spell_nature_healingwavelesser",
+   "passive": false
+  },
+  {
+   "en": "Lightning Bolt",
+   "fr": "Eclair",
+   "icon": "spell_nature_lightning",
+   "passive": false
+  },
+  {
+   "en": "Lightning Shield",
+   "fr": "Bouclier de foudre",
+   "icon": "spell_nature_lightningshield",
+   "passive": false
+  },
+  {
+   "en": "Magma Totem",
+   "fr": "Totem de Magma",
+   "icon": "spell_fire_selfdestruct",
+   "passive": false
+  },
+  {
+   "en": "Mana Spring Totem",
+   "fr": "Totem Fontaine de mana",
+   "icon": "spell_nature_manaregentotem",
+   "passive": false
+  },
+  {
+   "en": "Mana Tide Totem",
+   "fr": "Totem de Vague de mana",
+   "icon": "spell_frost_summonwaterelemental",
+   "passive": false
+  },
+  {
+   "en": "Nature Resistance Totem",
+   "fr": "Totem de résistance à la Nature",
+   "icon": "spell_nature_natureresistancetotem",
+   "passive": false
+  },
+  {
+   "en": "Poison Cleansing Totem",
+   "fr": "Totem de Purification du poison",
+   "icon": "spell_nature_poisoncleansingtotem",
+   "passive": false
+  },
+  {
+   "en": "Purge",
+   "fr": "Expiation",
+   "icon": "spell_nature_purge",
+   "passive": false
+  },
+  {
+   "en": "Reincarnation",
+   "fr": "Réincarnation",
+   "icon": "spell_nature_reincarnation",
+   "passive": false
+  },
+  {
+   "en": "Riptide",
+   "fr": "Remous",
+   "icon": "spell_nature_riptide",
+   "passive": false
+  },
+  {
+   "en": "Rockbiter Weapon",
+   "fr": "Arme Croque-roc",
+   "icon": "spell_nature_rockbiter",
+   "passive": false
+  },
+  {
+   "en": "Searing Totem",
+   "fr": "Totem incendiaire",
+   "icon": "spell_fire_searingtotem",
+   "passive": false
+  },
+  {
+   "en": "Sentry Totem",
+   "fr": "Totem Sentinelle",
+   "icon": "spell_nature_removecurse",
+   "passive": false
+  },
+  {
+   "en": "Stoneclaw Totem",
+   "fr": "Totem de Griffes de pierre",
+   "icon": "spell_nature_stoneclawtotem",
+   "passive": false
+  },
+  {
+   "en": "Stoneskin Totem",
+   "fr": "Totem de Peau de pierre",
+   "icon": "spell_nature_stoneskintotem",
+   "passive": false
+  },
+  {
+   "en": "Strength of Earth Totem",
+   "fr": "Totem de Force de la Terre",
+   "icon": "spell_nature_earthbindtotem",
+   "passive": false
+  },
+  {
+   "en": "Totemic Call",
+   "fr": "Appel totémique",
+   "icon": "ability_shaman_totemrelocation",
+   "passive": false
+  },
+  {
+   "en": "Totemic Recall",
+   "fr": "Rappel totémique",
+   "icon": "spell_shaman_totemrecall",
+   "passive": false
+  },
+  {
+   "en": "Tremor Totem",
+   "fr": "Totem de Séisme",
+   "icon": "spell_nature_tremortotem",
+   "passive": false
+  },
+  {
+   "en": "Water Breathing",
+   "fr": "Respiration aquatique",
+   "icon": "spell_shadow_demonbreath",
+   "passive": false
+  },
+  {
+   "en": "Water Walking",
+   "fr": "Marche sur l’eau",
+   "icon": "spell_frost_windwalkon",
+   "passive": false
+  },
+  {
+   "en": "Windfury Totem",
+   "fr": "Totem Furie-des-vents",
+   "icon": "spell_nature_windfury",
+   "passive": false
+  },
+  {
+   "en": "Windfury Weapon",
+   "fr": "Arme Furie-des-vents",
+   "icon": "spell_nature_cyclone",
+   "passive": false
+  },
+  {
+   "en": "Windwall Totem",
+   "fr": "Totem de Mur des vents",
+   "icon": "spell_nature_earthbind",
+   "passive": false
+  }
+ ],
+ "mage": [
+  {
+   "en": "Amplify Magic",
+   "fr": "Amplification de la magie",
+   "icon": "spell_holy_flashheal",
+   "passive": false
+  },
+  {
+   "en": "Arcane Blast",
+   "fr": "Déflagration des arcanes",
+   "icon": "spell_arcane_blast",
+   "passive": false
+  },
+  {
+   "en": "Arcane Brilliance",
+   "fr": "Illumination des arcanes",
+   "icon": "spell_holy_arcaneintellect",
+   "passive": false
+  },
+  {
+   "en": "Arcane Explosion",
+   "fr": "Explosion des arcanes",
+   "icon": "spell_nature_wispsplode",
+   "passive": false
+  },
+  {
+   "en": "Arcane Focus",
+   "fr": "Focalisation des arcanes",
+   "icon": "spell_holy_devotion",
+   "passive": true
+  },
+  {
+   "en": "Arcane Intellect",
+   "fr": "Intelligence des arcanes",
+   "icon": "spell_holy_magicalsentry",
+   "passive": false
+  },
+  {
+   "en": "Arcane Missiles",
+   "fr": "Projectiles des arcanes",
+   "icon": "spell_nature_starfall",
+   "passive": false
+  },
+  {
+   "en": "Arcane Wrath",
+   "fr": "Colère des arcanes",
+   "icon": "ability_mage_netherwindpresence",
+   "passive": false
+  },
+  {
+   "en": "Blast Wave",
+   "fr": "Vague explosive",
+   "icon": "spell_holy_excorcism_02",
+   "passive": false
+  },
+  {
+   "en": "Blink",
+   "fr": "Transfert",
+   "icon": "spell_arcane_blink",
+   "passive": false
+  },
+  {
+   "en": "Blizzard",
+   "fr": "Blizzard",
+   "icon": "spell_frost_icestorm",
+   "passive": false
+  },
+  {
+   "en": "Cone of Cold",
+   "fr": "Cône de froid",
+   "icon": "spell_frost_glacier",
+   "passive": false
+  },
+  {
+   "en": "Conjure Food",
+   "fr": "Invocation de nourriture",
+   "icon": "inv_misc_food_10",
+   "passive": false
+  },
+  {
+   "en": "Conjure Mana Agate",
+   "fr": "Invocation d'une agate de mana",
+   "icon": "inv_misc_gem_emerald_01",
+   "passive": false
+  },
+  {
+   "en": "Conjure Mana Citrine",
+   "fr": "Invocation d'une citrine de mana",
+   "icon": "inv_misc_gem_opal_01",
+   "passive": false
+  },
+  {
+   "en": "Conjure Mana Jade",
+   "fr": "Invocation d'une jade de mana",
+   "icon": "inv_misc_gem_emerald_02",
+   "passive": false
+  },
+  {
+   "en": "Conjure Mana Ruby",
+   "fr": "Invocation d'un rubis de mana",
+   "icon": "inv_misc_gem_ruby_01",
+   "passive": false
+  },
+  {
+   "en": "Conjure Water",
+   "fr": "Invocation d'eau",
+   "icon": "inv_drink_06",
+   "passive": false
+  },
+  {
+   "en": "Counterspell",
+   "fr": "Contresort",
+   "icon": "spell_frost_iceshock",
+   "passive": false
+  },
+  {
+   "en": "Dampen Magic",
+   "fr": "Atténuation de la magie",
+   "icon": "spell_nature_abolishmagic",
+   "passive": false
+  },
+  {
+   "en": "Evocation",
+   "fr": "Evocation",
+   "icon": "spell_nature_purge",
+   "passive": false
+  },
+  {
+   "en": "Fire Blast",
+   "fr": "Trait de feu",
+   "icon": "spell_fire_fireball",
+   "passive": false
+  },
+  {
+   "en": "Fire Ward",
+   "fr": "Gardien de feu",
+   "icon": "spell_fire_firearmor",
+   "passive": false
+  },
+  {
+   "en": "Fireball",
+   "fr": "Boule de feu",
+   "icon": "spell_fire_flamebolt",
+   "passive": false
+  },
+  {
+   "en": "Flamestrike",
+   "fr": "Choc de flammes",
+   "icon": "spell_fire_selfdestruct",
+   "passive": false
+  },
+  {
+   "en": "Frost Armor",
+   "fr": "Armure de givre",
+   "icon": "spell_frost_frostarmor02",
+   "passive": false
+  },
+  {
+   "en": "Frost Nova",
+   "fr": "Nova de givre",
+   "icon": "spell_frost_frostnova",
+   "passive": false
+  },
+  {
+   "en": "Frost Ward",
+   "fr": "Gardien de givre",
+   "icon": "spell_frost_frostward",
+   "passive": false
+  },
+  {
+   "en": "Frostbolt",
+   "fr": "Eclair de givre",
+   "icon": "spell_frost_frostbolt02",
+   "passive": false
+  },
+  {
+   "en": "Frostfire Bolt",
+   "fr": "Éclair de givrefeu",
+   "icon": "ability_mage_frostfirebolt",
+   "passive": false
+  },
+  {
+   "en": "Ice Armor",
+   "fr": "Armure de glace",
+   "icon": "spell_frost_frostarmor02",
+   "passive": false
+  },
+  {
+   "en": "Ice Barrier",
+   "fr": "Barrière de glace",
+   "icon": "spell_ice_lament",
+   "passive": false
+  },
+  {
+   "en": "Ice Lance",
+   "fr": "Javelot de glace",
+   "icon": "spell_frost_frostblast",
+   "passive": false
+  },
+  {
+   "en": "Improved Blink",
+   "fr": "Transfert amélioré",
+   "icon": "spell_nature_sleep",
+   "passive": false
+  },
+  {
+   "en": "Mage Armor",
+   "fr": "Armure du mage",
+   "icon": "spell_magearmor",
+   "passive": false
+  },
+  {
+   "en": "Magic Attunement",
+   "fr": "Harmonisation de la magie",
+   "icon": "spell_nature_abolishmagic",
+   "passive": true
+  },
+  {
+   "en": "Mana Shield",
+   "fr": "Bouclier de mana",
+   "icon": "spell_shadow_detectlesserinvisibility",
+   "passive": false
+  },
+  {
+   "en": "Piercing Ice",
+   "fr": "Glace perçante",
+   "icon": "spell_frost_frostbolt",
+   "passive": true
+  },
+  {
+   "en": "Polymorph",
+   "fr": "Métamorphose",
+   "icon": "spell_nature_polymorph",
+   "passive": false
+  },
+  {
+   "en": "Polymorph: Cow",
+   "fr": "Métamorphose : vache",
+   "icon": "spell_nature_polymorph_cow",
+   "passive": false
+  },
+  {
+   "en": "Portal: Darnassus",
+   "fr": "Portail : Darnassus",
+   "icon": "spell_arcane_portaldarnassus",
+   "passive": false
+  },
+  {
+   "en": "Portal: Ironforge",
+   "fr": "Portail : Forgefer",
+   "icon": "spell_arcane_portalironforge",
+   "passive": false
+  },
+  {
+   "en": "Portal: Orgrimmar",
+   "fr": "Portail : Orgrimmar",
+   "icon": "spell_arcane_portalorgrimmar",
+   "passive": false
+  },
+  {
+   "en": "Portal: Stormwind",
+   "fr": "Portail : Hurlevent",
+   "icon": "spell_arcane_portalstormwind",
+   "passive": false
+  },
+  {
+   "en": "Portal: Thunder Bluff",
+   "fr": "Portail : Thunder Bluff",
+   "icon": "spell_arcane_portalthunderbluff",
+   "passive": false
+  },
+  {
+   "en": "Portal: Undercity",
+   "fr": "Portail : Fossoyeuse",
+   "icon": "spell_arcane_portalundercity",
+   "passive": false
+  },
+  {
+   "en": "Pyroblast",
+   "fr": "Explosion pyrotechnique",
+   "icon": "spell_fire_fireball02",
+   "passive": false
+  },
+  {
+   "en": "Remove Lesser Curse",
+   "fr": "Délivrance de la malédiction mineure",
+   "icon": "spell_nature_removecurse",
+   "passive": false
+  },
+  {
+   "en": "Scorch",
+   "fr": "Brûlure",
+   "icon": "spell_fire_soulburn",
+   "passive": false
+  },
+  {
+   "en": "Slow Fall",
+   "fr": "Chute lente",
+   "icon": "spell_magic_featherfall",
+   "passive": false
+  },
+  {
+   "en": "Teleport: Dalaran",
+   "fr": "Téléportation : Dalaran",
+   "icon": "spell_arcane_teleporthalloftheguardian",
+   "passive": false
+  },
+  {
+   "en": "Teleport: Darnassus",
+   "fr": "Téléportation : Darnassus",
+   "icon": "spell_arcane_teleportdarnassus",
+   "passive": false
+  },
+  {
+   "en": "Teleport: Ironforge",
+   "fr": "Téléportation : Forgefer",
+   "icon": "spell_arcane_teleportironforge",
+   "passive": false
+  },
+  {
+   "en": "Teleport: Orgrimmar",
+   "fr": "Téléportation : Orgrimmar",
+   "icon": "spell_arcane_teleportorgrimmar",
+   "passive": false
+  },
+  {
+   "en": "Teleport: Stormwind",
+   "fr": "Téléportation : Hurlevent",
+   "icon": "spell_arcane_teleportstormwind",
+   "passive": false
+  },
+  {
+   "en": "Teleport: Thunder Bluff",
+   "fr": "Téléportation : Thunder Bluff",
+   "icon": "spell_arcane_teleportthunderbluff",
+   "passive": false
+  },
+  {
+   "en": "Teleport: Undercity",
+   "fr": "Téléportation : Fossoyeuse",
+   "icon": "spell_arcane_teleportundercity",
+   "passive": false
+  }
+ ],
+ "warlock": [
+  {
+   "en": "Bane of Agony",
+   "fr": "Plaie d'agonie",
+   "icon": "spell_shadow_curseofsargeras",
+   "passive": false
+  },
+  {
+   "en": "Bane of Doom",
+   "fr": "Plaie funeste",
+   "icon": "spell_shadow_auraofdarkness",
+   "passive": false
+  },
+  {
+   "en": "Banish",
+   "fr": "Bannir",
+   "icon": "spell_shadow_cripple",
+   "passive": false
+  },
+  {
+   "en": "Conflagrate",
+   "fr": "Conflagration",
+   "icon": "spell_fire_fireball",
+   "passive": false
+  },
+  {
+   "en": "Corruption",
+   "fr": "Corruption",
+   "icon": "spell_shadow_abominationexplosion",
+   "passive": false
+  },
+  {
+   "en": "Create Firestone",
+   "fr": "Création de Pierre de feu",
+   "icon": "inv_misc_gem_bloodstone_02",
+   "passive": false
+  },
+  {
+   "en": "Create Healthstone",
+   "fr": "Création de Pierre de soins",
+   "icon": "inv_stone_04",
+   "passive": false
+  },
+  {
+   "en": "Create Soulstone",
+   "fr": "Création de pierre d'âme",
+   "icon": "inv_misc_orb_04",
+   "passive": false
+  },
+  {
+   "en": "Create Spellstone",
+   "fr": "Création de Pierre de sort",
+   "icon": "inv_misc_gem_sapphire_01",
+   "passive": false
+  },
+  {
+   "en": "Curse of Recklessness",
+   "fr": "Malédiction de témérité",
+   "icon": "spell_shadow_unholystrength",
+   "passive": false
+  },
+  {
+   "en": "Curse of the Elements",
+   "fr": "Malédiction des éléments",
+   "icon": "warlock_curse_shadow",
+   "passive": false
+  },
+  {
+   "en": "Curse of Tongues",
+   "fr": "Malédiction des langages",
+   "icon": "spell_shadow_curseoftounges",
+   "passive": false
+  },
+  {
+   "en": "Curse of Weakness",
+   "fr": "Malédiction de faiblesse",
+   "icon": "spell_shadow_curseofmannoroth",
+   "passive": false
+  },
+  {
+   "en": "Death Coil",
+   "fr": "Voile mortel",
+   "icon": "spell_shadow_deathcoil",
+   "passive": false
+  },
+  {
+   "en": "Demon Armor",
+   "fr": "Armure démoniaque",
+   "icon": "spell_shadow_ragingscream",
+   "passive": false
+  },
+  {
+   "en": "Demon Skin",
+   "fr": "Peau de démon",
+   "icon": "spell_shadow_ragingscream",
+   "passive": false
+  },
+  {
+   "en": "Detect Invisibility",
+   "fr": "Détection de l'invisibilité",
+   "icon": "spell_shadow_detectinvisibility",
+   "passive": false
+  },
+  {
+   "en": "Drain Life",
+   "fr": "Drain de vie",
+   "icon": "spell_shadow_lifedrain02",
+   "passive": false
+  },
+  {
+   "en": "Drain Mana",
+   "fr": "Drain de mana",
+   "icon": "spell_shadow_siphonmana",
+   "passive": false
+  },
+  {
+   "en": "Drain Soul",
+   "fr": "Siphon d'âme",
+   "icon": "spell_shadow_haunting",
+   "passive": false
+  },
+  {
+   "en": "Eye of Kilrogg",
+   "fr": "Oeil de Kilrogg",
+   "icon": "spell_shadow_evileye",
+   "passive": false
+  },
+  {
+   "en": "Fear",
+   "fr": "Peur",
+   "icon": "spell_shadow_possession",
+   "passive": false
+  },
+  {
+   "en": "Health Funnel",
+   "fr": "Captation de vie",
+   "icon": "spell_shadow_lifedrain",
+   "passive": false
+  },
+  {
+   "en": "Hellfire",
+   "fr": "Flammes infernales",
+   "icon": "spell_fire_incinerate",
+   "passive": false
+  },
+  {
+   "en": "Howl of Terror",
+   "fr": "Hurlement de terreur",
+   "icon": "spell_shadow_deathscream",
+   "passive": false
+  },
+  {
+   "en": "Immolate",
+   "fr": "Immolation",
+   "icon": "spell_fire_immolation",
+   "passive": false
+  },
+  {
+   "en": "Incinerate",
+   "fr": "Incinérer",
+   "icon": "spell_fire_burnout",
+   "passive": false
+  },
+  {
+   "en": "Inferno",
+   "fr": "Inferno",
+   "icon": "spell_shadow_summoninfernal",
+   "passive": false
+  },
+  {
+   "en": "Life Tap",
+   "fr": "Connexion",
+   "icon": "spell_shadow_burningspirit",
+   "passive": false
+  },
+  {
+   "en": "Rain of Fire",
+   "fr": "Pluie de feu",
+   "icon": "spell_shadow_rainoffire",
+   "passive": false
+  },
+  {
+   "en": "Ritual of Doom",
+   "fr": "Rituel de malédiction",
+   "icon": "spell_shadow_antimagicshell",
+   "passive": false
+  },
+  {
+   "en": "Ritual of Summoning",
+   "fr": "Rituel d'invocation",
+   "icon": "spell_shadow_twilight",
+   "passive": false
+  },
+  {
+   "en": "Searing Pain",
+   "fr": "Douleur brûlante",
+   "icon": "spell_fire_soulburn",
+   "passive": false
+  },
+  {
+   "en": "Sense Demons",
+   "fr": "Détection des démons",
+   "icon": "spell_shadow_metamorphosis",
+   "passive": false
+  },
+  {
+   "en": "Shadow Bolt",
+   "fr": "Trait de l'ombre",
+   "icon": "spell_shadow_shadowbolt",
+   "passive": false
+  },
+  {
+   "en": "Shadow Ward",
+   "fr": "Gardien de l'ombre",
+   "icon": "spell_shadow_antishadow",
+   "passive": false
+  },
+  {
+   "en": "Shadowburn",
+   "fr": "Brûlure de l'ombre",
+   "icon": "spell_shadow_scourgebuild",
+   "passive": false
+  },
+  {
+   "en": "Siphon Life",
+   "fr": "Siphon de vie",
+   "icon": "spell_shadow_requiem",
+   "passive": false
+  },
+  {
+   "en": "Soul Fire",
+   "fr": "Feu de l'âme",
+   "icon": "spell_fire_fireball02",
+   "passive": false
+  },
+  {
+   "en": "Subjugate Demon",
+   "fr": "Subjugation de démon",
+   "icon": "spell_shadow_enslavedemon",
+   "passive": false
+  },
+  {
+   "en": "Summon Felhunter",
+   "fr": "Invocation d'un chasseur corrompu",
+   "icon": "spell_shadow_summonfelhunter",
+   "passive": false
+  },
+  {
+   "en": "Summon Imp",
+   "fr": "Invocation d'un diablotin",
+   "icon": "spell_shadow_summonimp",
+   "passive": false
+  },
+  {
+   "en": "Summon Incubus",
+   "fr": "Invocation d’incube",
+   "icon": "ability_warlock_incubus",
+   "passive": false
+  },
+  {
+   "en": "Summon Succubus",
+   "fr": "Invocation d'une succube",
+   "icon": "spell_shadow_summonsuccubus",
+   "passive": false
+  },
+  {
+   "en": "Summon Voidwalker",
+   "fr": "Invocation d'un marcheur du Vide",
+   "icon": "spell_shadow_summonvoidwalker",
+   "passive": false
+  },
+  {
+   "en": "Unending Breath",
+   "fr": "Respiration interminable",
+   "icon": "spell_shadow_demonbreath",
+   "passive": false
+  },
+  {
+   "en": "Fire Shield",
+   "fr": "Bouclier de feu",
+   "icon": "spell_fire_firearmor",
+   "passive": false
+  },
+  {
+   "en": "Sacrifice",
+   "fr": "Sacrifice",
+   "icon": "spell_shadow_sacrificialshield",
+   "passive": false
+  },
+  {
+   "en": "Spell Lock",
+   "fr": "Verrou magique",
+   "icon": "spell_shadow_mindrot",
+   "passive": false
+  },
+  {
+   "en": "Seduction",
+   "fr": "Séduction",
+   "icon": "spell_shadow_mindsteal",
+   "passive": false
+  }
+ ],
+ "druid": [
+  {
+   "en": "Abolish Poison",
+   "fr": "Abolir le poison",
+   "icon": "spell_nature_nullifypoison_02",
+   "passive": false
+  },
+  {
+   "en": "Aquatic Form",
+   "fr": "Forme aquatique",
+   "icon": "ability_druid_aquaticform",
+   "passive": false
+  },
+  {
+   "en": "Barkskin",
+   "fr": "Ecorce",
+   "icon": "spell_nature_stoneclawtotem",
+   "passive": false
+  },
+  {
+   "en": "Bash",
+   "fr": "Sonner",
+   "icon": "ability_druid_bash",
+   "passive": false
+  },
+  {
+   "en": "Bear Form",
+   "fr": "Forme d’ours",
+   "icon": "ability_racial_bearform",
+   "passive": false
+  },
+  {
+   "en": "Cat Form",
+   "fr": "Forme de félin",
+   "icon": "ability_druid_catform",
+   "passive": false
+  },
+  {
+   "en": "Challenging Roar",
+   "fr": "Rugissement provocateur",
+   "icon": "ability_druid_challangingroar",
+   "passive": false
+  },
+  {
+   "en": "Claw",
+   "fr": "Griffe",
+   "icon": "ability_druid_rake",
+   "passive": false
+  },
+  {
+   "en": "Cower",
+   "fr": "Dérobade",
+   "icon": "ability_druid_cower",
+   "passive": false
+  },
+  {
+   "en": "Cure Poison",
+   "fr": "Guérison du poison",
+   "icon": "spell_nature_nullifypoison",
+   "passive": false
+  },
+  {
+   "en": "Dash",
+   "fr": "Célérité",
+   "icon": "ability_druid_dash",
+   "passive": false
+  },
+  {
+   "en": "Demoralizing Roar",
+   "fr": "Rugissement démoralisant",
+   "icon": "ability_druid_demoralizingroar",
+   "passive": false
+  },
+  {
+   "en": "Dire Bear Form",
+   "fr": "Forme d’ours redoutable",
+   "icon": "ability_racial_bearform",
+   "passive": false
+  },
+  {
+   "en": "Enrage",
+   "fr": "Enrager",
+   "icon": "ability_druid_enrage",
+   "passive": false
+  },
+  {
+   "en": "Entangling Roots",
+   "fr": "Sarments",
+   "icon": "spell_nature_stranglevines",
+   "passive": false
+  },
+  {
+   "en": "Faerie Fire",
+   "fr": "Lucioles",
+   "icon": "spell_nature_faeriefire",
+   "passive": false
+  },
+  {
+   "en": "Feline Grace",
+   "fr": "Grâce féline",
+   "icon": "inv_feather_01",
+   "passive": true
+  },
+  {
+   "en": "Feral Charge (Bear)",
+   "fr": "Charge farouche (ours)",
+   "icon": "ability_hunter_pet_bear",
+   "passive": false
+  },
+  {
+   "en": "Ferocious Bite",
+   "fr": "Morsure féroce",
+   "icon": "ability_druid_ferociousbite",
+   "passive": false
+  },
+  {
+   "en": "Frenzied Regeneration",
+   "fr": "Régénération frénétique",
+   "icon": "ability_bullrush",
+   "passive": false
+  },
+  {
+   "en": "Gift of the Wild",
+   "fr": "Don du fauve",
+   "icon": "spell_nature_regeneration",
+   "passive": false
+  },
+  {
+   "en": "Growl",
+   "fr": "Grondement",
+   "icon": "ability_physical_taunt",
+   "passive": false
+  },
+  {
+   "en": "Healing Touch",
+   "fr": "Toucher guérisseur",
+   "icon": "spell_nature_healingtouch",
+   "passive": false
+  },
+  {
+   "en": "Hibernate",
+   "fr": "Hibernation",
+   "icon": "spell_nature_sleep",
+   "passive": false
+  },
+  {
+   "en": "Hurricane",
+   "fr": "Ouragan",
+   "icon": "spell_nature_cyclone",
+   "passive": false
+  },
+  {
+   "en": "Innervate",
+   "fr": "Innervation",
+   "icon": "spell_nature_lightning",
+   "passive": false
+  },
+  {
+   "en": "Insect Swarm",
+   "fr": "Essaim d'insectes",
+   "icon": "spell_nature_insectswarm",
+   "passive": false
+  },
+  {
+   "en": "Lacerate",
+   "fr": "Lacérer",
+   "icon": "ability_druid_lacerate",
+   "passive": false
+  },
+  {
+   "en": "Mark of the Wild",
+   "fr": "Marque du fauve",
+   "icon": "spell_nature_regeneration",
+   "passive": false
+  },
+  {
+   "en": "Maul",
+   "fr": "Mutiler",
+   "icon": "ability_druid_maul",
+   "passive": false
+  },
+  {
+   "en": "Moonfire",
+   "fr": "Eclat lunaire",
+   "icon": "spell_nature_starfall",
+   "passive": false
+  },
+  {
+   "en": "Nature's Grasp",
+   "fr": "Emprise de la nature",
+   "icon": "spell_nature_natureswrath",
+   "passive": false
+  },
+  {
+   "en": "Omen of Clarity",
+   "fr": "Augure de clarté",
+   "icon": "spell_nature_crystalball",
+   "passive": false
+  },
+  {
+   "en": "Poised",
+   "fr": "En garde",
+   "icon": "ability_racial_darkflight",
+   "passive": true
+  },
+  {
+   "en": "Pounce",
+   "fr": "Traquenard",
+   "icon": "ability_druid_supriseattack",
+   "passive": false
+  },
+  {
+   "en": "Primal Bite",
+   "fr": "Morsure primordiale",
+   "icon": "ability_racial_cannibalize",
+   "passive": false
+  },
+  {
+   "en": "Prowl",
+   "fr": "Rôder",
+   "icon": "ability_ambush",
+   "passive": false
+  },
+  {
+   "en": "Rake",
+   "fr": "Griffure",
+   "icon": "ability_druid_disembowel",
+   "passive": false
+  },
+  {
+   "en": "Ravage",
+   "fr": "Ravage",
+   "icon": "ability_druid_ravage",
+   "passive": false
+  },
+  {
+   "en": "Rebirth",
+   "fr": "Renaissance",
+   "icon": "spell_nature_reincarnation",
+   "passive": false
+  },
+  {
+   "en": "Regrowth",
+   "fr": "Rétablissement",
+   "icon": "spell_nature_resistnature",
+   "passive": false
+  },
+  {
+   "en": "Rejuvenation",
+   "fr": "Récupération",
+   "icon": "spell_nature_rejuvenation",
+   "passive": false
+  },
+  {
+   "en": "Remove Curse",
+   "fr": "Délivrance de la malédiction",
+   "icon": "spell_holy_removecurse",
+   "passive": false
+  },
+  {
+   "en": "Revive",
+   "fr": "Ressusciter",
+   "icon": "ability_druid_lunarguidance",
+   "passive": false
+  },
+  {
+   "en": "Rip",
+   "fr": "Déchirure",
+   "icon": "ability_ghoulfrenzy",
+   "passive": false
+  },
+  {
+   "en": "Shred",
+   "fr": "Lambeau",
+   "icon": "spell_shadow_vampiricaura",
+   "passive": false
+  },
+  {
+   "en": "Soothe Animal",
+   "fr": "Apaiser les animaux",
+   "icon": "ability_hunter_beastsoothe",
+   "passive": false
+  },
+  {
+   "en": "Starfire",
+   "fr": "Feu stellaire",
+   "icon": "spell_arcane_starfire",
+   "passive": false
+  },
+  {
+   "en": "Swipe",
+   "fr": "Balayage",
+   "icon": "inv_misc_monsterclaw_03",
+   "passive": false
+  },
+  {
+   "en": "Teleport: Moonglade",
+   "fr": "Téléportation : Reflet-de-Lune",
+   "icon": "spell_arcane_teleportmoonglade",
+   "passive": false
+  },
+  {
+   "en": "Thorns",
+   "fr": "Epines",
+   "icon": "spell_nature_thorns",
+   "passive": false
+  },
+  {
+   "en": "Track Humanoids",
+   "fr": "Pistage des humanoïdes",
+   "icon": "ability_tracking",
+   "passive": false
+  },
+  {
+   "en": "Tranquility",
+   "fr": "Tranquillité",
+   "icon": "spell_nature_tranquility",
+   "passive": false
+  },
+  {
+   "en": "Travel Form",
+   "fr": "Forme de voyage",
+   "icon": "ability_druid_travelform",
+   "passive": false
+  },
+  {
+   "en": "Wild Growth",
+   "fr": "Croissance sauvage",
+   "icon": "ability_druid_flourish",
+   "passive": false
+  },
+  {
+   "en": "Wrath",
+   "fr": "Colère",
+   "icon": "spell_nature_abolishmagic",
+   "passive": false
+  }
+ ]
+}

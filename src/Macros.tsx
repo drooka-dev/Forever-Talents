@@ -2,6 +2,7 @@ import { useState } from "react";
 import macrosData from "./data/macros.json";
 import { GameClass, openLink } from "./api";
 import { Localized, useI18n } from "./i18n";
+import { MacroBuilder } from "./MacroBuilder";
 
 // Macros générées par scripts/build-macros.mjs (sorts vérifiés dans WoW Forever).
 type Kind = "combat" | "control" | "healing" | "utility" | "pet";
@@ -40,6 +41,8 @@ export function Macros({ gameClass, onCopy }: Props) {
   return (
     <div className="macros">
       <p className="mode-intro">{t.macroHint}</p>
+      <MacroBuilder key={gameClass.id} gameClass={gameClass} onCopy={onCopy} />
+      <h2 className="section-title">{t.builder.ready}</h2>
       <div className="filters">
         <button className={kind === null ? "active" : "ghost"} onClick={() => setKind(null)}>
           {t.all}

@@ -3,6 +3,7 @@
 //! Une règle non respectée remonte comme l'objet `RuleError` sérialisé ({ code, ... }).
 
 use crate::guides::GUIDES;
+use crate::macros::{self, MacroSpec};
 use crate::talents::{Build, RuleError, DATA};
 use serde::{de::DeserializeOwned, Serialize};
 use wasm_bindgen::prelude::*;
@@ -54,4 +55,15 @@ pub fn share_link(build: JsValue, lang: &str) -> Result<JsValue, JsValue> {
 #[wasm_bindgen(js_name = importLink)]
 pub fn import_link(link: &str) -> Result<JsValue, JsValue> {
     to_js_result(Build::from_link(link))
+}
+
+#[wasm_bindgen(js_name = getSpells)]
+pub fn get_spells(class_id: &str) -> Result<JsValue, JsValue> {
+    to_js(&macros::spells_for(class_id))
+}
+
+#[wasm_bindgen(js_name = buildMacro)]
+pub fn build_macro(spec: JsValue, lang: &str) -> Result<JsValue, JsValue> {
+    let spec: MacroSpec = from_js(spec)?;
+    to_js(&macros::build(&spec, lang))
 }
